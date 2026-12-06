@@ -1,0 +1,1164 @@
+{
+  "verified": [
+    {
+      "code": "000568",
+      "name": "泸州老窖",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-29",
+      "source_file": "02_原始资料/03_公司披露/2025年报/000568.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821699992_1.pdf",
+      "sha256": "7a2e321f049401fd34dfbf8c22964e804d16f077ece9382791cb2b2ce0c74676",
+      "fields": {
+        "cash": {
+          "value": 27341566698.37,
+          "page": 74,
+          "line": "货币资金27,341,566,698.3733,578,396,831.33",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 75,
+          "line": "短期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 2627166310.93,
+          "page": 76,
+          "line": "长期借款2,627,166,310.936,279,900,000.00",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 76,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 4074199213.05,
+          "page": 76,
+          "line": "一年内到期的非流动负债4,074,199,213.053,276,628,616.74",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 15693190.61,
+          "page": 76,
+          "line": "租赁负债15,693,190.6124,528,519.13",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 7123218677.88,
+          "page": 82,
+          "line": "经营活动产生的现金流量净额7,123,218,677.8819,181,768,363.65",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 1932762969.97,
+          "page": 83,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金1,932,762,969.971,188,370,866.64",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 20624507983.78,
+      "additional_debt_CNY": 4089892403.6600003
+    },
+    {
+      "code": "000596",
+      "name": "古井贡酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-29",
+      "source_file": "02_原始资料/03_公司披露/2025年报/000596.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821694768_1.pdf",
+      "sha256": "8f92fefd5feca4d22da968c629a04f918142b2097ae9392b403988c2b25e7644",
+      "fields": {
+        "cash": {
+          "value": 14187463729.81,
+          "page": 56,
+          "line": "货币资金14,187,463,729.8115,894,104,466.53",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 184830263.45,
+          "page": 57,
+          "line": "短期借款184,830,263.4550,038,194.44",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 260199589.94,
+          "page": 58,
+          "line": "长期借款260,199,589.9441,600,000.00",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 58,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 61253882.81,
+          "page": 57,
+          "line": "一年内到期的非流动负债61,253,882.8189,836,200.57",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 76138828.43,
+          "page": 58,
+          "line": "租赁负债76,138,828.4384,453,588.30",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 1947212977.0,
+          "page": 65,
+          "line": "经营活动产生的现金流量净额1,947,212,977.004,727,652,873.85",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 1663125672.79,
+          "page": 65,
+          "line": "购建固定资产、无形资产和其他长期1,663,125,672.792,427,403,146.80",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 13605041165.18,
+      "additional_debt_CNY": 137392711.24
+    },
+    {
+      "code": "000799",
+      "name": "酒鬼酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-29",
+      "source_file": "02_原始资料/03_公司披露/2025年报/000799.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821683894_1.pdf",
+      "sha256": "3f1148dea32dadf5366896fe9c6b983235a9085e876501de6260681da938d186",
+      "fields": {
+        "cash": {
+          "value": 657456791.57,
+          "page": 61,
+          "line": "货币资金657,456,791.571,250,655,066.01",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 62,
+          "line": "短期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 63,
+          "line": "长期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 63,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 226226.26,
+          "page": 63,
+          "line": "一年内到期的非流动负债226,226.26408,776.82",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 1138240.71,
+          "page": 63,
+          "line": "租赁负债1,138,240.711,364,466.97",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": -171519369.34,
+          "page": 70,
+          "line": "经营活动产生的现金流量净额-171,519,369.34-360,878,525.74",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 227884975.39,
+          "page": 71,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金227,884,975.39422,822,485.36",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 656092324.6,
+      "additional_debt_CNY": 1364466.97
+    },
+    {
+      "code": "000858",
+      "name": "五粮液",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-30",
+      "source_file": "02_原始资料/03_公司披露/2025年报/000858.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604301821851584_1.pdf",
+      "sha256": "09133e1f44b3bb4b2cebe211529ad68f5b04b6be10b43870f2a78c947d5910a4",
+      "fields": {
+        "cash": {
+          "value": 127014443016.86,
+          "page": 51,
+          "line": "货币资金127,014,443,016.86127,398,915,484.11",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 52,
+          "line": "短期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 53,
+          "line": "长期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 53,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 364149470.84,
+          "page": 52,
+          "line": "一年内到期的非流动负债364,149,470.84408,675,726.69",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 44381182.44,
+          "page": 53,
+          "line": "租赁负债44,381,182.44393,922,062.84",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 29706259919.13,
+          "page": 60,
+          "line": "经营活动产生的现金流量净额29,706,259,919.1333,939,755,192.78",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 1967407316.36,
+          "page": 60,
+          "line": "购建固定资产、无形资产和其他长1,967,407,316.362,666,310,780.23",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 126605912363.58,
+      "additional_debt_CNY": 408530653.28
+    },
+    {
+      "code": "000860",
+      "name": "顺鑫农业",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-29",
+      "source_file": "02_原始资料/03_公司披露/2025年报/000860.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821682343_1.pdf",
+      "sha256": "808653c61db2b9c4b263c330c341aaf416db25f194e576b816d430d0927196f9",
+      "fields": {
+        "cash": {
+          "value": 6411300807.51,
+          "page": 62,
+          "line": "货币资金6,411,300,807.516,948,788,481.84",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 2787601250.0,
+          "page": 63,
+          "line": "短期借款2,787,601,250.002,789,380,416.70",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 529300102.67,
+          "page": 63,
+          "line": "长期借款529,300,102.671,422,835,667.84",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 500000000.0,
+          "page": 64,
+          "line": "应付债券500,000,000.00",
+          "basis": "reported_amount"
+        },
+        "current_debt": {
+          "value": 829834123.54,
+          "page": 63,
+          "line": "一年内到期的非流动负债829,834,123.54383,605,765.16",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 13578521.79,
+          "page": 64,
+          "line": "租赁负债13,578,521.7916,091,450.48",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": -272576717.13,
+          "page": 70,
+          "line": "经营活动产生的现金流量净额-272,576,717.13111,672,106.45",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 83558759.11,
+          "page": 70,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金83,558,759.1173,102,901.12",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 1750986809.5100002,
+      "additional_debt_CNY": 843412645.3299999
+    },
+    {
+      "code": "000995",
+      "name": "皇台酒业",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-27",
+      "source_file": "02_原始资料/03_公司披露/2025年报/000995.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604261821588860_1.pdf",
+      "sha256": "9865f0a5b7efef43ec36035e22fd75c3238548414223c587d7f2d687407fc2de",
+      "fields": {
+        "cash": {
+          "value": 57021615.96,
+          "page": 57,
+          "line": "货币资金57,021,615.9643,755,523.49",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 5000000.0,
+          "page": 59,
+          "line": "短期借款5,000,000.005,000,000.00",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 50000000.0,
+          "page": 59,
+          "line": "长期借款50,000,000.00",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 59,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 452832.91,
+          "page": 59,
+          "line": "一年内到期的非流动负债452,832.9150,000,000.00",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 1460389.58,
+          "page": 59,
+          "line": "租赁负债1,460,389.58",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 25524870.13,
+          "page": 66,
+          "line": "经营活动产生的现金流量净额25,524,870.1329,843,618.61",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 1092315.3,
+          "page": 66,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金1,092,315.301,599,579.68",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 108393.46999999881,
+      "additional_debt_CNY": 1913222.49
+    },
+    {
+      "code": "002304",
+      "name": "洋河股份",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-28",
+      "source_file": "02_原始资料/03_公司披露/2025年报/002304.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821644796_1.pdf",
+      "sha256": "10af27149ab8b7b5f7a5678b76ada3bc1d422bc068a9fd52f5c1b253f610032c",
+      "fields": {
+        "cash": {
+          "value": 13263361737.62,
+          "page": 63,
+          "line": "货币资金13,263,361,737.6221,748,297,978.37",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 10010849.32,
+          "page": 64,
+          "line": "短期借款10,010,849.32",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 81000000.0,
+          "page": 65,
+          "line": "长期借款81,000,000.00",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 65,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 37949298.59,
+          "page": 64,
+          "line": "一年内到期的非流动负债37,949,298.5923,588,100.85",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 44423460.58,
+          "page": 65,
+          "line": "租赁负债44,423,460.5840,134,989.46",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": -763040326.79,
+          "page": 71,
+          "line": "经营活动产生的现金流量净额-763,040,326.794,628,711,237.28",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 678481688.46,
+          "page": 72,
+          "line": "购建固定资产、无形资产和其他长678,481,688.461,454,019,811.57",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 13089978129.130001,
+      "additional_debt_CNY": 82372759.17
+    },
+    {
+      "code": "002646",
+      "name": "天佑德酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-28",
+      "source_file": "02_原始资料/03_公司披露/2025年报/002646.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821626168_1.pdf",
+      "sha256": "24ed5ed877b103c57560513253b481748c8d374ada11e776dfe1f3edcd6ca44b",
+      "fields": {
+        "cash": {
+          "value": 201118652.58,
+          "page": 85,
+          "line": "货币资金201,118,652.58363,737,716.48",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 39060523.44,
+          "page": 86,
+          "line": "短期借款39,060,523.44100,033,611.11",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 8918655.53,
+          "page": 86,
+          "line": "长期借款8,918,655.539,323,659.66",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 87,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 1645386.57,
+          "page": 86,
+          "line": "一年内到期的非流动负债1,645,386.573,877,616.80",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 13459171.46,
+          "page": 87,
+          "line": "租赁负债13,459,171.4614,528,282.27",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 15564713.17,
+          "page": 93,
+          "line": "经营活动产生的现金流量净额15,564,713.1718,665,815.05",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 78232721.49,
+          "page": 93,
+          "line": "购建固定资产、无形资产和其他长78,232,721.49103,088,373.39",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 138034915.58,
+      "additional_debt_CNY": 15104558.030000001
+    },
+    {
+      "code": "600197",
+      "name": "伊力特",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-28",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600197.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604271821641919_1.pdf",
+      "sha256": "3003a2794d9f512b5aa53a530bb1cdba7bcd6b8de66d70c204092b0e629156e7",
+      "fields": {
+        "cash": {
+          "value": 685052741.15,
+          "page": 65,
+          "line": "货币资金七、1685,052,741.15365,908,554.08",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 657884141.4,
+          "page": 66,
+          "line": "短期借款七、32657,884,141.40",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 67,
+          "line": "长期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 67,
+          "line": "应付债券七、46260,207,934.25",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 3577680.28,
+          "page": 67,
+          "line": "一年内到期的非流动负债七、433,577,680.283,389,169.87",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 2788224.69,
+          "page": 67,
+          "line": "租赁负债七、472,788,224.694,451,374.56",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": -86084740.3,
+          "page": 74,
+          "line": "经营活动产生的现金流量净额-86,084,740.387,473,041.52",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 213271558.85,
+          "page": 74,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金213,271,558.85151,920,719.14",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 20802694.77999997,
+      "additional_debt_CNY": 6365904.97
+    },
+    {
+      "code": "600199",
+      "name": "金种子酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-29",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600199.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821701583_1.pdf",
+      "sha256": "1a0b913e13ca3bb14409d57853fc1ce4bb14b7450df4a177161c07e26d150e99",
+      "fields": {
+        "cash": {
+          "value": 264191677.15,
+          "page": 85,
+          "line": "货币资金七、1264,191,677.15366,708,891.01",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 293474636.57,
+          "page": 86,
+          "line": "短期借款七、32293,474,636.57198,262,341.42",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 103790654.59,
+          "page": 87,
+          "line": "长期借款七、45103,790,654.59",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 87,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 0,
+          "page": 86,
+          "line": "一年内到期的非流动负债",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "lease_debt": {
+          "value": 0,
+          "page": 87,
+          "line": "租赁负债",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "cfo": {
+          "value": -218939694.24,
+          "page": 95,
+          "line": "经营活动产生的现金流量净额-218,939,694.24-303,953,707.74",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 65752285.39,
+          "page": 95,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金65,752,285.3982,781,545.72",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": -133073614.00999996,
+      "additional_debt_CNY": 0
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-17",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600519.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604161821275610_1.pdf",
+      "sha256": "474905deeaf0f875fc0a1b097a626c0c7852c427faadc5d7fc7816cbf45ea288",
+      "fields": {
+        "cash": {
+          "value": 51690610946.5,
+          "page": 56,
+          "line": "货币资金151,690,610,946.5059,295,822,956.89",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 57,
+          "line": "短期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 58,
+          "line": "长期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 58,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 44206237.05,
+          "page": 58,
+          "line": "一年内到期的非流动负债3444,206,237.05111,951,112.20",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 189504942.77,
+          "page": 58,
+          "line": "租赁负债36189,504,942.77313,906,415.76",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 61522204989.35,
+          "page": 65,
+          "line": "经营活动产生的现金流量净额61,522,204,989.3592,463,692,168.43",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 3127594916.41,
+          "page": 65,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金3,127,594,916.414,678,712,053.56",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 51456899766.68,
+      "additional_debt_CNY": 233711179.82
+    },
+    {
+      "code": "600559",
+      "name": "老白干酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-23",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600559.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821456006_1.pdf",
+      "sha256": "ae81e9c4867d8f4e323685698f9e3cedb702f4e19decfb8a9da46ae910208187",
+      "fields": {
+        "cash": {
+          "value": 562684222.13,
+          "page": 68,
+          "line": "货币资金562,684,222.131,545,761,309.42",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 69,
+          "line": "短期借款--",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 69,
+          "line": "长期借款--",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 69,
+          "line": "应付债券--",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 0,
+          "page": 69,
+          "line": "一年内到期的非流动负债--",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "lease_debt": {
+          "value": 0,
+          "page": 69,
+          "line": "租赁负债--",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "cfo": {
+          "value": -293434849.81,
+          "page": 77,
+          "line": "经营活动产生的现金流量净额-293,434,849.81535,470,778.51",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 64299575.96,
+          "page": 77,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金64,299,575.96160,995,225.18",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 562684222.13,
+      "additional_debt_CNY": 0
+    },
+    {
+      "code": "600702",
+      "name": "舍得酒业",
+      "report_date": "2025-12-31",
+      "source_date": "2026-03-21",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600702.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202603201820673628_1.pdf",
+      "sha256": "ec55850d5fc0a873bbb285efd23d7b046b993fa9a7da19204ee534f736fec545",
+      "fields": {
+        "cash": {
+          "value": 1220032951.47,
+          "page": 69,
+          "line": "货币资金七、11,220,032,951.471,543,385,072.65",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 1135086870.41,
+          "page": 70,
+          "line": "短期借款七、321,135,086,870.41710,968,042.19",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 773892382.3,
+          "page": 70,
+          "line": "长期借款七、45773,892,382.30431,435,069.86",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 70,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 407091188.48,
+          "page": 70,
+          "line": "一年内到期的非流动负债七、43407,091,188.4821,383,719.94",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 0,
+          "page": 70,
+          "line": "租赁负债七、472,592,113.11",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "cfo": {
+          "value": -522995154.18,
+          "page": 76,
+          "line": "经营活动产生的现金流量净额-522,995,154.18-707,555,488.03",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 693488412.64,
+          "page": 76,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金693,488,412.641,001,402,886.64",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": -1096037489.72,
+      "additional_debt_CNY": 407091188.48
+    },
+    {
+      "code": "600779",
+      "name": "水井坊",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-30",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600779.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604291821756001_1.pdf",
+      "sha256": "e4e0e9a8fa33924cd7318aa1bbd181305490d4932af9a2cd0a8c94f4f4098cb8",
+      "fields": {
+        "cash": {
+          "value": 671895932.93,
+          "page": 74,
+          "line": "货币资金七、1671,895,932.932,124,097,708.35",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 1031548566.49,
+          "page": 75,
+          "line": "短期借款七、321,031,548,566.49",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 75,
+          "line": "长期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 75,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 6650167.35,
+          "page": 75,
+          "line": "一年内到期的非流动负债七、436,650,167.351,419,314.75",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 8563921.64,
+          "page": 75,
+          "line": "租赁负债七、478,563,921.64793,151.55",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": -624309026.73,
+          "page": 82,
+          "line": "经营活动产生的现金流量净额-624,309,026.73743,618,792.21",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 264619234.92,
+          "page": 83,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金264,619,234.92508,662,666.36",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": -374866722.5500001,
+      "additional_debt_CNY": 15214088.99
+    },
+    {
+      "code": "600809",
+      "name": "山西汾酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-23",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600809.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821466497_1.pdf",
+      "sha256": "f824fbe77c0bf415d14b55fe951cc9fa27e326d700535d70e03a4ee009d47e6a",
+      "fields": {
+        "cash": {
+          "value": 9766895738.57,
+          "page": 49,
+          "line": "货币资金注释19,766,895,738.576,284,730,706.32",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 50,
+          "line": "短期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 50,
+          "line": "长期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 50,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 189055887.22,
+          "page": 50,
+          "line": "一年内到期的非流动负债注释43189,055,887.22360,020,121.83",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 7788227.26,
+          "page": 50,
+          "line": "租赁负债注释477,788,227.26185,964,451.33",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 9013519822.15,
+          "page": 57,
+          "line": "经营活动产生的现金流量净额9,013,519,822.1512,172,323,337.21",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 1194271115.52,
+          "page": 57,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金1,194,271,115.52637,684,605.31",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 9570051624.09,
+      "additional_debt_CNY": 196844114.48
+    },
+    {
+      "code": "603198",
+      "name": "迎驾贡酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-23",
+      "source_file": "02_原始资料/03_公司披露/2025年报/603198.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821462613_1.pdf",
+      "sha256": "49080c2b2ae6282afebbaf14f9350f0891cd45ec58e270de33ec7f875969379f",
+      "fields": {
+        "cash": {
+          "value": 162438976.75,
+          "page": 66,
+          "line": "货币资金162,438,976.751,315,878,285.25",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 67,
+          "line": "短期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 461647089.36,
+          "page": 67,
+          "line": "长期借款461,647,089.36131,249,650.00",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 67,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 138039.47,
+          "page": 67,
+          "line": "一年内到期的非流动负债138,039.47813,268.75",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 684086.85,
+          "page": 67,
+          "line": "租赁负债684,086.85124,784.80",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 1234403273.26,
+          "page": 74,
+          "line": "经营活动产生的现金流量净额1,234,403,273.261,907,085,267.82",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 745007080.88,
+          "page": 75,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金745,007,080.88902,662,663.91",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": -300030238.93,
+      "additional_debt_CNY": 822126.32
+    },
+    {
+      "code": "603369",
+      "name": "今世缘",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-29",
+      "source_file": "02_原始资料/03_公司披露/2025年报/603369.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821700963_1.pdf",
+      "sha256": "837871f1ce9300beec0e3de41a72ba5439f53acf8193ae7927e5901baf24db5f",
+      "fields": {
+        "cash": {
+          "value": 5364857016.69,
+          "page": 55,
+          "line": "货币资金5,364,857,016.696,158,045,490.18",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 950000000.0,
+          "page": 56,
+          "line": "短期借款950,000,000.001,040,000,000.00",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 427005992.13,
+          "page": 57,
+          "line": "长期借款427,005,992.13190,403,975.35",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 57,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 287756.91,
+          "page": 57,
+          "line": "一年内到期的非流动负债287,756.91114,867.80",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 2412567.32,
+          "page": 57,
+          "line": "租赁负债2,412,567.32",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 1508158610.16,
+          "page": 63,
+          "line": "经营活动产生的现金流量净额1,508,158,610.162,866,715,490.03",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 1831700785.62,
+          "page": 63,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金1,831,700,785.621,816,594,983.57",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 3985150700.33,
+      "additional_debt_CNY": 2700324.23
+    },
+    {
+      "code": "603589",
+      "name": "口子窖",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-23",
+      "source_file": "02_原始资料/03_公司披露/2025年报/603589.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821447220_1.pdf",
+      "sha256": "9b1d7688b2467ea3b890cee8385f1dadf3a3a8b13d7d45644b297bf51d10d407",
+      "fields": {
+        "cash": {
+          "value": 910532076.42,
+          "page": 72,
+          "line": "货币资金910,532,076.421,923,389,187.71",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 73,
+          "line": "短期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 74,
+          "line": "长期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 74,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 3380831.06,
+          "page": 74,
+          "line": "一年内到期的非流动负债3,380,831.063,328,139.32",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 3243350.69,
+          "page": 74,
+          "line": "租赁负债3,243,350.69115,370.46",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": -216175036.25,
+          "page": 81,
+          "line": "经营活动产生的现金流量净额-216,175,036.251,459,249,272.06",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 190327643.88,
+          "page": 81,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金190,327,643.88407,346,639.50",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 903907894.67,
+      "additional_debt_CNY": 6624181.75
+    },
+    {
+      "code": "603919",
+      "name": "金徽酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-03-21",
+      "source_file": "02_原始资料/03_公司披露/2025年报/603919.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202603201820675386_1.pdf",
+      "sha256": "651179f96f3cc828080924aeec041fe2df5d16708ff281c1304ae42ca997e6cd",
+      "fields": {
+        "cash": {
+          "value": 990288889.74,
+          "page": 83,
+          "line": "货币资金990,288,889.74868,784,848.49",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 169308397.44,
+          "page": 84,
+          "line": "短期借款169,308,397.44-",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 123419625.88,
+          "page": 85,
+          "line": "长期借款123,419,625.88-",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 85,
+          "line": "未列示应付债券；其他非流动负债逐项相加与合计相符",
+          "basis": "not_listed_and_subtotal_reconciled"
+        },
+        "current_debt": {
+          "value": 44595229.1,
+          "page": 84,
+          "line": "一年内到期的非流动负债44,595,229.1032,624,573.21",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 28868612.07,
+          "page": 85,
+          "line": "租赁负债28,868,612.0714,924,483.72",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 480139995.41,
+          "page": 92,
+          "line": "经营活动产生的现金流量净额480,139,995.41557,983,904.10",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 394779170.19,
+          "page": 92,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金394,779,170.19331,655,065.16",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 624097025.25,
+      "additional_debt_CNY": 73463841.17
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,17 @@
+{
+  "checked_on": "2026-12-06",
+  "local_markdown_links": 136,
+  "broken_links": [],
+  "source_pdfs": 17,
+  "pdf_hashes": "PASS",
+  "report_numeric_tables": "PASS",
+  "model_checks": {
+    "shares_sum": true,
+    "bs_balance": true,
+    "base_increases_when_r_falls": true,
+    "base_decreases_when_cash_conversion_falls": true,
+    "irr_reconciles_to_discount": true
+  },
+  "random_sample_count": 18,
+  "research_text_characters": 18229
+}

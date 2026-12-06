@@ -1,0 +1,15 @@
+{
+  "retrieved_at": "2026-11-03",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "[]"
+      }
+    ],
+    "structuredContent": {
+      "result": "[]"
+    },
+    "isError": false
+  }
+}

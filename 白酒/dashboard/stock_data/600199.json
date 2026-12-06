@@ -2702,13 +2702,13 @@
         "fcff": null
       }
     ],
-    "base_cash_flow_CNY": -284691979.63,
+    "base_cash_flow_CNY": null,
     "base_year": 2025,
     "base_years": [
       2025
     ],
-    "base_method": "latest_annual_owner_fcf",
-    "base_label": "2025A owner FCF",
+    "base_method": "latest_annual_fcff",
+    "base_label": "2025A FCFF",
     "growth_basis": {
       "anchor": -0.05,
       "revenue_cagr_3y": -0.1524079511510773,
@@ -2723,15 +2723,79 @@
       "status": "derived_trend_assumption",
       "method": "2022-2025 revenue CAGR clipped to mature-industry bounds; not a cash-flow average"
     },
-    "net_cash_CNY": null,
-    "net_cash_status": "not_verified",
+    "net_cash_CNY": -133073614.00999996,
+    "net_cash_status": "verified",
     "price_comparable": false,
-    "assumptions": "现金流基数直接取最新完整年报 2025A 的 FCFF，不使用多年度均值或中位数；该年 FCFF 缺失或非正时，回退到同年 owner FCF = 经营现金流 - 资本开支，并使用成本权益率代理。同年回退现金流仍缺失或非正时，不借用旧年现金流外推。owner FCF 未加入净借款，且未区分维持性与扩张性资本开支，不等同于严格 FCFE 或 Buffett owner earnings。起始增长仍以 2022A-2025A 营收 CAGR 为趋势假设，限制在 -5% 至 6%，不是现金流平均；悲观下调 5 个百分点、乐观上调 3 个百分点，情景限制在 -10% 至 8%。趋势缺失时回退 3% 并标记默认假设。预测期 5 年，年度增长线性收敛到永续增长率。净现金仅使用同一年报，货币资金、短期借款、长期借款和应付债券均有明确数字时才计入，空单元格不写成 0。",
+    "estimate_comparable": false,
+    "assumptions": "所有公司统一使用最新完整年报 2025A 的企业自由现金流 FCFF = 调整后EBIT × (1 - 税率) + 折旧摊销 - 资本开支 - 经营性营运资金增加额，以WACC折现。现金流基数不使用多年均值或中位数，不使用经营现金流减资本开支替代。最新年FCFF缺失或非正时不外推价值，也不使用旧年度正值。经营现金流及简化FCF仅供报表对照，财务公司同业存款及成员单位存款变动不直接作为FCFF基数。起始增长仍以 2022A-2025A 营收 CAGR 为趋势假设，限制在 -5% 至 6%，不是现金流平均；悲观下调 5 个百分点、乐观上调 3 个百分点，情景限制在 -10% 至 8%。趋势缺失时回退 3% 并标记默认假设。预测期 5 年，年度增长线性收敛到永续增长率。净现金仅使用同一年报，空债务字段不写成0。采用原文核验输入时，另外扣除一年内到期的非流动负债与租赁负债。货币资金未另扣受限和经营必需资金，此处为模型简化净现金，不等于可分配超额现金。尚未核验净现金时，按用户指定使用未调整净现金的预估值判断价格。",
+    "input_verification": {
+      "code": "600199",
+      "name": "金种子酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-29",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600199.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821701583_1.pdf",
+      "sha256": "1a0b913e13ca3bb14409d57853fc1ce4bb14b7450df4a177161c07e26d150e99",
+      "fields": {
+        "cash": {
+          "value": 264191677.15,
+          "page": 85,
+          "line": "货币资金七、1264,191,677.15366,708,891.01",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 293474636.57,
+          "page": 86,
+          "line": "短期借款七、32293,474,636.57198,262,341.42",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 103790654.59,
+          "page": 87,
+          "line": "长期借款七、45103,790,654.59",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 87,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 0,
+          "page": 86,
+          "line": "一年内到期的非流动负债",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "lease_debt": {
+          "value": 0,
+          "page": 87,
+          "line": "租赁负债",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "cfo": {
+          "value": -218939694.24,
+          "page": 95,
+          "line": "经营活动产生的现金流量净额-218,939,694.24-303,953,707.74",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 65752285.39,
+          "page": 95,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金65,752,285.3982,781,545.72",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": -133073614.00999996,
+      "additional_debt_CNY": 0
+    },
+    "net_cash_formula": "货币资金 - 短期借款 - 长期借款 - 应付债券 - 一年内到期的非流动负债 - 租赁负债",
     "scenarios": [],
     "sensitivity": [],
-    "status": "negative_owner_fcf",
+    "status": "fcff_missing",
     "missing": [
-      "2025A FCFF 缺失，尝试同年 owner FCF"
+      "2025A FCFF 无法计算",
+      "tax_rate"
     ]
   },
   "price": {
@@ -21374,8 +21438,8 @@
     "tone": "risk",
     "order": 6,
     "pe": null,
-    "reason": "2025A 单年现金流DCF；基准不可用（未核验为可比股权价值）；现价 7.06元；安全边际 不可比；净现金 未核验；V5财务分 缺项；经营韧性得分率 0.0%。仅以可比的基准DCF判断价格，不使用PE或股息率替代。",
-    "basis": "latest_annual_dcf",
+    "reason": "2025A 单年FCFF/WACC估值；基准预估不可用；现价 7.06元；预估安全边际 不可比；净现金 已核验并调整；V5财务分 缺项；经营韧性得分率 0.0%。不以经营现金流减资本开支替代FCFF。",
+    "basis": "latest_annual_fcff_dcf_estimate",
     "base_year": 2025,
     "value_per_share": null,
     "margin_of_safety": null,

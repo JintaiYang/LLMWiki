@@ -1,0 +1,108 @@
+{
+  "company": "比亚迪股份有限公司",
+  "ticker": "002594.SZ",
+  "as_of": "2026-12-06",
+  "unit": "亿元",
+  "judgment": "规模领先还在。2025 年集团销量与收入增长，利润和境内收入下降；2026 年前 11 个月销量略降，国内零售份额收窄，出口和纯电接住增量。",
+  "price": null,
+  "annual": [
+    {"year": "2023", "revenue": 6023.15, "net_parent": 300.41, "cfo": 1697.25, "roe": 24.4, "eps": 3.44, "source": "S2025AR p.11"},
+    {"year": "2024", "revenue": 7771.02, "net_parent": 402.54, "cfo": 1334.54, "roe": 26.05, "eps": 4.61, "source": "S2025AR p.11"},
+    {"year": "2025", "revenue": 8039.65, "net_parent": 326.19, "cfo": 591.36, "roe": 15.31, "eps": 3.58, "source": "S2025AR p.11"}
+  ],
+  "quarters_2025": [
+    {"period": "2025Q1", "revenue": 1703.6, "net_parent": 91.55},
+    {"period": "2025Q2", "revenue": 2009.21, "net_parent": 63.56},
+    {"period": "2025Q3", "revenue": 1949.85, "net_parent": 78.23},
+    {"period": "2025Q4", "revenue": 2377.0, "net_parent": 92.86}
+  ],
+  "flows": {
+    "2025": {
+      "label": "2025 年全年",
+      "source": "S2025AR p.126",
+      "lines": [
+        ["营业收入", 8039.65],
+        ["营业成本", 6613.05],
+        ["税金及附加", 135.81],
+        ["销售费用", 261.85],
+        ["管理费用", 202.0],
+        ["研发费用", 579.78],
+        ["财务费用", -6.49],
+        ["营业利润", 401.85],
+        ["所得税费用", 59.92],
+        ["净利润", 337.61],
+        ["归母净利润", 326.19]
+      ]
+    },
+    "2026ytd": {
+      "label": "2026 年前三季度",
+      "source": "S2026Q3 p.8",
+      "lines": [
+        ["营业收入", 5663.04],
+        ["营业成本", 4614.29],
+        ["税金及附加", 73.02],
+        ["销售费用", 201.99],
+        ["管理费用", 153.75],
+        ["研发费用", 362.77],
+        ["财务费用", 73.68],
+        ["营业利润", 270.12],
+        ["所得税费用", 41.57],
+        ["净利润", 225.44],
+        ["归母净利润", 223.45]
+      ]
+    }
+  },
+  "segments_2025": [
+    {"name": "汽车、汽车相关产品及其他产品", "revenue": 6486.46, "margin": 20.49, "yoy": 5.06},
+    {"name": "手机部件、组装及其他产品", "revenue": 1552.37, "margin": 6.29, "yoy": -2.74}
+  ],
+  "regions_2025": [
+    {"name": "境内（含港澳台）", "revenue": 4932.24, "margin": 16.66, "yoy": -11.17, "share": 61.35},
+    {"name": "境外", "revenue": 3107.41, "margin": 19.46, "yoy": 40.05, "share": 38.65}
+  ],
+  "channels_2025": [
+    {"name": "直销", "revenue": 3672.11, "margin": 15.19, "yoy": -1.59},
+    {"name": "经销", "revenue": 4367.54, "margin": 19.89, "yoy": 8.12}
+  ],
+  "sales": {
+    "group_2025": {"volume": 4602436, "yoy": 7.73},
+    "passenger_2025": {"volume": 4545423, "yoy": 6.94, "sedan_yoy": -2.87, "suv_yoy": 16.31, "mpv_yoy": 68.52},
+    "ytd_2026": {"volume": 4121914, "yoy": -1.44, "bev": 2258220, "bev_yoy": 9.3, "phev": 1796536, "phev_yoy": -12.99, "export_nov": 172834}
+  },
+  "share": [
+    {"year": "2024", "share": 34.1, "volume": 371.83, "evidence": "medium"},
+    {"year": "2025", "share": 27.2, "volume": 348.45, "evidence": "medium"}
+  ],
+  "rank_2025": [
+    {"name": "比亚迪", "volume": 348.45, "share": 27.2, "yoy": -6.3},
+    {"name": "吉利", "volume": 156.46, "share": 12.2, "yoy": 81.3},
+    {"name": "长安", "volume": 78.91, "share": 6.2, "yoy": 26.8},
+    {"name": "上汽通用五菱", "volume": 77.21, "share": 6.0, "yoy": 19.3},
+    {"name": "特斯拉中国", "volume": 62.57, "share": 4.9, "yoy": -4.8},
+    {"name": "鸿蒙智行", "volume": 58.85, "share": 4.6, "yoy": 32.3},
+    {"name": "奇瑞", "volume": 53.14, "share": 4.1, "yoy": 22.9},
+    {"name": "零跑", "volume": 52.95, "share": 4.1, "yoy": 86.3},
+    {"name": "赛力斯", "volume": 42.29, "share": 3.3, "yoy": 9.6},
+    {"name": "小米", "volume": 41.18, "share": 3.2, "yoy": 200.9}
+  ],
+  "oct_2026": {
+    "retail": 25.03,
+    "wholesale": 48.26,
+    "export": 16.52,
+    "peers_retail": [
+      {"name": "比亚迪", "volume": 25.03},
+      {"name": "吉利", "volume": 13.17},
+      {"name": "零跑", "volume": 8.36},
+      {"name": "长安", "volume": 6.89},
+      {"name": "五菱", "volume": 6.77},
+      {"name": "小米", "volume": 5.01}
+    ]
+  },
+  "sources": [
+    {"id": "S2025AR", "title": "2025 年年度报告", "href": "/evidence/02_原始资料/定期报告/比亚迪2025年年度报告.pdf", "grade": "high"},
+    {"id": "S2026Q3", "title": "2026 年第三季度报告", "href": "/evidence/02_原始资料/定期报告/比亚迪2026年第三季度报告.pdf", "grade": "high"},
+    {"id": "S2026M11", "title": "2026 年 11 月产销快报", "href": "/evidence/02_原始资料/产销快报/比亚迪2026年11月产销快报.pdf", "grade": "high"},
+    {"id": "S2026CPCA10", "title": "乘联会 2026 年 10 月月报摘录", "href": "/evidence/02_原始资料/行业/来源_乘联会2026年10月市场分析摘录.md", "grade": "medium"},
+    {"id": "S2025RANK", "title": "2025 年零售排名二次转载", "href": "/evidence/02_原始资料/行业/来源_2025年新能源零售排名二次转载.md", "grade": "medium"}
+  ]
+}

@@ -10,12 +10,20 @@ def refresh():
     path = pipeline.OUT / "data.json"
     payload = json.loads(path.read_text(encoding="utf-8"))
     changes = []
+    supplements = pipeline.supplement_rows()
     for company in payload["companies"]:
         old = deepcopy(company["dcf"])
         old_style = deepcopy(company.get("style"))
         annual = company["annual"]
+        _, calculated, _, _, _ = pipeline.metrics_for(company["code"], supplements, payload["as_of"])
+        recalculated = {r["year"]: r for r in calculated}
+        for row in annual:
+            fresh = recalculated.get(row["year"], {})
+            row["fcff"] = fresh.get("fcff")
+            row["fcff_adjustment"] = fresh.get("fcff_adjustment", {})
         records = {r["report_date"]: r for r in annual if r.get("report_date")}
-        company["dcf"] = pipeline.dcf(records, annual, company.get("price"), (company.get("shares") or {}).get("shares"))
+        company["dcf"] = pipeline.dcf(records, annual, company.get("price"), (company.get("shares") or {}).get("shares"),
+                                      verified=pipeline.verified_dcf_inputs(company["code"], payload["as_of"]))
         changes.append({"code": company["code"], "name": company["name"],
                         "old_method": old.get("base_method"), "new_method": company["dcf"]["base_method"],
                         "old_base_CNY": old.get("base_cash_flow_CNY"), "new_base_CNY": company["dcf"]["base_cash_flow_CNY"],

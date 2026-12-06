@@ -1,0 +1,219 @@
+{
+  "seed": 20261205,
+  "extracted_total": 122,
+  "sample_total": 19,
+  "samples": [
+    {
+      "id": 118,
+      "label": "marketdate",
+      "reported_value": 2026.0,
+      "unit": "",
+      "raw_text": "market_date: 2026-12-04",
+      "line_number": 6,
+      "category": "元数据/日期/公式符号误提取",
+      "review": "人工核对原行；不当财务事实入判决"
+    },
+    {
+      "id": 119,
+      "label": "financialperiod",
+      "reported_value": 2026.0,
+      "unit": "",
+      "raw_text": "financial_period: 2026-09-30",
+      "line_number": 7,
+      "category": "元数据/日期/公式符号误提取",
+      "review": "人工核对原行；不当财务事实入判决"
+    },
+    {
+      "id": 2,
+      "label": "A股收盘 · 核验及解释",
+      "reported_value": 12.0,
+      "unit": "",
+      "raw_text": "| A股收盘 | 49.66元 | AKShare东方财富日线、腾讯报价、iFinD相符；12月4日 |",
+      "line_number": 24,
+      "category": "元数据/日期/公式符号误提取",
+      "review": "人工核对原行；不当财务事实入判决"
+    },
+    {
+      "id": 3,
+      "label": "H股收盘 · 本次采用值",
+      "reported_value": 38.34,
+      "unit": "",
+      "raw_text": "| H股收盘 | 38.34港元 | 腾讯收市后报价与iFinD相符；12月4日 |",
+      "line_number": 25,
+      "category": "事实",
+      "fetched_value": 38.34,
+      "fetched_source": "腾讯2026/12/04 16:08:18",
+      "fetched_value2": 38.34,
+      "fetched_source2": "iFinD 2026-12-04"
+    },
+    {
+      "id": 10,
+      "label": "A股对H股溢价 · 核验及解释",
+      "reported_value": -1.0,
+      "unit": "",
+      "raw_text": "| A股对H股溢价 | 51.31% | A价÷H价人民币等价−1 |",
+      "line_number": 29,
+      "category": "元数据/日期/公式符号误提取",
+      "review": "人工核对原行；不当财务事实入判决"
+    },
+    {
+      "id": 14,
+      "label": "销售收入 · 外购煤",
+      "reported_value": 525.21,
+      "unit": "",
+      "raw_text": "| 销售收入 | 1,536.76 | 525.21 |",
+      "line_number": 51,
+      "category": "事实",
+      "fetched_value": 525.21,
+      "fetched_source": "三季报PDF10；52,521百万元"
+    },
+    {
+      "id": 24,
+      "label": "归母净利润 · 上年同范围",
+      "reported_value": 427.8,
+      "unit": "",
+      "raw_text": "| 归母净利润 | 444.03 | 427.80 | +3.8% |",
+      "line_number": 91,
+      "category": "事实",
+      "fetched_value": 427.8,
+      "fetched_source": "三季报PDF1；42,780百万元，已重述"
+    },
+    {
+      "id": 51,
+      "label": "油品销量 · 10月同比",
+      "reported_value": 6.6,
+      "unit": "%",
+      "raw_text": "| 油品销量 | +6.6% | +187.0% | 上年工艺升级停车造成低基数 |",
+      "line_number": 198,
+      "category": "事实",
+      "fetched_value": 6.6,
+      "fetched_source": "10月运营公告PDF1"
+    },
+    {
+      "id": 53,
+      "label": "2027自产动力煤销量，百万吨 · 悲观",
+      "reported_value": 480.0,
+      "unit": "",
+      "raw_text": "| 2027自产动力煤销量，百万吨 | 480 | 500 | 520 |",
+      "line_number": 214,
+      "category": "研究假设",
+      "review": "已核对旧假设并显式标注；未作外部真实性认证"
+    },
+    {
+      "id": 57,
+      "label": "不含税实现价，元/吨 · 基准",
+      "reported_value": 410.0,
+      "unit": "",
+      "raw_text": "| 不含税实现价，元/吨 | 350 | 410 | 470 |",
+      "line_number": 215,
+      "category": "研究假设",
+      "review": "已核对旧假设并显式标注；未作外部真实性认证"
+    },
+    {
+      "id": 68,
+      "label": "此后有限期增速 · 基准",
+      "reported_value": -1.0,
+      "unit": "%",
+      "raw_text": "| 此后有限期增速 | −2% | −1% | 0% |",
+      "line_number": 219,
+      "category": "研究假设",
+      "review": "已核对旧假设并显式标注；未作外部真实性认证"
+    },
+    {
+      "id": 73,
+      "label": "分红率 · 基准",
+      "reported_value": 75.0,
+      "unit": "%",
+      "raw_text": "| 分红率 | 65% | 75% | 80% |",
+      "line_number": 221,
+      "category": "研究假设",
+      "review": "已核对旧假设并显式标注；未作外部真实性认证"
+    },
+    {
+      "id": 72,
+      "label": "分红率 · 悲观",
+      "reported_value": 65.0,
+      "unit": "%",
+      "raw_text": "| 分红率 | 65% | 75% | 80% |",
+      "line_number": 221,
+      "category": "研究假设",
+      "review": "已核对旧假设并显式标注；未作外部真实性认证"
+    },
+    {
+      "id": 80,
+      "label": "悲观 · 假设DPS",
+      "reported_value": 1.094,
+      "unit": "",
+      "raw_text": "| 悲观 | 368.04 | 1.683 | 1.094 | 16.83 | 8.71 | 6.10 |",
+      "line_number": 232,
+      "category": "模型计算",
+      "fetched_value": 1.0940389122164214,
+      "fetched_source": "Decimal模型；预测计算，非事实核实"
+    },
+    {
+      "id": 82,
+      "label": "悲观 · 有限期DDM",
+      "reported_value": 8.71,
+      "unit": "",
+      "raw_text": "| 悲观 | 368.04 | 1.683 | 1.094 | 16.83 | 8.71 | 6.10 |",
+      "line_number": 232,
+      "category": "模型计算",
+      "fetched_value": 8.709798812365255,
+      "fetched_source": "Decimal模型；预测计算，非事实核实"
+    },
+    {
+      "id": 84,
+      "label": "基准 · 2027归母利润，亿元",
+      "reported_value": 605.04,
+      "unit": "",
+      "raw_text": "| 基准 | 605.04 | 2.767 | 2.075 | 35.97 | 21.39 | 23.83 |",
+      "line_number": 233,
+      "category": "模型计算",
+      "fetched_value": 605.042,
+      "fetched_source": "Decimal模型；预测计算，非事实核实"
+    },
+    {
+      "id": 88,
+      "label": "基准 · 有限期DDM",
+      "reported_value": 21.39,
+      "unit": "",
+      "raw_text": "| 基准 | 605.04 | 2.767 | 2.075 | 35.97 | 21.39 | 23.83 |",
+      "line_number": 233,
+      "category": "模型计算",
+      "fetched_value": 21.385874136375,
+      "fetched_source": "Decimal模型；预测计算，非事实核实"
+    },
+    {
+      "id": 93,
+      "label": "乐观 · 静态PE比较值",
+      "reported_value": 58.42,
+      "unit": "",
+      "raw_text": "| 乐观 | 851.64 | 3.895 | 3.116 | 58.42 | 38.41 | 44.92 |",
+      "line_number": 234,
+      "category": "模型计算",
+      "fetched_value": 58.42118482784892,
+      "fetched_source": "Decimal模型；预测计算，非事实核实"
+    },
+    {
+      "id": 106,
+      "label": "基准简化FCFE · 人民币价格",
+      "reported_value": 23.83,
+      "unit": "",
+      "raw_text": "| 基准简化FCFE | 23.83 | 依赖现金路径与9%要求回报 |",
+      "line_number": 272,
+      "category": "模型计算",
+      "fetched_value": 23.827593375258502,
+      "fetched_source": "Decimal模型；预测计算，非事实核实"
+    }
+  ],
+  "numerical_verdict": {
+    "verdict": "PASS",
+    "pass_count": 10,
+    "warn_count": 0,
+    "fail_count": 0,
+    "total": 10,
+    "fail_items": [],
+    "warn_items": []
+  },
+  "scope": "四项事实核验、六项模型复算；五项假设核对，四项提取误报。不是全部事实独立双源验证。"
+}

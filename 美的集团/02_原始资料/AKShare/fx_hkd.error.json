@@ -1,0 +1,6 @@
+{
+  "retrieved_at": "2026-12-06T05:54:29.668321+00:00",
+  "akshare_version": "1.16.99",
+  "task": "fx_hkd",
+  "error": "Length mismatch: Expected axis has 6 elements, new values have 5 elements"
+}

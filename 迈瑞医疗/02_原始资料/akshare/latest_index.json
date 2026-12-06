@@ -1,0 +1,602 @@
+{
+  "retrieved_at": "2026-12-06T12:46:31.855842+00:00",
+  "akshare_version": "1.16.99",
+  "task": "latest_index",
+  "params": {
+    "function": "stock_zh_a_disclosure_report_cninfo",
+    "symbol": "300760",
+    "start_date": "20260101",
+    "end_date": "20261206"
+  },
+  "columns": [
+    "代码",
+    "简称",
+    "公告标题",
+    "公告时间",
+    "公告链接"
+  ],
+  "records": [
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "第九届董事会第四次会议决议公告",
+      "公告时间": "2026-11-27 11:34:24",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225691542&orgId=9900035304&announcementTime=2026-11-27 11:34:24"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份解除质押的公告",
+      "公告时间": "2026-11-10 16:36:08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225664972&orgId=9900035304&announcementTime=2026-11-10 16:36:08"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份解除质押的公告",
+      "公告时间": "2026-11-02 17:34:01",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225652884&orgId=9900035304&announcementTime=2026-11-02 17:34:01"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年第三次中期权益分派实施公告",
+      "公告时间": "2026-10-30 17:42:28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225648564&orgId=9900035304&announcementTime=2026-10-30 17:42:28"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "第九届董事会第三次会议决议公告",
+      "公告时间": "2026-10-30 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225641897&orgId=9900035304&announcementTime=2026-10-30 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年三季度报告",
+      "公告时间": "2026-10-30 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225641895&orgId=9900035304&announcementTime=2026-10-30 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于2026年第三次中期利润分配方案公告",
+      "公告时间": "2026-10-30 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225641894&orgId=9900035304&announcementTime=2026-10-30 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份质押的公告",
+      "公告时间": "2026-10-12 16:14:28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225600769&orgId=9900035304&announcementTime=2026-10-12 16:14:28"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年第二次中期权益分派实施公告",
+      "公告时间": "2026-08-31 17:22:10",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225537035&orgId=9900035304&announcementTime=2026-08-31 17:22:10"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于开展外汇套期保值类衍生品交易业务的可行性分析报告",
+      "公告时间": "2026-08-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225529860&orgId=9900035304&announcementTime=2026-08-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于开展外汇套期保值业务的公告",
+      "公告时间": "2026-08-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225529859&orgId=9900035304&announcementTime=2026-08-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "第九届董事会第二次会议决议公告",
+      "公告时间": "2026-08-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225529858&orgId=9900035304&announcementTime=2026-08-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年半年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "公告时间": "2026-08-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225529857&orgId=9900035304&announcementTime=2026-08-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年半年度报告",
+      "公告时间": "2026-08-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225529856&orgId=9900035304&announcementTime=2026-08-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年半年度报告摘要",
+      "公告时间": "2026-08-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225529855&orgId=9900035304&announcementTime=2026-08-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于2026年第二次中期利润分配方案公告",
+      "公告时间": "2026-08-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225529854&orgId=9900035304&announcementTime=2026-08-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于2022年员工持股计划处置完毕暨终止公告",
+      "公告时间": "2026-08-11 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225466191&orgId=9900035304&announcementTime=2026-08-11 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于库存股注销完成暨股份变动的公告",
+      "公告时间": "2026-08-11 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225466190&orgId=9900035304&announcementTime=2026-08-11 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份解除质押的公告",
+      "公告时间": "2026-07-13 18:12:09",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225421642&orgId=9900035304&announcementTime=2026-07-13 18:12:09"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份质押的公告",
+      "公告时间": "2026-07-02 16:40:28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225405249&orgId=9900035304&announcementTime=2026-07-02 16:40:28"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份质押的公告",
+      "公告时间": "2026-06-24 17:38:08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225385610&orgId=9900035304&announcementTime=2026-06-24 17:38:08"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份解除质押的公告",
+      "公告时间": "2026-05-29 16:38:09",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225337835&orgId=9900035304&announcementTime=2026-05-29 16:38:09"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份质押的公告",
+      "公告时间": "2026-05-22 16:58:27",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225325171&orgId=9900035304&announcementTime=2026-05-22 16:58:27"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度及2026年第一次中期权益分派实施公告",
+      "公告时间": "2026-05-20 18:40:12",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225320390&orgId=9900035304&announcementTime=2026-05-20 18:40:12"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于注销库存股通知债权人的公告",
+      "公告时间": "2026-05-19 20:46:10",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225318288&orgId=9900035304&announcementTime=2026-05-19 20:46:10"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于选举产生第九届董事会职工代表董事的公告",
+      "公告时间": "2026-05-19 20:46:10",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225318287&orgId=9900035304&announcementTime=2026-05-19 20:46:10"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于公司董事会完成换届选举及聘任高级管理人员的公告",
+      "公告时间": "2026-05-19 20:46:10",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225318286&orgId=9900035304&announcementTime=2026-05-19 20:46:10"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年年度股东会决议公告",
+      "公告时间": "2026-05-19 20:46:10",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225318284&orgId=9900035304&announcementTime=2026-05-19 20:46:10"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "第九届董事会第一次会议决议公告",
+      "公告时间": "2026-05-19 20:46:10",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225318283&orgId=9900035304&announcementTime=2026-05-19 20:46:10"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年年度股东会法律意见书",
+      "公告时间": "2026-05-19 20:46:08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225318285&orgId=9900035304&announcementTime=2026-05-19 20:46:08"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于发行H股并上市的进展公告",
+      "公告时间": "2026-05-11 20:37:14",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225292871&orgId=9900035304&announcementTime=2026-05-11 20:37:14"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事提名人声明与承诺（周先意）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229263&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事候选人声明与承诺（孔昱）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229262&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事候选人声明与承诺（高圣平）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229261&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事候选人声明与承诺（胡善荣）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229260&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事候选人声明与承诺（许静）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229259&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事候选人声明与承诺（梁沪明）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229258&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事候选人声明与承诺（顾敏康）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229257&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事候选人声明与承诺（周先意）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229256&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事提名人声明与承诺（高圣平）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229255&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事提名人声明与承诺（许静）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229254&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事提名人声明与承诺（梁沪明）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229253&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事提名人声明与承诺（胡善荣）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229252&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事提名人声明与承诺（孔昱）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229251&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "独立董事提名人声明与承诺（顾敏康）",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229250&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于公司董事会换届选举的公告",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229249&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于召开2025年年度股东会的通知",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229248&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "第八届董事会第十七次会议决议公告",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229247&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于2026年第一次中期利润分配预案及提请股东会授权董事会制定2026年其他中期分红方案的公告",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229246&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年一季度报告",
+      "公告时间": "2026-04-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229244&orgId=9900035304&announcementTime=2026-04-29 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份质押的公告",
+      "公告时间": "2026-04-22 17:46:11",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225146410&orgId=9900035304&announcementTime=2026-04-22 17:46:11"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于增加投资者热线的公告",
+      "公告时间": "2026-04-17 17:28:08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225116499&orgId=9900035304&announcementTime=2026-04-17 17:28:08"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份质押的公告",
+      "公告时间": "2026-04-17 17:28:08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225116498&orgId=9900035304&announcementTime=2026-04-17 17:28:08"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份质押的公告",
+      "公告时间": "2026-04-03 17:18:28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225079148&orgId=9900035304&announcementTime=2026-04-03 17:18:28"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于董事、高级管理人员2025年度薪酬确认及2026年度薪酬方案的公告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059039&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于续聘会计师事务所的公告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059038&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度独立董事述职报告（胡善荣）",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059037&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度独立董事述职报告（高圣平）",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059036&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度独立董事述职报告（孔昱）",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059035&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度独立董事述职报告（许静）",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059034&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度独立董事述职报告（梁沪明）",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059033&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度独立董事述职报告（周先意）",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059032&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于举办2025年年度网上业绩说明会的公告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059031&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度可持续发展报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059030&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度内部控制审计报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059029&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度内部控制评价报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059028&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "《公司章程》（2026年3月）",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059027&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "《董事及高级管理人员薪酬管理制度》（2026年3月）",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059026&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于“质量回报双提升”行动方案的进展公告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059025&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于注销股份、减少注册资本及修订公司章程的公告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059024&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度董事会工作报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059023&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "第八届董事会第十六次会议决议公告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059022&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于2025年度利润分配预案公告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059021&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度募集资金存放、管理与使用情况的专项报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059020&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度募集资金存放、管理与使用情况鉴证报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059019&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "董事会审计委员会对会计师事务所2025年度履职情况评估及履行监督职责情况的报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059018&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度非经营性资金占用及其他关联资金往来情况的专项说明",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059017&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年度非经营性资金占用及其他关联资金往来情况汇总表",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059016&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "董事会关于独立董事独立性自查情况的专项意见",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059015&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年年度审计报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059014&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年年度报告",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059012&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年年度报告摘要",
+      "公告时间": "2026-03-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225059011&orgId=9900035304&announcementTime=2026-03-31 00:00:00"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "关于控股股东部分股份质押的公告",
+      "公告时间": "2026-03-10 17:28:11",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225003192&orgId=9900035304&announcementTime=2026-03-10 17:28:11"
+    }
+  ],
+  "sha256": "6b002de847228fe653aa1f748d8f03d67a233257819c0134c98c9afbd392eab4"
+}

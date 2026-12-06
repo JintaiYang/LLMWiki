@@ -1,0 +1,124 @@
+{
+  "fetched_at": "2026-12-06T20:41:44",
+  "items": [
+    {
+      "name": "income",
+      "rows": 26,
+      "cols": [
+        "SECUCODE",
+        "SECURITY_CODE",
+        "SECURITY_NAME_ABBR",
+        "ORG_CODE",
+        "ORG_TYPE",
+        "REPORT_DATE",
+        "REPORT_TYPE",
+        "REPORT_DATE_NAME"
+      ],
+      "ok": true
+    },
+    {
+      "name": "balance",
+      "rows": 24,
+      "cols": [
+        "SECUCODE",
+        "SECURITY_CODE",
+        "SECURITY_NAME_ABBR",
+        "ORG_CODE",
+        "ORG_TYPE",
+        "REPORT_DATE",
+        "REPORT_TYPE",
+        "REPORT_DATE_NAME"
+      ],
+      "ok": true
+    },
+    {
+      "name": "cashflow",
+      "rows": 26,
+      "cols": [
+        "SECUCODE",
+        "SECURITY_CODE",
+        "SECURITY_NAME_ABBR",
+        "ORG_CODE",
+        "ORG_TYPE",
+        "REPORT_DATE",
+        "REPORT_TYPE",
+        "REPORT_DATE_NAME"
+      ],
+      "ok": true
+    },
+    {
+      "name": "zygc",
+      "rows": 177,
+      "cols": [
+        "股票代码",
+        "报告日期",
+        "分类类型",
+        "主营构成",
+        "主营收入",
+        "收入比例",
+        "主营成本",
+        "成本比例"
+      ],
+      "ok": true
+    },
+    {
+      "name": "profile",
+      "ok": false,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    {
+      "name": "price",
+      "rows": 1039,
+      "cols": [
+        "日期",
+        "股票代码",
+        "开盘",
+        "收盘",
+        "最高",
+        "最低",
+        "成交量",
+        "成交额"
+      ],
+      "ok": true
+    },
+    {
+      "name": "dividend",
+      "rows": 7,
+      "cols": [
+        "实施方案公告日期",
+        "分红类型",
+        "送股比例",
+        "转增比例",
+        "派息比例",
+        "股权登记日",
+        "除权日",
+        "派息日"
+      ],
+      "ok": true
+    },
+    {
+      "name": "disclosure",
+      "rows": 8,
+      "cols": [
+        "代码",
+        "简称",
+        "公告标题",
+        "公告时间",
+        "公告链接"
+      ],
+      "ok": true
+    },
+    {
+      "name": "disclosure_q",
+      "rows": 2,
+      "cols": [
+        "代码",
+        "简称",
+        "公告标题",
+        "公告时间",
+        "公告链接"
+      ],
+      "ok": true
+    }
+  ]
+}

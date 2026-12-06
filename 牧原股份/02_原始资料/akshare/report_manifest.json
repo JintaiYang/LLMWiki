@@ -1,0 +1,606 @@
+{
+  "retrieved_at": "2026-12-06T09:10:20.455666+00:00",
+  "akshare_version": "1.16.99",
+  "reports": [
+    {
+      "id": "annual_2018_FY_1205942697",
+      "title": "2018年年度报告",
+      "date": "2019-03-27",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-03-27/1205942697.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2018_FY_1205942697.pdf",
+      "sha256": "890afd0fadf76992e8c0b1e3de6d7c027737d86fa2fc98669e5e11b16d52b751",
+      "pages": 267,
+      "txt": "02_原始资料/定期报告/annual_2018_FY_1205942697.txt"
+    },
+    {
+      "id": "annual_2019_FY_1207325910",
+      "title": "2019年年度报告",
+      "date": "2020-02-27",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-02-27/1207325910.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2019_FY_1207325910.pdf",
+      "sha256": "f005e7195703d90bbde1f841f8b8b99739c54df3ce2950fe2aada71a57002626",
+      "pages": 314,
+      "txt": "02_原始资料/定期报告/annual_2019_FY_1207325910.txt"
+    },
+    {
+      "id": "annual_2020_FY_1209868216",
+      "title": "2020年年度报告",
+      "date": "2021-04-30",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-04-30/1209868216.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2020_FY_1209868216.pdf",
+      "sha256": "4810e216f9362d66179cabcb6a227bb91e545471bc7f9536c837ccd7a4090e57",
+      "pages": 312,
+      "txt": "02_原始资料/定期报告/annual_2020_FY_1209868216.txt"
+    },
+    {
+      "id": "annual_2021_FY_1213254727",
+      "title": "2021年年度报告",
+      "date": "2022-04-30",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-30/1213254727.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2021_FY_1213254727.pdf",
+      "sha256": "82b82569d0471610685da8eaf76a9b354706f704b97028926f81aab30c2d5861",
+      "pages": 333,
+      "txt": "02_原始资料/定期报告/annual_2021_FY_1213254727.txt"
+    },
+    {
+      "id": "annual_2022_FY_1216647248",
+      "title": "2022年年度报告",
+      "date": "2023-04-28",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216647248.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2022_FY_1216647248.pdf",
+      "sha256": "f1f813b9b776eacfdcd1832d9c51c0c0bfa73bd645c24910f6dab63203fdd030",
+      "pages": 299,
+      "txt": "02_原始资料/定期报告/annual_2022_FY_1216647248.txt"
+    },
+    {
+      "id": "sales_2023_2023年12月份生猪销售简报_1218817267",
+      "title": "2023年12月份生猪销售简报",
+      "date": "2024-01-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-01-06/1218817267.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2023_2023年12月份生猪销售简报_1218817267.pdf",
+      "sha256": "3b2d16805d4fc198f7da8e921bc4755ad3870cbed1285a5a394b1bd49052e225",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2023_2023年12月份生猪销售简报_1218817267.txt"
+    },
+    {
+      "id": "sales_2024_2024年1-2月份生猪销售简报_1219241766",
+      "title": "2024年1-2月份生猪销售简报",
+      "date": "2024-03-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-06/1219241766.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年1-2月份生猪销售简报_1219241766.pdf",
+      "sha256": "be5db58e07e12e748bfcaed6fe6dc9e9c68199113006c69431984015e1d15d30",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年1-2月份生猪销售简报_1219241766.txt"
+    },
+    {
+      "id": "sales_2024_2024年3月份生猪销售简报_1219536347",
+      "title": "2024年3月份生猪销售简报",
+      "date": "2024-04-09",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-09/1219536347.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年3月份生猪销售简报_1219536347.pdf",
+      "sha256": "144fe82a39b160db809b5a5f2170d509fc38e7a3f704c343cb9c15375aa0af52",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年3月份生猪销售简报_1219536347.txt"
+    },
+    {
+      "id": "quarter_2024_2024年一季度报告_1219861327",
+      "title": "2024年一季度报告",
+      "date": "2024-04-27",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219861327.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2024_2024年一季度报告_1219861327.pdf",
+      "sha256": "50e9e4127c8eee3edea94c13c9381f5f636a365df09f8731a65ec67d4e690cb0",
+      "pages": 11,
+      "txt": "02_原始资料/定期报告/quarter_2024_2024年一季度报告_1219861327.txt"
+    },
+    {
+      "id": "annual_2023_FY_1219861302",
+      "title": "2023年年度报告",
+      "date": "2024-04-27",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219861302.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2023_FY_1219861302.pdf",
+      "sha256": "504e75272708990866030e46324e0f373ca7a52abadca561aaf00fcea1f1c469",
+      "pages": 281,
+      "txt": "02_原始资料/定期报告/annual_2023_FY_1219861302.txt"
+    },
+    {
+      "id": "sales_2024_2024年4月份生猪销售简报_1219985020",
+      "title": "2024年4月份生猪销售简报",
+      "date": "2024-05-07",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-05-07/1219985020.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年4月份生猪销售简报_1219985020.pdf",
+      "sha256": "b884a6a559528cc269c33ab9b12e22fe32613e8d958acac03506e03828dcea36",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年4月份生猪销售简报_1219985020.txt"
+    },
+    {
+      "id": "sales_2024_2024年5月份生猪销售简报_1220272130",
+      "title": "2024年5月份生猪销售简报",
+      "date": "2024-06-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-06-06/1220272130.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年5月份生猪销售简报_1220272130.pdf",
+      "sha256": "d159d6a8110f616d26a45fcf4f396d3073e887ad853baad88841167551dc45bf",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年5月份生猪销售简报_1220272130.txt"
+    },
+    {
+      "id": "sales_2024_2024年6月份生猪销售简报_1220542009",
+      "title": "2024年6月份生猪销售简报",
+      "date": "2024-07-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-07-06/1220542009.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年6月份生猪销售简报_1220542009.pdf",
+      "sha256": "99a1b419ec21ba5cdc922d584e8d82882040e616886c1c5be615bfdd8b34fbbf",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年6月份生猪销售简报_1220542009.txt"
+    },
+    {
+      "id": "semi_2024_H1_1220788951",
+      "title": "2024年半年度报告",
+      "date": "2024-08-03",
+      "kind": "semi",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-08-03/1220788951.PDF",
+      "pdf": "02_原始资料/定期报告/semi_2024_H1_1220788951.pdf",
+      "sha256": "bf61eb65abd04740a1d79fd2615c25ad0ed98b5186ed1ba2a653f5a3696a39bc",
+      "pages": 221,
+      "txt": "02_原始资料/定期报告/semi_2024_H1_1220788951.txt"
+    },
+    {
+      "id": "sales_2024_2024年7月份生猪销售简报_1220797342",
+      "title": "2024年7月份生猪销售简报",
+      "date": "2024-08-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-08-06/1220797342.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年7月份生猪销售简报_1220797342.pdf",
+      "sha256": "98445f2f621d9dcbcd757dd94d13d87dea2995e0acf480b587aa15da9cd6b84d",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年7月份生猪销售简报_1220797342.txt"
+    },
+    {
+      "id": "sales_2024_2024年8月份生猪销售简报_1221148490",
+      "title": "2024年8月份生猪销售简报",
+      "date": "2024-09-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-09-06/1221148490.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年8月份生猪销售简报_1221148490.pdf",
+      "sha256": "50014f203e514dabbc565103103ff46bfdbb8dd8197852aa06515d6d95ac27d3",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年8月份生猪销售简报_1221148490.txt"
+    },
+    {
+      "id": "sales_2024_2024年9月份生猪销售简报_1221343163",
+      "title": "2024年9月份生猪销售简报",
+      "date": "2024-10-09",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-10-09/1221343163.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年9月份生猪销售简报_1221343163.pdf",
+      "sha256": "149e2b2421d26507a53fda004b41ba19927ee27e2a37cceeef03e0af5e683d04",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年9月份生猪销售简报_1221343163.txt"
+    },
+    {
+      "id": "quarter_2024_2024年三季度报告_1221558041",
+      "title": "2024年三季度报告",
+      "date": "2024-10-30",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-10-30/1221558041.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2024_2024年三季度报告_1221558041.pdf",
+      "sha256": "a1882e63929b35053c031dd59e1a8e6ae7cea99778abb16e347cacb15e7b1b2b",
+      "pages": 11,
+      "txt": "02_原始资料/定期报告/quarter_2024_2024年三季度报告_1221558041.txt"
+    },
+    {
+      "id": "sales_2024_2024年10月份生猪销售简报_1221627005",
+      "title": "2024年10月份生猪销售简报",
+      "date": "2024-11-05",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-11-05/1221627005.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年10月份生猪销售简报_1221627005.pdf",
+      "sha256": "99fb5f9e5bfc460de88c7d69d4f4347ae91c2dcf12f414b98d1c50dcc0221248",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年10月份生猪销售简报_1221627005.txt"
+    },
+    {
+      "id": "sales_2024_2024年11月份生猪销售简报_1221939997",
+      "title": "2024年11月份生猪销售简报",
+      "date": "2024-12-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-12-06/1221939997.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年11月份生猪销售简报_1221939997.pdf",
+      "sha256": "c1965c5e45d6620392b21389204e6a634120e54ae87afabbfd0be713d7410827",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年11月份生猪销售简报_1221939997.txt"
+    },
+    {
+      "id": "sales_2024_2024年12月份生猪销售简报_1222245533",
+      "title": "2024年12月份生猪销售简报",
+      "date": "2025-01-07",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-01-07/1222245533.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2024_2024年12月份生猪销售简报_1222245533.pdf",
+      "sha256": "30cc0cc9f5ec29b28e49fac007db4b4ea86298b63453ec8dacb28219742762b7",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2024_2024年12月份生猪销售简报_1222245533.txt"
+    },
+    {
+      "id": "sales_2025_2025年1-2月份销售简报_1222744668",
+      "title": "2025年1-2月份销售简报",
+      "date": "2025-03-08",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-08/1222744668.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年1-2月份销售简报_1222744668.pdf",
+      "sha256": "51ccf2632f821f870aa461430ac8e7c5028236aef44a53339f28215b602a067b",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年1-2月份销售简报_1222744668.txt"
+    },
+    {
+      "id": "annual_2024_FY_1222845025",
+      "title": "2024年年度报告",
+      "date": "2025-03-20",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-20/1222845025.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2024_FY_1222845025.pdf",
+      "sha256": "b26c4441b34feef43d1124e6372fb858c8455f6851b19f31504a10fdc6ba4de5",
+      "pages": 273,
+      "txt": "02_原始资料/定期报告/annual_2024_FY_1222845025.txt"
+    },
+    {
+      "id": "sales_2025_2025年3月份销售简报_1223020387",
+      "title": "2025年3月份销售简报",
+      "date": "2025-04-08",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-08/1223020387.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年3月份销售简报_1223020387.pdf",
+      "sha256": "246ed66c9e8bb7acee3ec0e214bc1356ae03638367158637668fa76e16ceb0c8",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年3月份销售简报_1223020387.txt"
+    },
+    {
+      "id": "quarter_2025_2025年一季度报告_1223272850",
+      "title": "2025年一季度报告",
+      "date": "2025-04-25",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223272850.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2025_2025年一季度报告_1223272850.pdf",
+      "sha256": "e197acce8bc657fe06ad0ade1ceb0ca10045eda400bd36ef2ca75b9822898752",
+      "pages": 11,
+      "txt": "02_原始资料/定期报告/quarter_2025_2025年一季度报告_1223272850.txt"
+    },
+    {
+      "id": "sales_2025_2025年4月份销售简报_1223489194",
+      "title": "2025年4月份销售简报",
+      "date": "2025-05-08",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-05-08/1223489194.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年4月份销售简报_1223489194.pdf",
+      "sha256": "219afc41e4acb188fc6a5b5f722396beab6dcb600d58fcfdb8ec40c6d8243542",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年4月份销售简报_1223489194.txt"
+    },
+    {
+      "id": "sales_2025_2025年5月份销售简报_1223788945",
+      "title": "2025年5月份销售简报",
+      "date": "2025-06-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-06-06/1223788945.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年5月份销售简报_1223788945.pdf",
+      "sha256": "1eabcd70745f88fc7b3556b778ad9aa795d0333d4fcff9bf6db382ee4cda905f",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年5月份销售简报_1223788945.txt"
+    },
+    {
+      "id": "sales_2025_2025年6月份销售简报_1224091404",
+      "title": "2025年6月份销售简报",
+      "date": "2025-07-08",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-07-08/1224091404.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年6月份销售简报_1224091404.pdf",
+      "sha256": "e6dbc913efb2ff53dd268c7abe64327f8a274a20297153a5cb371ab68acfe54f",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年6月份销售简报_1224091404.txt"
+    },
+    {
+      "id": "sales_2025_2025年7月份销售简报_1224400568",
+      "title": "2025年7月份销售简报",
+      "date": "2025-08-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-08-06/1224400568.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年7月份销售简报_1224400568.pdf",
+      "sha256": "08f9531e0ca10e7f68a112191e20fcffa87d6c79ef1cf1066e29c32961306602",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年7月份销售简报_1224400568.txt"
+    },
+    {
+      "id": "semi_2025_H1_1224525611",
+      "title": "2025年半年度报告",
+      "date": "2025-08-21",
+      "kind": "semi",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-08-21/1224525611.PDF",
+      "pdf": "02_原始资料/定期报告/semi_2025_H1_1224525611.pdf",
+      "sha256": "491bb7819f9c1c165ae818bfdee0fcee8f19604953f3e208a3860410544dd140",
+      "pages": 197,
+      "txt": "02_原始资料/定期报告/semi_2025_H1_1224525611.txt"
+    },
+    {
+      "id": "sales_2025_2025年8月份销售简报_1224640987",
+      "title": "2025年8月份销售简报",
+      "date": "2025-09-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-09-06/1224640987.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年8月份销售简报_1224640987.pdf",
+      "sha256": "b23ba9ff312ff5963e4be38547249c04ea8b68ae36f41948fe46bdf4d7421ba0",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年8月份销售简报_1224640987.txt"
+    },
+    {
+      "id": "sales_2025_2025年9月份销售简报_1224703355",
+      "title": "2025年9月份销售简报",
+      "date": "2025-10-10",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-10/1224703355.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年9月份销售简报_1224703355.pdf",
+      "sha256": "9a3a409ba699516c55f8d14bffc12ce4a36fb77bffad8bb06719d34a8bc8a875",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年9月份销售简报_1224703355.txt"
+    },
+    {
+      "id": "quarter_2025_2025年三季度报告_1224777271",
+      "title": "2025年三季度报告",
+      "date": "2025-10-31",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-31/1224777271.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2025_2025年三季度报告_1224777271.pdf",
+      "sha256": "763a75614be1e733f03519d61c98f8fec96bc45f4f97c767b2129617bb804242",
+      "pages": 11,
+      "txt": "02_原始资料/定期报告/quarter_2025_2025年三季度报告_1224777271.txt"
+    },
+    {
+      "id": "sales_2025_2025年10月份销售简报_1224788383",
+      "title": "2025年10月份销售简报",
+      "date": "2025-11-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-11-06/1224788383.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年10月份销售简报_1224788383.pdf",
+      "sha256": "3c8587960c9baffe0bf9eb70c7630dd303fb94e6a5f66ddb8f0f8398b9c0e1ca",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年10月份销售简报_1224788383.txt"
+    },
+    {
+      "id": "sales_2025_2025年11月份销售简报_1224853292",
+      "title": "2025年11月份销售简报",
+      "date": "2025-12-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-12-06/1224853292.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年11月份销售简报_1224853292.pdf",
+      "sha256": "e0e583977266a6bc442d03e123f70e4474434a606f86f1b5b732f6b97f3ed30f",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年11月份销售简报_1224853292.txt"
+    },
+    {
+      "id": "sales_2025_2025年12月份销售简报_1224918783",
+      "title": "2025年12月份销售简报",
+      "date": "2026-01-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-01-06/1224918783.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2025_2025年12月份销售简报_1224918783.pdf",
+      "sha256": "9ea60239ed9d12dd6764165517c75b2be738ab363c345b1be9653601612f3466",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2025_2025年12月份销售简报_1224918783.txt"
+    },
+    {
+      "id": "sales_2026_2026年1月份销售简报_1224969408",
+      "title": "2026年1月份销售简报",
+      "date": "2026-02-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-02-06/1224969408.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年1月份销售简报_1224969408.pdf",
+      "sha256": "be930c924c4533e55ddcf754ee3686144cc2f2d46fc78dc7ff686a07dfcffe03",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年1月份销售简报_1224969408.txt"
+    },
+    {
+      "id": "sales_2026_2026年2月份销售简报_1224998404",
+      "title": "2026年2月份销售简报",
+      "date": "2026-03-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-06/1224998404.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年2月份销售简报_1224998404.pdf",
+      "sha256": "ac1c1219524cb4dafd90e064afbf8688030bbec25b99008053b9df37cdd80fa5",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年2月份销售简报_1224998404.txt"
+    },
+    {
+      "id": "annual_2025_FY_1225042507",
+      "title": "2025年年度报告",
+      "date": "2026-03-28",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225042507.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2025_FY_1225042507.pdf",
+      "sha256": "aa44a1f4244a6efbc6e54e7dbd4307235d39117bb4ff4d9590f386b02b0d9a04",
+      "pages": 253,
+      "txt": "02_原始资料/定期报告/annual_2025_FY_1225042507.txt"
+    },
+    {
+      "id": "sales_2026_2026年3月份销售简报_1225085025",
+      "title": "2026年3月份销售简报",
+      "date": "2026-04-09",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-09/1225085025.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年3月份销售简报_1225085025.pdf",
+      "sha256": "48033a6404931b4072aa99dd167fa78d5a56aa0f08467c4b7ceaab3c66a55bf7",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年3月份销售简报_1225085025.txt"
+    },
+    {
+      "id": "quarter_2026_2026年一季度报告_1225136604",
+      "title": "2026年一季度报告",
+      "date": "2026-04-22",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-22/1225136604.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2026_2026年一季度报告_1225136604.pdf",
+      "sha256": "a76c038a0478dc26a9ac68acb31607e326bc060bd9765a23ac293ab51bfaafea",
+      "pages": 11,
+      "txt": "02_原始资料/定期报告/quarter_2026_2026年一季度报告_1225136604.txt"
+    },
+    {
+      "id": "sales_2026_2026年4月份销售简报_1225279922",
+      "title": "2026年4月份销售简报",
+      "date": "2026-05-07",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-05-07/1225279922.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年4月份销售简报_1225279922.pdf",
+      "sha256": "5f6b592150a47558e2f35c323f9452c04bd7395e2c09e6ee88a5722d2b2221c8",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年4月份销售简报_1225279922.txt"
+    },
+    {
+      "id": "sales_2026_2026年5月份销售简报_1225354982",
+      "title": "2026年5月份销售简报",
+      "date": "2026-06-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-06-06/1225354982.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年5月份销售简报_1225354982.pdf",
+      "sha256": "ff7f049b6c0e1e5683cae073f968671fc41bbba06b8f6b0e4f900cf0d288853c",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年5月份销售简报_1225354982.txt"
+    },
+    {
+      "id": "sales_2026_2026年6月份销售简报_1225411958",
+      "title": "2026年6月份销售简报",
+      "date": "2026-07-07",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-07-07/1225411958.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年6月份销售简报_1225411958.pdf",
+      "sha256": "28a1dcfe2c3d549a31b91fd92b4247e62841822322675b75cb704b612cc17390",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年6月份销售简报_1225411958.txt"
+    },
+    {
+      "id": "sales_2026_2026年7月份销售简报_1225460373",
+      "title": "2026年7月份销售简报",
+      "date": "2026-08-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-06/1225460373.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年7月份销售简报_1225460373.pdf",
+      "sha256": "ef133de743408cf11310a40f8200ce706009923e6ffc6a994d6e4b1133d78607",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年7月份销售简报_1225460373.txt"
+    },
+    {
+      "id": "semi_2026_H1_1225485220",
+      "title": "2026年半年度报告",
+      "date": "2026-08-21",
+      "kind": "semi",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225485220.PDF",
+      "pdf": "02_原始资料/定期报告/semi_2026_H1_1225485220.pdf",
+      "sha256": "06f3f6284318122399c6cf1156f5a142c9b9abd8157c669ccd37bdb298002c53",
+      "pages": 196,
+      "txt": "02_原始资料/定期报告/semi_2026_H1_1225485220.txt"
+    },
+    {
+      "id": "sales_2026_2026年8月份销售简报_1225551030",
+      "title": "2026年8月份销售简报",
+      "date": "2026-09-08",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551030.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年8月份销售简报_1225551030.pdf",
+      "sha256": "3015eb99fd0e34f43256a17c41367e1132722cc40a1699ccb629cac3e5224ac5",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年8月份销售简报_1225551030.txt"
+    },
+    {
+      "id": "sales_2026_2026年9月份销售简报_1225600460",
+      "title": "2026年9月份销售简报",
+      "date": "2026-10-12",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-12/1225600460.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年9月份销售简报_1225600460.pdf",
+      "sha256": "b798cd5f6e9fbceb2d9148ebbf4ac9df78251857642fb336c46848a44200c6dc",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年9月份销售简报_1225600460.txt"
+    },
+    {
+      "id": "quarter_2026_2026年三季度报告_1225639870",
+      "title": "2026年三季度报告",
+      "date": "2026-10-30",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639870.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2026_2026年三季度报告_1225639870.pdf",
+      "sha256": "ba05a17c10c6b5729ff89efe9c6f55843067c9809ff30c9922ee99e8d5bfc28b",
+      "pages": 11,
+      "txt": "02_原始资料/定期报告/quarter_2026_2026年三季度报告_1225639870.txt"
+    },
+    {
+      "id": "sales_2026_2026年10月份销售简报_1225660101",
+      "title": "2026年10月份销售简报",
+      "date": "2026-11-06",
+      "kind": "sales",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225660101.PDF",
+      "pdf": "02_原始资料/销售简报/sales_2026_2026年10月份销售简报_1225660101.pdf",
+      "sha256": "ef0a1f7c5af13bc01df195dfbcdc59c78d52ac5c8571aa397aad8f3b22f95693",
+      "pages": 2,
+      "txt": "02_原始资料/销售简报/sales_2026_2026年10月份销售简报_1225660101.txt"
+    },
+    {
+      "id": "quarter_2026_Q3_1225706704",
+      "title": "2026年第三季度报告（更正后）",
+      "date": "2026-12-04",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706704.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2026_Q3_1225706704.pdf",
+      "sha256": "8d22db2b58eae77915d8d644afc8ec4f62c1d2225caad356fc11deb1a5720752",
+      "pages": 11,
+      "txt": "02_原始资料/定期报告/quarter_2026_Q3_1225706704.txt"
+    }
+  ],
+  "official": [
+    {
+      "file": "02_原始资料/官方/mara_2026_capacity_plan.html",
+      "url": "https://www.agri.cn/zx/hxgg/202605/t20260514_8836581.htm",
+      "sha256": "1e58920530c575451192f6c6884c1275f1357d54172633f2740a82661e7ff0f2",
+      "status": 200
+    },
+    {
+      "file": "02_原始资料/官方/gov_20260514_3750.html",
+      "url": "https://www.gov.cn/lianbo/202605/content_7068843.htm",
+      "sha256": "bdee9c8524745d2493bfbef6cb03c1f713f31b3d523e5a6b5b45009dded8b334",
+      "status": 200
+    },
+    {
+      "file": "02_原始资料/官方/nbs_2025_annual_livestock.html",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202601/t20260119_1962332.html",
+      "sha256": "2cc2228904ca58dab15ab66fdc122331875d79235eb2bdca31a5c86450983925",
+      "status": 200
+    },
+    {
+      "file": "02_原始资料/官方/nbs_2026h1_livestock.html",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202607/t20260716_1964140.html",
+      "sha256": "ffb093afa50b3c7745fd4d60b0848bd100afc92c2e010590e60a68335e4e176a",
+      "status": 200
+    },
+    {
+      "file": "02_原始资料/官方/nbs_2026q3_livestock.html",
+      "url": "https://www.stats.gov.cn/xxgk/jd/sjjd2020/202610/t20261019_1965646.html",
+      "sha256": "4944d45c12281af5f5732be4db763167b4a54b56d6b2be5cad893d0f1cf470eb",
+      "status": 200
+    },
+    {
+      "file": "02_原始资料/官方/mara_20260724_supply.html",
+      "url": "https://www.agri.cn/sj/scdt/202607/t20260727_8857809.htm",
+      "sha256": "e46cf2335ff29cc0e16dd62abd237f5ad3d37bd68d88fb3fb0e5aa2d4cc08321",
+      "status": 200
+    }
+  ],
+  "sha256": "d03b363c3129938c96eae25a9d41b223cbca1178755eb0015155cbc71de70155"
+}

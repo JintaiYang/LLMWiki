@@ -1,0 +1,15 @@
+{
+  "retrieved_on": "2026-12-05",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"error\": \"get_historical_data failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\"}"
+      }
+    ],
+    "structuredContent": {
+      "result": "{\"error\": \"get_historical_data failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\"}"
+    },
+    "isError": false
+  }
+}

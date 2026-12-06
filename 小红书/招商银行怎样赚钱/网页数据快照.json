@@ -1,0 +1,91 @@
+{
+  "source_url": "http://localhost:8000/stock.html?code=600036#group-pnl",
+  "unit": "亿元",
+  "scope": "集团",
+  "years": {
+    "2024": {
+      "loan": 2605.73,
+      "invInt": 849.24,
+      "pbcIb": 287.74,
+      "intInc": 3742.71,
+      "intExp": 1629.94,
+      "feeInc": 810.4,
+      "feeExp": 89.46,
+      "invest": 298.8,
+      "otherNi": 181.52,
+      "fv": 60.85,
+      "depInt": 1308.24,
+      "wholesaleInt": 321.7,
+      "opex": 1076.16,
+      "credit": 399.76,
+      "otherCost": 112.44,
+      "pretax": 1786.52,
+      "tax": 290.93,
+      "parent": 1483.91,
+      "minority": 11.68,
+      "opInc": 3374.88,
+      "nii": 2112.77,
+      "depBreak": {
+        "corpDemand": 207.62,
+        "corpTime": 565.47,
+        "retailDemand": 39.03,
+        "retailTime": 496.12
+      },
+      "wholesaleBreak": {
+        "interbank": 200.86,
+        "bond": 76.56,
+        "pbc": 44.28,
+        "other": 0.0
+      },
+      "opexBreak": {
+        "wage": 526.27,
+        "social": 80.13,
+        "staffOther": 74.48,
+        "daa": 89.55,
+        "admin": 305.73
+      }
+    },
+    "2025": {
+      "loan": 2335.47,
+      "invInt": 914.77,
+      "pbcIb": 263.27,
+      "intInc": 3513.51,
+      "intExp": 1357.58,
+      "feeInc": 842.65,
+      "feeExp": 90.07,
+      "invest": 368.37,
+      "otherNi": 180.04,
+      "fv": -81.6,
+      "depInt": 1078.69,
+      "wholesaleInt": 278.89,
+      "opex": 1079.52,
+      "credit": 395.86,
+      "otherCost": 110.01,
+      "pretax": 1789.93,
+      "tax": 278.67,
+      "parent": 1501.81,
+      "minority": 9.45,
+      "opInc": 3375.32,
+      "nii": 2155.93,
+      "depBreak": {
+        "corpDemand": 133.23,
+        "corpTime": 486.92,
+        "retailDemand": 13.94,
+        "retailTime": 444.6
+      },
+      "wholesaleBreak": {
+        "interbank": 200.01,
+        "bond": 53.83,
+        "pbc": 25.05,
+        "other": 0.0
+      },
+      "opexBreak": {
+        "wage": 526.8,
+        "social": 101.38,
+        "staffOther": 58.71,
+        "daa": 84.65,
+        "admin": 307.98
+      }
+    }
+  }
+}

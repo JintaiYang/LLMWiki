@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>伊利股份研究台</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="overview-title">伊利股份</h1>
+    <p id="overview-meta"></p>
+  </header>
+  <section id="overview"></section>
+  <section id="metrics">
+    <h2>财务指标</h2>
+    <div class="controls">
+      <select id="period-select"></select>
+      <select id="window-select">
+        <option value="annual">年度</option>
+        <option value="quarter">单季</option>
+        <option value="ttm">TTM</option>
+      </select>
+      <input id="metric-search" placeholder="搜索指标">
+    </div>
+    <p id="search-empty" hidden>没有匹配的指标</p>
+    <div id="metric-list"></div>
+    <canvas id="metric-chart" height="120"></canvas>
+    <button id="csv-button" type="button">导出 CSV</button>
+  </section>
+  <section id="flow">
+    <h2>利润流向</h2>
+    <div id="flow-list"></div>
+    <p id="flow-gap"></p>
+  </section>
+  <section id="segments">
+    <h2>产品结构</h2>
+    <div id="segment-list"></div>
+  </section>
+  <section id="cash">
+    <h2>现金与股东回报</h2>
+    <div id="cash-list"></div>
+  </section>
+  <section id="valuation">
+    <h2>估值实验室</h2>
+    <label>增速 g <input id="g-input" value="0.06"></label>
+    <label>永续增长 <input id="gterm-input" value="0.025"></label>
+    <label>折现率 <input id="r-input" value="0.09"></label>
+    <p id="valuation-status"></p>
+    <p id="per-share"></p>
+  </section>
+  <section id="sources">
+    <h2>数据来源</h2>
+    <div id="source-list"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

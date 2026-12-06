@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>伊利：经销商先打款，利润留在原奶价差里</title>
+<style>
+    
+:root {
+  --bg-primary: #F2F2F0;
+  --bg-secondary: #FFFFFF;
+  --bg-accent: #E5E5E5;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --accent-primary: #1A1A1A;
+  --accent-secondary: #E8F5E9;
+  --font-serif: 'Playfair Display', 'Times New Roman', Times, serif;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-sc: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+html[lang='zh'] .font-serif,
+.font-serif:lang(zh),
+.font-serif:lang(zh-CN) {
+  font-family: var(--font-serif-sc) !important;
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg { width: 100%; height: 100%; display: block; }
+    .font-serif { font-family: var(--font-serif); }
+    .page { min-height: 100vh; background: var(--bg-primary); }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .article-shell { max-width: 768px; margin: 0 auto; padding: 0 24px; }
+    .lang-en [data-locale="zh"], .lang-zh [data-locale="en"] { display: none !important; }
+
+    .site-header { width: 100%; padding: 32px 0; background: transparent; position: relative; z-index: 50; }
+    .site-header-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand-mark { width: 40px; height: 40px; padding: 6px; background: #000; color: #fff; border-radius: 12px; flex: none; }
+    .brand-title { font-family: var(--font-sans); font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: -0.02em; color: var(--text-primary); }
+    .nav-center { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary); }
+    .nav-right svg { width: 16px; height: 16px; }
+    .lang-link { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .lang-link.active { color: #000; font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .nav-center { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; transform: translateX(-50%); }
+      .nav-pill { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: all .2s ease; }
+      .nav-pill:hover { color: #000; background: rgba(0, 0, 0, 0.05); }
+      .nav-pill-icon { width: 16px; height: 16px; }
+    }
+
+    .breadcrumb { width: 100%; max-width: 1280px; padding: 16px 24px 32px; margin: 0 auto; }
+    .breadcrumb ol { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 14px; color: #6b7280; }
+    .breadcrumb a:hover { color: #000; }
+    .breadcrumb .separator { color: #9ca3af; }
+    .breadcrumb .current { color: #111827; font-weight: 500; }
+
+    .hero { padding: 32px 24px 48px; max-width: 1024px; margin: 0 auto; }
+    .industry-tag { display: inline-block; padding: 4px 12px; margin-bottom: 24px; border-radius: 999px; background: #eef2ff; color: #4f46e5; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5vw, 48px); line-height: 1.1; font-weight: 800; color: #111827; text-align: center; }
+    .hero p { margin: 0; font-size: clamp(18px, 2vw, 20px); line-height: 1.7; color: #6b7280; text-align: left; }
+
+    .canvas-section { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+    .canvas-grid-top { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(200px, auto)); gap: 12px; }
+    .canvas-grid-bottom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .canvas-card { height: 100%; min-height: 100%; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; overflow: hidden; }
+    .canvas-card-header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #f3f4f6; }
+    .canvas-card-header h2 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: #1A1A1A; }
+    .canvas-icon-wrap { position: relative; width: 24px; height: 24px; flex: none; }
+    .canvas-icon-bg { position: absolute; inset: 0; background: rgb(238 242 255); border-radius: 999px; }
+    .canvas-icon { position: absolute; inset: 5px; color: rgb(79 70 229); }
+    .canvas-card-content { flex: 1; padding: 16px; }
+    .canvas-card-content ul { margin: 0; padding-left: 18px; color: #6b7280; font-size: 14px; line-height: 1.8; }
+    .canvas-card-content li { margin-bottom: 4px; }
+
+    .insight-section { width: 100%; background: #fff; border-top: 1px solid #e5e7eb; padding: 80px 0 0; display: flex; justify-content: center; }
+    .insight-inner { width: 100%; max-width: 768px; padding: 0 24px 0; }
+    .insight-title { margin: 0 0 48px; text-align: center; font-size: 36px; font-weight: 800; color: #111827; }
+    .article-body { font-family: var(--font-sans); }
+    .article-body blockquote { margin: 0 0 32px; padding: 0 0 0 18px; border-left: 4px solid #d1d5db; color: #4b5563; }
+    .article-body blockquote p { margin: 0 0 12px; }
+    .article-body h2 { margin: 48px 0 18px; padding-left: 16px; border-left: 8px solid #4f46e5; font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: #111827; }
+    .article-body h3 { margin: 30px 0 12px; padding-left: 16px; border-left: 8px solid #000; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: #111827; }
+    .article-body p { margin: 0 0 18px; color: #4A5563; font-size: 18px; line-height: 1.9; letter-spacing: 0.01em; }
+    .article-body ul { margin: 0 0 18px; padding-left: 24px; color: #4A5563; }
+    .article-body li { margin-bottom: 8px; line-height: 1.9; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .article-body th { background: #f8fafc; color: #374151; }
+    .article-body a { color: #4f46e5; }
+    .article-body code { background: #f3f4f6; border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+
+    .live-link-wrap { padding: 36px 0 20px; text-align: center; }
+    .live-link { display: inline-flex; align-items: center; gap: 8px; color: #6b7280; font-size: 14px; font-weight: 500; border-bottom: 1px solid #d1d5db; padding-bottom: 2px; }
+    .live-link svg { width: 16px; height: 16px; }
+    .live-link:hover { color: #000; border-bottom-color: #000; }
+
+    .site-footer { width: 100%; background: #111111; padding: 96px 0 48px; border-top: 1px solid #111111; overflow: hidden; position: relative; margin-top: 0; }
+    .site-footer::before { content: 'BusinessModelCraft'; position: absolute; left: 24px; top: 24px; font-family: var(--font-serif); font-size: min(12vw, 128px); line-height: 0.8; color: #fff; opacity: 0.06; letter-spacing: -0.04em; white-space: nowrap; }
+    .site-footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin-left: auto; width: fit-content; }
+    .footer-link { display: flex; align-items: center; gap: 12px; color: #6b7280; font-size: 14px; font-weight: 500; }
+    .footer-link:hover { color: #fff; }
+    .footer-link-icon-wrap { width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,0.1); display: inline-flex; align-items: center; justify-content: center; }
+    .footer-link:hover .footer-link-icon-wrap { background: #fff; color: #000; }
+    .footer-link-icon-wrap svg { width: 16px; height: 16px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; display: flex; justify-content: center; color: #6b7280; font-size: 13px; }
+
+    @media (min-width: 768px) {
+      .footer-links { align-items: flex-end; }
+      .footer-bottom { justify-content: flex-end; }
+    }
+
+    @media (max-width: 1023px) {
+      .canvas-grid-top { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+      .canvas-slot[style] { grid-column: auto !important; grid-row: auto !important; }
+      .canvas-grid-bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .site-header-inner { align-items: flex-start; }
+      .brand-title { font-size: 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      .breadcrumb, .canvas-section, .insight-inner, .site-header-inner, .site-footer-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-right { margin-left: auto; }
+      .hero h1 { font-size: 36px; }
+      .insight-title { font-size: 30px; }
+      .article-body p { font-size: 17px; }
+      .canvas-grid-top { grid-template-columns: 1fr; }
+    }
+  
+.case-switch-wrap { display: inline-flex; align-items: center; margin-left: 8px; }
+.case-switch-wrap select { height: 36px; border-radius: 999px; border: 1px solid #e5e7eb; padding: 0 12px; background: #fff; color: #111; font-size: 14px; }
+</style>
+<style id="company-bar-style">
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+</style></head>
+<body class="page lang-zh" id="page-body">
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand external-link" data-href-en="index.html" data-href-zh="index.html" href="index.html">
+<span class="brand-mark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" width="14" x="5" y="5"></rect><path d="M9 5v14" stroke="currentColor" stroke-width="2"></path><path d="M15 5v14" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="brand-title">商业模式画布</span>
+</a>
+
+</div>
+</header><nav aria-label="切换公司" class="company-bar"><a class="company-chip" href="index.html">全部</a><a class="company-chip" href="eastroc.html">东鹏饮料</a><a class="company-chip is-current" href="yili.html">伊利</a><a class="company-chip" href="catl.html">宁德时代</a><a class="company-chip" href="united-imaging.html">联影医疗</a><a class="company-chip" href="apple.html">苹果</a><a class="company-chip" href="wuxi-apptec.html">药明康德</a><a class="company-chip" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<section class="hero">
+<span class="industry-tag">乳制品 / 包装食品</span>
+<h1 class="font-serif">伊利：经销商先打款，利润留在原奶价差里</h1>
+<p>伊利在年报里自称中国乳业第一。2025 年液体乳卖出 875.5 万吨，这条业务的收入仍少了 45.8 亿元。降价和更便宜的产品结构是主因，销量只占很小一块。利润修复是因为原奶成本降得比货架价更多。经销占收入的 96.3%，货款预付。2026 年上半年营收增长 4%，归母净利润下降 20%，澳优商誉减值 15.5 亿元。这是一门进入收获期的价差生意。第二曲线的溢价已经减掉。</p>
+</section>
+<section class="canvas-section">
+<div class="canvas-grid-top"><div class="canvas-slot" style="grid-column: 1; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>重要合作伙伴</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>优然牧业，持股 33.93%：原材料采购 156 亿元，占采购总额 25.96%，牧场利润很薄</li><li>全国经销商：占经销加直营收入的 96.3%，并用预付款承担库存</li><li>电商、商超、会员店：增速更快，应收账款更多，毛利率低于经销</li><li>新西兰与荷兰原料基地，印尼和泰国冷饮公司：业务是真的，相对 1,156 亿元营收仍然小</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 12h-4l-3 9-6-18-3 9H2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></span>
+</div>
+<h2>关键业务</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>守住牧场收购价和货架价之间的价差：材料少花 30.7 亿元，售价让出 22.9 亿元</li><li>维持经销商先款后货：经销毛利率高于直营约 6 个百分点</li><li>广告与铺市：销售费用 215 亿元，新品收入占比 16.4%</li><li>牧场资本开支留在优然，利润的 75.48% 分给股东</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" fill="none" stroke="currentColor" stroke-width="2"></path><path d="m3.3 7 8.7 5 8.7-5" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M12 22V12" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>核心资源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>全国常温经销网络和冷饮冰柜排面：液体乳产量 867 万吨</li><li>2008 年后积累的食品安全默认选项：新品牌一轮预算买不来</li><li>优然 33.93% 权益：156 亿元原奶采购留在联营牧场，上市公司净资产收益率 20.87%</li><li>经销商预付款：2025 年末合同负债 105.6 亿元</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 3; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="4" rx="1" stroke="currentColor" stroke-width="2" width="18" x="3" y="8"></rect><path d="M12 8v13" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16.5 8a2.5 2.5 0 1 0 0-5C14 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>价值主张</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>不靠冷柜也能完成的每日营养：液体乳销量 875.5 万吨，批发均价约 8,043 元/吨</li><li>父母愿意交给婴儿的配方：婴配粉零售额份额升 1.0 个百分点至 18.3%，公司称第一</li><li>冰柜前的当季冲动：冷饮收入 98.2 亿元，公司称份额连续 31 年第一</li><li>餐饮连锁要的稳定乳脂：面向专业客户的奶酪与乳脂收入增长 30% 以上</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 21-1.45-1.32C5.4 15.36 2 12.28 2 8.5A4.5 4.5 0 0 1 6.5 4 5 5 0 0 1 12 7a5 5 0 0 1 5.5-3A4.5 4.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.18Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户关系</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>高频习惯靠广告维持：销售费用 215 亿元，是研发费用的 23 倍</li><li>经销商用预付款换周转：前五名客户只占销售额 8.15%</li><li>电商和商超把关系推向应收账款：2026 年上半年应收款上升 36%</li><li>婴配粉把付款人和饮用者分开：父母决策，婴儿饮用，关系按年延续</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10 17h4V5H2v12h3" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M14 9h4l4 4v4h-2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="7" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle><circle cx="17" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle></svg></span>
+</div>
+<h2>渠道通路</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>经销为主：收入 1,103 亿元，毛利率 34.71%，先款后货</li><li>直营为辅：收入 42.4 亿元，毛利率 28.91%，收入增 27% 而毛利率下降</li><li>会员店、零食店、即时零售：2025 年这些渠道双位数增长，并不都接受预付款</li><li>合同负债中的货款从 120.7 亿元降到 105.6 亿元，预付意愿变弱</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 5; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户细分</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>家庭按箱囤常温奶：要安全和随手可得，2025 年液体乳仍占主营收入 61.5%</li><li>父母替婴儿做决定：金领冠与 Kabrita 卖的是焦虑下降，婴配粉零售额份额 18.3%</li><li>中老年人或他们的子女购买蛋白质：成人奶粉零售额份额 25.0%，公司称第一</li><li>冲动消费与茶饮烘焙连锁：冷饮收入 98.2 亿元，餐饮奶酪乳脂收入增长 30% 以上</li></ul>
+</div>
+</section></div></div><div class="canvas-grid-bottom"><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M2 7h20v10H2z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="16" cy="12" fill="currentColor" r="1"></circle></svg></span>
+</div>
+<h2>成本结构</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>直接材料占制造成本 76.71%：原奶价差决定赚不赚钱</li><li>销售费用率 18.63%，研发费用率 0.79%：钱花在品牌和渠道上</li><li>分红 87.3 亿元，购建长期资产 30.4 亿元：全国网络建成后的收获结构</li><li>2026 年上半年资产减值 24.6 亿元，其中澳优商誉减值 15.5 亿元</li></ul>
+</div>
+</section></div><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 7h6v6" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>收入来源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>液体乳 704 亿元、毛利率 31.43%：基本盘，收入下降 6.11%</li><li>奶粉及奶制品 328 亿元、毛利率 41.58%：增长 10.42%，吨价约 6.9 万元</li><li>冷饮 98 亿元、毛利率 37.89%：增长 12.63%，利润集中在夏季</li><li>客户端不集中：前五名客户只占销售额 8.15%</li></ul>
+</div>
+</section></div></div>
+</section>
+<section class="insight-section">
+<div class="insight-inner">
+<h2 class="insight-title font-serif">深度解析</h2>
+<blockquote>
+<p>2025 年，伊利卖出 875.5 万吨液体乳，这条业务的收入却少了 45.8 亿元。公司自己的拆解写得很清楚：降价拿走 22.9 亿元，产品结构滑向更便宜的组合拿走 18.1 亿元，销量只解释了 4.8 亿元。年报自称中国乳业第一的这家公司，2025 年全年营收 1,156 亿元，与 2024 年基本持平，比 2023 年的 1,258 亿元少了约 100 亿元。利润表在 2025 年修复了。2026 年上半年营收重新增长，归母净利润却下降 20%，缺口主要来自澳优乳业的商誉减值。[来源: 2025年报；2026年半年报]</p>
+</blockquote>
+<h2>一、解码商业基因</h2>
+<p>伊利卖的是一种可以按箱囤在家里的日常营养。常温液态奶不依赖冷柜也能存放，购买者用它完成的任务很具体：早餐、儿童加餐、办公室抽屉里的那一盒，出了质量问题不能怪到自己头上。2008 年之后，中国家庭对液态奶的第一要求仍是“这盒奶安全”。金典、伊利纯牛奶承担的是这件事。安慕希承担的是另一件事：一瓶可以当零食喝的常温酸奶，口味要新，货架上要永远买得到。</p>
+<p>付钱的人和喝奶的人，经常不是同一个人。婴幼儿配方奶粉的使用者是婴儿，决策者是父母，父母买的是焦虑的下降。金领冠，以及澳优旗下的羊奶粉品牌 Kabrita，卖的是更接近母乳的配方。儿童奶酪棒、学生奶粉也是同一结构。成人奶粉的场景再换一次：中老年人要蛋白质和骨骼营养，购买者往往是他们自己，或者是已经替父母做主的子女。欣活把这个任务产品化了。2025 年成人奶粉零售额份额 25.0%，比上年高 1.0 个百分点，公司称稳居第一。[来源: 2025年报]</p>
+<p>冷饮是冲动购买。巧乐兹、冰工厂靠的是冰柜位置和当季话题，不靠家庭月度计划。2025 年冷饮收入 98.2 亿元，同比增长 12.6%，公司称市场份额连续 31 年保持第一。餐饮端又是另一种客户：茶饮和烘焙采购的是稀奶油、马苏里拉和黄油的稳定供应，使用者是店里的顾客，付钱的是连锁品牌的供应链。2025 年面向餐饮专业客户的奶酪、乳脂收入同比增长 30% 以上。[来源: 2025年报]</p>
+<p>伊利同时经营四笔雇佣关系：家庭的安全囤货、父母的放心、路人的一时高兴、餐饮连锁的原料稳定。约束也很明确。它不会改成只做城市冷链鲜奶的区域乳企，那是另一种半径、另一种损耗。它也不会把上市公司做成牧场运营商。奶牛的重资产，有一块放在了外面。</p>
+<p>2025 年的收入桥，给这套主张泼了一盆冷水。公司在年报里用大量篇幅讲新品、功能奶和低温白奶，低温白奶营收增长 20% 以上，低温活性乳酸菌饮料增长 40% 以上，新品收入占到 16.4%。同一份年报的液体乳差异分析却写着：结构变化让收入减少 18.1 亿元，售价变化再减少 22.9 亿元。高端单品的故事是真的，它们没有大到盖住基础白奶的降价和降档。消费者雇伊利完成的任务里，有一项突然变得更重要了：同样安全的前提下，少花一点钱。[来源: 2025年报]</p>
+<h2>二、赚钱的逻辑</h2>
+<blockquote>
+<p><strong>业务快照</strong></p>
+<table>
+<tr>
+<th>指标</th>
+<th>数值</th>
+</tr>
+<tr>
+<td>营业收入（2025 年全年）</td>
+<td>1,156.4 亿元，同比 +0.2%</td>
+</tr>
+<tr>
+<td>归母净利润</td>
+<td>115.7 亿元，同比 +36.8%</td>
+</tr>
+<tr>
+<td>扣非归母净利润</td>
+<td>110.7 亿元，同比 +84.1%</td>
+</tr>
+<tr>
+<td>毛利率</td>
+<td>34.58%（按营业收入与营业成本计算；2024 年同期 33.88%）</td>
+</tr>
+<tr>
+<td>销售费用率</td>
+<td>18.63%</td>
+</tr>
+<tr>
+<td>经营现金流</td>
+<td>143.4 亿元</td>
+</tr>
+<tr>
+<td>购建长期资产支付的现金</td>
+<td>30.4 亿元</td>
+</tr>
+<tr>
+<td>现金分红</td>
+<td>87.29 亿元，占归母净利润 75.48%</td>
+</tr>
+<tr>
+<td>加权平均净资产收益率</td>
+<td>20.87%</td>
+</tr>
+</table>
+<p>[来源：伊利股份 2025 年年度报告，2026-04-30]</p>
+</blockquote>
+<p>主营业务按产品分成三块，外加一条几乎不赚钱的“其他”。2025 年液体乳收入 704.2 亿元，毛利率 31.43%，收入下降 6.11%，仍占主营业务收入的 61.5%。奶粉及奶制品收入 327.7 亿元，毛利率 41.58%，增长 10.42%。冷饮收入 98.2 亿元，毛利率 37.89%，增长 12.63%。“其他”收入 15.3 亿元，毛利率只剩 1.78%。[来源: 2025年报]</p>
+<p>把吨数和收入放在一起，批发均价大致是：液体乳 8,043 元/吨，奶粉及奶制品 69,201 元/吨，冷饮 15,510 元/吨。三个数字都是用年报披露的主营收入除以销售量算出的，公司没有直接公布牌价。液体乳一吨只有八千出头，基本盘是低单价、大吨位。奶粉一吨接近七万元，是因为婴幼儿配方和部分深加工产品把均价拉高了。吨价越高的那一筐，毛利率越高。[来源: 2025年报]</p>
+<p>液体乳的利润修复写在成本里。2025 年这条业务的成本下降 34.8 亿元，其中销量减少只解释 4.1 亿元，材料价格和产品结构解释了 30.7 亿元。售价让掉的 22.9 亿元，小于成本下降的幅度，液体乳毛利率仍比上年高 0.45 个百分点。合并口径的营业成本下降 0.85%，毛利率从 33.88% 升到 34.58%。原奶宽松的时候，伊利赚的是价差：货架价可以降，只要牧场报价降得更多。[来源: 2025年报]</p>
+<p>成本结构把这件事写死了。液体乳及乳制品制造业的成本里，直接材料占 76.71%，直接人工 3.44%，制造费用 12.40%，装卸运输费 7.45%。这是一门材料驱动的生意。品牌决定价差能不能留下，卡车和工厂决定材料能不能变成全国货架上的盒子。研发费用 9.15 亿元，只占营业收入的 0.79%，研发人员 643 人，占总人数 1.03%。销售费用 215.4 亿元，是研发费用的 23 倍。公司在职员工合计 62,666 人。关键开支落在广告、渠道和原奶上。[来源: 2025年报]</p>
+<p>渠道选择比“线上加线下”这句空话具体得多。2025 年经销收入 1,103.1 亿元，毛利率 34.71%；直营收入 42.4 亿元，毛利率 28.91%。经销占这两块收入的 96.3%。直营收入增长 27.4%，毛利率却下降 3.55 个百分点。把货卖给经销商，比自己卖给终端更赚钱。经销商先把货款打过来，公司再发货。合同负债科目下的货款，2024 年末 120.7 亿元，2025 年末 105.6 亿元。公司解释 2025 年经营现金流同比下降 34%，主要原因就是预收经销商货款的下降幅度比上年更大，同时薪酬、税费和捐赠的现金流出增加。现金流仍然有 143.4 亿元，高于归母净利润。模式还在，垫资的意愿弱了一截。[来源: 2025年报]</p>
+<p>2025 年利润的质量比 2024 年好，增长的成色要分开看。2024 年归母净利润 84.5 亿元里，扣非只有 60.1 亿元，非经常性损益中有 25.6 亿元资产处置收益。2025 年扣非净利润 110.7 亿元，占归母净利润的绝大部分，资产处置收益几乎消失。政府补助仍贡献了 10.5 亿元非经常性损益。读 2025 年，应该读扣非的 110.7 亿元，不应该把“净利润增长 37%”理解成销量回来了。销量没有回来。液体乳销售量下降 1.92%，生产量下降 4.03%，库存量下降 25.44%。公司少生产、清库存，靠成本下降把利润做回去。[来源: 2025年报]</p>
+<p>股东回报规划把阶段判断写进了决议。2025 至 2027 年，每年现金分红不低于当年归母净利润的 75%，且每股不低于 2024 年度的 1.22 元。2025 年中期已派 30.36 亿元（每股 0.48 元），年末预案再派每股 0.90 元、56.93 亿元，全年合计 87.29 亿元，折合每股 1.38 元，占净利润 75.48%。购建长期资产的现金只有 30.4 亿元，上年同期是 39.8 亿元。分红已经明显高于资本开支。网铺完之后，增量资本不再优先回到新工厂。[来源: 2025年报]</p>
+<p>2026 年上半年，价差和收购溢价走了相反的方向。营业收入 643.3 亿元，同比增长 4.13%。营业成本增长 3.51%，按收入和成本计算的毛利率 36.43%，上年同期 36.05%。销售费用几乎没动，只增 0.87%。利润总额从 82.7 亿元降到 73.1 亿元，少了 9.6 亿元。资产减值损失 24.56 亿元，上年同期 3.37 亿元，多提了 21.2 亿元。其中澳优乳业商誉减值 15.47 亿元。澳优资产组账面价值 95.28 亿元，测试给出的可收回金额 69.14 亿元，减值金额 26.14 亿元。公司写明商誉减少的原因就是这笔计提。归母净利润 57.6 亿元，同比下降 20.0%。毛利率仍在扩大，拉低利润的是收购溢价的减值。[来源: 2026年半年报]</p>
+<p>上半年三条产品线的毛利率，不能拿来和 2025 年全年直接比，冷饮和春节备货都有季节性。只记录水平：液体乳收入 365.9 亿元，按收入与成本计算的毛利率 34.15%；奶粉及奶制品 168.5 亿元，毛利率 41.25%；冷饮 90.7 亿元，毛利率 39.06%。公司称液体乳的营收和销量都比上年同期提升。冷饮上半年已经做到 90.7 亿元，2025 年全年是 98.2 亿元。夏季还没走完，这组数字不能当成增速。它记录的是 2026 年冷饮旺季的开局。[来源: 2026年半年报；2025年报]</p>
+<h2>三、增长飞轮与护城河</h2>
+<p>还能转的飞轮是购买习惯。广告把“伊利”留在购买清单的前两个位置，零售终端因此必须有货，经销商的库存周转得动，才愿意提前打款。打来的现金支撑下一轮广告和铺市。2025 年销售费用率仍有 18.63%，前五名客户只占销售总额的 8.15%，没有单一超市能卡住公司。营收已经连续两年停在 1,150 亿元附近，这个循环守得住份额，不会自动再加速。[来源: 2025年报]</p>
+<p>护城河里真正难买的，是常温奶的全国经销网络，加上冷饮冰柜的位置。常温奶可以走普通卡车，铺到县城小店。低温鲜奶的半径受冷链和保质期限制，区域乳企能在一座城市里打得很凶，很难用同样的成本打到全国。冷饮连续 31 年的份额第一，对应的是冰柜里的排面，后来者即使有预算，也要一个夏天一个夏天地把柜子抢回来。截至 2025 年末，公司称全球有 77 个生产基地，综合产能 1,600 余万吨/年，产品销往 80 余个国家和地区。产能口径和液体乳吨数不能直接相除，开工率因此算不出来。能确定的是，液体乳 2025 年生产了 867 万吨，工厂和经销已经铺到全国。[来源: 2025年报]</p>
+<p>给一个新进入者 100 亿美元、三年时间，复制不了这件事。经销商关系、食品安全上的品牌默认选项、冰柜排面，都是时间堆积的。给行业里已经拥有另一套全国网络的对手同样一笔钱，结论不同。液体乳、常温液态奶的零售额份额，公司只披露“稳居第一”，没有给出具体百分点。婴幼儿配方奶粉 18.3%，成人奶粉 25.0%，公司称这两项第一。奶酪线下份额 19.1%，年报只写了比上年高 0.1 个百分点，没有写名次。第二名仍在场上。这道护城河对后来的新品牌有效。价格竞争是另一回事，2025 年液体乳降价 22.9 亿元已经发生。[来源: 2025年报]</p>
+<p>还有一层结构上的拆分，比广告更值得看。原料奶通过利益联结机制采购，其中一大块来自联营企业优然牧业（China Youran Dairy Group Limited）。伊利持股 33.93%，用权益法核算，不并表。2025 年向优然采购原材料 156.2 亿元，加上少量服务，占年度采购总额的 25.96%，也就是前五名供应商里那笔关联采购的全部。优然自己 2025 年营业收入 222.8 亿元，净利润 1.63 亿元，上一年亏损 3.60 亿元。资产合计 428.9 亿元，负债合计 306.8 亿元，归属于母公司股东权益 112.7 亿元。牧场是重资产、薄利润。品牌和加工留在上市公司，2025 年净资产收益率 20.87%。可口可乐把罐装厂留给装瓶商，自己留浓缩液。伊利的 77 个基地仍在表内，奶牛的大头资本开支有一块留在了联营公司。[来源: 2025年报]</p>
+<p>这个安排是防御，也是飞轮的边界。原奶便宜时，上市公司毛利率上升，优然这种牧场的利润很薄，2025 年它刚刚从亏损里回到 1.6 亿元。飞轮的自增强停在“全国都买得到”这一层。直接材料占成本的 77%，多卖一吨就要多买一吨原奶。用户翻倍不会让下一盒奶的品质自动变好。铺全国网络时，规模摊薄的是广告和工厂。网络铺完之后，新增的一吨不再摊薄这些固定成本，只是把原奶采购再做一次。[来源: 2025年报]</p>
+<h2>四、风险与隐忧</h2>
+<p>价差一旦合上，利润表会先改写。2025 年生鲜乳价格在公司的描述里只是同比微跌，液体乳成本却因材料和结构下降了 30.7 亿元，售价同时让掉 22.9 亿元。宽松供给把两边都往下按，成本按得更重，价差张开。公司对 2026 年的判断是原奶供需形势比 2025 年“向好”。对整个行业，平衡可能是好事。对一个材料占成本 77% 的买家，供给收紧通常意味着采购价不再帮忙。2026 年上半年毛利率还没有收窄。反转尚未发生。价差会不会一直张开，年报没有承诺。[来源: 2025年报；2026年半年报]</p>
+<p>渠道正在从“先打款”滑向“后收款”。经销仍占绝对大头，2026 年上半年经销收入 607.8 亿元。同一时期应收账款升到 40.8 亿元，比上年末高 36%，公司的解释是应收电商和商超的货款增加了。直营的毛利率已经比经销低将近 6 个百分点。会员店、零食店、即时零售在 2025 年做到了双位数增长，这些渠道不一定接受“先款后货”。合同负债若沿着 2024 年末 120.7 亿元、2025 年末 105.6 亿元的方向继续降，经营现金流里那截免费垫资会变短。2026 年上半年经营现金流反而同比大增，原因是销售收现增加、购买商品的现金流出减少，应付票据也在上升。现金管理可以掩盖一两个半年。终端握在谁手里，谁就更有资格让伊利赊账。[来源: 2026年半年报；2025年报]</p>
+<p>原奶供应集中在少数对手方。前五名供应商占采购总额的 40%，其中优然一家就占约 26%。优然负债 307 亿元，净利润率按 1.63 亿元对 222.8 亿元计算，只有 0.7%。牧场现金流一旦紧，品质、交奶的稳定性、或者向股东要支持，都会直接碰到伊利的成本。牧场放在表外，上市公司的资产因此轻一些。那 156 亿元采购仍在成本里。[来源: 2025年报]</p>
+<p>澳优要分成已经入账的损失，和还没结束的品类约束。收购形成的商誉原值 51.34 亿元，2026 年 6 月末减值准备累到 45.38 亿元，剩下约 5.97 亿元。大额减值已经进了 2026 年上半年的利润表。同样体量的商誉减值，账面余额已经不够再来一次。还活着的问题是婴幼儿配方的现金流，能不能支撑公司仍在讲的下一段增长。2025 年婴幼儿配方零售额份额 18.3%，提升 1.0 个百分点，升到第一。羊奶粉份额 34.6%，提升 3.0 个百分点，婴幼儿羊奶粉收入增长 50.7%。份额在涨，资产组仍被判定只值 69.14 亿元，测试使用的预测期收入增长率是 5.05% 到 7.16%，毛利率 37.53% 到 43.36%，折现率 10.27%。份额第一和收购对价过高，可以同时成立。父母的焦虑还在，新生儿的数量决定了这盘生意的天花板，会计已经按这个天花板重估过一次。[来源: 2026年半年报；2025年报]</p>
+<p>治理上另有一笔。公司明确写了：无控股股东，无实际控制人。董事长兼总裁潘刚持股 2.87 亿股，占总股本 4.53%，其中 2.28 亿股处于质押。第一大股东呼和浩特投资持股 8.51%。原奶价差不随质押变化。在没有实际控制人的股权结构里，董事长个人的杠杆和上市公司的决策离得很近。[来源: 2025年报]</p>
+<h2>五、终局</h2>
+<p>伊利最接近的终局，是规模报酬在全国网络建成之后开始走平，再往上加吨，回报不再自动变厚。铺货阶段，广告和工厂是固定成本，多一吨就多摊薄一点。这个阶段已经过去。2025 年购建长期资产只花了 30.4 亿元，分红 87.3 亿元，扣非净利润 110.7 亿元。增量的成本主要是原奶和运费，这两项随吨数线性上升。用户多一倍，下一盒金典不会因此更好喝。多一个持卡人，Visa 对所有商户都更有用。多一个喝奶的人，不会让其他家庭的那箱奶变得更难替代。[来源: 2025年报]</p>
+<p>常温奶的全国格局已经稳定，先发优势兑现成了冰柜、经销商和默认品牌。还在累积的，是几块小很多的业务：成人奶粉份额 25% 还在升，面向餐饮的奶酪和乳脂增长 30% 以上，印尼、泰国的冷饮在本地继续长，新西兰和荷兰基地把乳铁蛋白、乳清蛋白、羊奶粉原料卖给配方和功能食品行业。这些是期权。期权的分母是 1,156 亿元的营收，奶粉及奶制品这一块也才 328 亿元，而且这 328 亿元里包含了刚刚被减值的澳优。[来源: 2025年报；2026年半年报]</p>
+<p>公司认为人均奶类消费仍远低于全球和亚洲平均水平，并认为消费量与人均 GDP 相关。年报没有给出那两个平均水平的具体数字，判断只能停在方向上：液态奶的吨数还能长，但 2023 年到 2025 年的营收轨迹说明，吨数增长可以被降价和降档吃掉。2026 年上半年营收增速回到 4%，液体乳销量和收入一同回升，是停滞之后的第一段缓和。缓和发生时，利润却因为减值下降。基本盘的价差还在，增长故事的溢价已经被会计师减掉了。[来源: 2025年报；2026年半年报]</p>
+<p>这是一门好生意。全国习惯、经销商预付款和原奶价差能够同时成立，支撑 20% 出头的净资产收益率，并把七成以上的利润分掉。复利机器要求下一吨比上一吨更赚钱，或者客户越多、产品本身越难被替代。伊利的下一吨仍然要买原奶。货架上还有另一家全国品牌的同样一箱纯牛奶，2025 年的降价说明消费者换得动。[来源: 2025年报]</p>
+<h2>六、总结与点评</h2>
+<p>把画布收成一句话：伊利把回报薄的奶牛放在优然，把回报厚的品牌和工厂留在上市公司，再让经销商用预付款承担一部分库存。三段对上三段不同的资本成本，这是这门模式里真正精巧的配合。2025 年优然净利润 1.6 亿元、伊利净资产收益率 20.87%、合同负债仍有 106 亿元，三张表同时成立。[来源: 2025年报]</p>
+<p>隐藏的矛盾是，增长叙事和两份正式文件各说各话。新品、羊奶粉、海外冷饮都有真实的增长率。股东回报规划要求三年内把至少 75% 的利润分掉，商誉测试认定澳优资产组不值账面。前一份文件承认主业进入收获期，后一份文件承认第二曲线的买价过高。两份文件比新品发布会更接近管理层的真实约束。[来源: 2025年报；2026年半年报]</p>
+<p>会让整张画布转向的变量只有价差。原奶继续宽松，货架价即使再让一截，毛利率仍能守住，分红规划就有现金支持。原奶转紧而终端价格因为竞争让不回去，20% 的净资产收益率会先掉，经销商看到周转变慢，预付款会跟着变少。习惯留得住复购，留不住成本。澳优的减值已经把“用奶粉再造一个伊利”从账上拿掉了。剩下的伊利，就是这箱常温奶还能把价差留住多久。[来源: 2025年报；2026年半年报]</p>
+</div>
+</section>
+</main>
+</body>
+</html>

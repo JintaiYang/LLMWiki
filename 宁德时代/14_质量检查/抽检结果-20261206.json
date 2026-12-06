@@ -1,0 +1,216 @@
+{
+  "seed": 20261206,
+  "total_extracted": 116,
+  "sample_size": 18,
+  "samples": [
+    {
+      "id": 116,
+      "label": "研究日",
+      "reported_value": 2026.0,
+      "unit": "",
+      "raw_text": "研究日：2026年12月6日；行情截至12月4日收盘，财务截至2026年三季度。全球动力装机更新至10月，储能行业出货至前三季度，最新公司需求新闻至12月4日。金额默认亿元人民币；每股人民币元，H股价格标港元；电量GWh。",
+      "line_number": 13,
+      "category": "日期/元数据误提取",
+      "review": "已核原文日期，不计入财务事实认证"
+    },
+    {
+      "id": 3,
+      "label": "H股收盘 · 采用值",
+      "reported_value": 302.8,
+      "unit": "",
+      "raw_text": "| H股收盘 | 302.80港元 | 腾讯与iFinD一致；12月4日 |",
+      "line_number": 24,
+      "category": "事实",
+      "fetched_value": 302.8,
+      "fetched_source": "腾讯12/4 H股收市报价",
+      "fetched_value2": 302.8,
+      "fetched_source2": "iFinD同日收盘"
+    },
+    {
+      "id": 9,
+      "label": "注册总股本 · 口径",
+      "reported_value": 11.0,
+      "unit": "",
+      "raw_text": "| 注册总股本 | 46.27249686亿股 | 11月底证券月报法定数 |",
+      "line_number": 28,
+      "category": "日期/元数据误提取",
+      "review": "已核原文日期，不计入财务事实认证"
+    },
+    {
+      "id": 32,
+      "label": "收入 · 当期",
+      "reported_value": 4421.37,
+      "unit": "",
+      "raw_text": "| 收入 | 4,421.37 | 2,830.72 | +56.19% |",
+      "line_number": 146,
+      "category": "事实",
+      "fetched_value": 4421.37424,
+      "fetched_source": "2026Q3 PDF1；单位千元转亿元",
+      "fetched_value2": 4421.3742,
+      "fetched_source2": "iFinD 2026Q3"
+    },
+    {
+      "id": 35,
+      "label": "归母利润 · 上年同期",
+      "reported_value": 490.34,
+      "unit": "",
+      "raw_text": "| 归母利润 | 645.30 | 490.34 | +31.60% |",
+      "line_number": 147,
+      "category": "事实",
+      "fetched_value": 490.34109,
+      "fetched_source": "2026Q3 PDF10上期归母利润",
+      "fetched_value2": 490.34109,
+      "fetched_source2": "AKShare新浪20250930"
+    },
+    {
+      "id": 41,
+      "label": "CFO · 上年同期",
+      "reported_value": 806.6,
+      "unit": "",
+      "raw_text": "| CFO | 616.25 | 806.60 | −23.60% |",
+      "line_number": 150,
+      "category": "事实",
+      "fetched_value": 806.6043,
+      "fetched_source": "2026Q3 PDF11上期CFO",
+      "fetched_value2": 806.6043,
+      "fetched_source2": "AKShare新浪20250930"
+    },
+    {
+      "id": 45,
+      "label": "合并简化现金剩余 · 上年同期",
+      "reported_value": 505.73,
+      "unit": "",
+      "raw_text": "| 合并简化现金剩余 | 194.58 | 505.73 | 明显下降 |",
+      "line_number": 152,
+      "category": "派生计算/模型",
+      "fetched_value": 505.7265,
+      "fetched_source": "Q3 PDF11—12上期CFO减CapEx；计算"
+    },
+    {
+      "id": 50,
+      "label": "2028—2031利润增速 · 乐观",
+      "reported_value": 12.0,
+      "unit": "%",
+      "raw_text": "| 2028—2031利润增速 | 0% | 8% | 12% |",
+      "line_number": 247,
+      "category": "估值或预警假设",
+      "review": "已核参数及明确标注，不称外部验证的事实"
+    },
+    {
+      "id": 59,
+      "label": "股息分配率假设 · 乐观",
+      "reported_value": 55.0,
+      "unit": "%",
+      "raw_text": "| 股息分配率假设 | 40% | 50% | 55% |",
+      "line_number": 250,
+      "category": "估值或预警假设",
+      "review": "已核参数及明确标注，不称外部验证的事实"
+    },
+    {
+      "id": 70,
+      "label": "统一基准股权折现率r · 乐观",
+      "reported_value": 8.0,
+      "unit": "%",
+      "raw_text": "| 统一基准股权折现率r | 8% | 8% | 8% |",
+      "line_number": 254,
+      "category": "估值或预警假设",
+      "review": "已核参数及明确标注，不称外部验证的事实"
+    },
+    {
+      "id": 77,
+      "label": "基准 · 假设DPS",
+      "reported_value": 9.72,
+      "unit": "",
+      "raw_text": "| 基准 | 19.45 | 9.72 | 311.20 | 309.92 | 64.43% |",
+      "line_number": 267,
+      "category": "派生计算/模型",
+      "fetched_value": 9.724999309233299,
+      "fetched_source": "模型基准DPS；假设结果"
+    },
+    {
+      "id": 84,
+      "label": "乐观 · 十年现金流加终值折现",
+      "reported_value": 567.45,
+      "unit": "",
+      "raw_text": "| 乐观 | 24.85 | 13.67 | 497.06 | 567.45 | 64.99% |",
+      "line_number": 268,
+      "category": "派生计算/模型",
+      "fetched_value": 567.4526152636491,
+      "fetched_source": "模型乐观DCF；假设结果"
+    },
+    {
+      "id": 95,
+      "label": "基准现金估值，元/股 · 9%",
+      "reported_value": 264.15,
+      "unit": "",
+      "raw_text": "| 基准现金估值，元/股 | 459.59 | 371.80 | 309.92 | 264.15 | 229.07 |",
+      "line_number": 292,
+      "category": "派生计算/模型",
+      "fetched_value": 264.15235537070174,
+      "fetched_source": "模型r9%基准；假设结果"
+    },
+    {
+      "id": 97,
+      "label": "对A股的条件股息年化回报 · 6%",
+      "reported_value": 15.31,
+      "unit": "%",
+      "raw_text": "| 对A股的条件股息年化回报 | 15.31% | 13.61% | 12.22% | 11.06% | 10.06% |",
+      "line_number": 293,
+      "category": "派生计算/模型",
+      "fetched_value": 15.31469193139157,
+      "fetched_source": "模型r6%股息IRR；假设结果"
+    },
+    {
+      "id": 104,
+      "label": "基准现金估值 · 人民币元/股",
+      "reported_value": 309.92,
+      "unit": "",
+      "raw_text": "| 基准现金估值 | 309.92 | 需要65%转化、后续增长和终值成立 |",
+      "line_number": 316,
+      "category": "派生计算/模型",
+      "fetched_value": 309.9195649597482,
+      "fetched_source": "模型基准DCF；假设结果"
+    },
+    {
+      "id": 107,
+      "label": "悲观静态PE参照 · 人民币元/股",
+      "reported_value": 182.61,
+      "unit": "",
+      "raw_text": "| 悲观静态PE参照 | 182.61 | 利润降至650亿元的盈利比较 |",
+      "line_number": 318,
+      "category": "派生计算/模型",
+      "fetched_value": 182.61387591782528,
+      "fetched_source": "模型悲观静态PE；假设结果"
+    },
+    {
+      "id": 111,
+      "label": "动力优势保持 · 研究预警，非机械交易规则",
+      "reported_value": 3.0,
+      "unit": "",
+      "raw_text": "| 动力优势保持 | 有最新份额支持 | 每半年 | 同口径份额下降超过3个百分点并持续两个半年，复核客户和区域 |",
+      "line_number": 376,
+      "category": "估值或预警假设",
+      "review": "已核参数及明确标注，不称外部验证的事实"
+    },
+    {
+      "id": 112,
+      "label": "海外项目回报合理 · 研究预警，非机械交易规则",
+      "reported_value": 12.0,
+      "unit": "",
+      "raw_text": "| 海外项目回报合理 | 在建和客户合作存在，回报未完全验证 | 每半年及公告 | 核心项目延期超12个月或预算上调超20%，重算投资；阈值为假设 |",
+      "line_number": 379,
+      "category": "估值或预警假设",
+      "review": "已核参数及明确标注，不称外部验证的事实"
+    }
+  ],
+  "numerical_verdict": {
+    "verdict": "PASS",
+    "pass_count": 11,
+    "warn_count": 0,
+    "fail_count": 0,
+    "total": 11,
+    "fail_items": [],
+    "warn_items": []
+  },
+  "scope": "4项事实、7项计算、5项假设、2项日期误提取；不代表全报告独立审计。"
+}

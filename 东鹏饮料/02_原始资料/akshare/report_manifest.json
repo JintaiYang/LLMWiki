@@ -1,0 +1,78 @@
+{
+  "retrieved_at": "2026-12-06T05:58:55.520277+00:00",
+  "reports": [
+    {
+      "id": "annual_2021_1212462995",
+      "title": "东鹏饮料（集团）股份有限公司2021年年度报告",
+      "date": "2022-02-28",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-02-28/1212462995.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2021_1212462995.pdf",
+      "txt": "02_原始资料/定期报告/annual_2021_1212462995.txt",
+      "sha256": "b10e1bdbda892fda4bd01b50620333fab69b867c8ac14d101d0678654827f0a6"
+    },
+    {
+      "id": "annual_2022_1216527837",
+      "title": "东鹏饮料（集团）股份有限公司2022年年度报告",
+      "date": "2023-04-22",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-22/1216527837.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2022_1216527837.pdf",
+      "sha256": "602a79e6df2c7120f9fab080c9d277a720de7fe7f1706ea07d69070aa8ecd9e1",
+      "txt": "02_原始资料/定期报告/annual_2022_1216527837.txt",
+      "pages": 219
+    },
+    {
+      "id": "annual_2023_1219612087",
+      "title": "东鹏饮料（集团）股份有限公司2023年年度报告全文",
+      "date": "2024-04-15",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-15/1219612087.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2023_1219612087.pdf",
+      "sha256": "2af644c66fdb736bd14320162c778bd2ba703b9523d4d43558c98f632ed42bc0",
+      "txt": "02_原始资料/定期报告/annual_2023_1219612087.txt",
+      "pages": 246
+    },
+    {
+      "id": "annual_2024_1222744419",
+      "title": "东鹏饮料（集团）股份有限公司2024年年度报告",
+      "date": "2025-03-08",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-03-08/1222744419.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2024_1222744419.pdf",
+      "txt": "02_原始资料/定期报告/annual_2024_1222744419.txt",
+      "sha256": "a62cb7bd0dc4219a782a1610533c29394badc3478c9e5167eab9efecf0412164"
+    },
+    {
+      "id": "annual_2025_1225063447",
+      "title": "东鹏饮料（集团）股份有限公司2025年年度报告",
+      "date": "2026-03-31",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225063447.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2025_1225063447.pdf",
+      "txt": "02_原始资料/定期报告/annual_2025_1225063447.txt",
+      "sha256": "ac54cab1e25634bdc5654c202f6f98ccea12585348c52bea567010024725812d"
+    },
+    {
+      "id": "semi_2026_1225449594",
+      "title": "东鹏饮料（集团）股份有限公司2026年半年度报告",
+      "date": "2026-07-31",
+      "kind": "semi",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-07-31/1225449594.PDF",
+      "pdf": "02_原始资料/定期报告/semi_2026_1225449594.pdf",
+      "txt": "02_原始资料/定期报告/semi_2026_1225449594.txt",
+      "sha256": "280d0d1f7c5880911a2d1b5cbcee39473ce1f3c0613c631ef543c5751f00e192"
+    },
+    {
+      "id": "quarter_2026_1225640886",
+      "title": "东鹏饮料（集团）股份有限公司2026年第三季度报告",
+      "date": "2026-10-30",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640886.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2026_1225640886.pdf",
+      "txt": "02_原始资料/定期报告/quarter_2026_1225640886.txt",
+      "sha256": "f9064200a83f582e52bc253f1c531ae06d05b4f9bcc7cdafe5e2fc81c54cd25c"
+    }
+  ],
+  "sha256": "dafb1f54994b837250065e629f2b6d78bc41fa2b261757c3698a3069a3c44d04"
+}

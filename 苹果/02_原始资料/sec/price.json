@@ -1,0 +1,6 @@
+{
+  "date": "2026-12-04",
+  "close": 345.87,
+  "source": "Nasdaq historical quote API",
+  "raw_file": "02_原始资料/sec/raw/nasdaq-aapl-20261120-20261205.json"
+}

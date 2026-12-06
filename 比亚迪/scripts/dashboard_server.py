@@ -1,0 +1,49 @@
+"""仅本机访问的比亚迪研究台。python3 scripts/dashboard_server.py --port 8777"""
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+import argparse
+
+ROOT = Path(__file__).resolve().parents[1]
+EVIDENCE_TYPES = {
+    ".pdf": "application/pdf",
+    ".json": "application/json; charset=utf-8",
+    ".md": "text/plain; charset=utf-8",
+    ".txt": "text/plain; charset=utf-8",
+    ".csv": "text/plain; charset=utf-8",
+}
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(ROOT / "dashboard"), **kwargs)
+
+    def do_GET(self):
+        path = unquote(urlsplit(self.path).path)
+        if path.startswith("/evidence/"):
+            target = (ROOT / path[len("/evidence/"):]).resolve()
+            base = ROOT.resolve()
+            if (not target.is_relative_to(base)) or (not target.is_file()) or target.suffix.lower() not in EVIDENCE_TYPES:
+                self.send_error(404)
+                return
+            content = target.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", EVIDENCE_TYPES[target.suffix.lower()])
+            self.send_header("Content-Length", str(len(content)))
+            self.end_headers()
+            self.wfile.write(content)
+            return
+        super().do_GET()
+
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--port", type=int, default=8777)
+    args = parser.parse_args()
+    with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
+        print(f"比亚迪研究台：http://127.0.0.1:{server.server_port}/", flush=True)
+        server.serve_forever()

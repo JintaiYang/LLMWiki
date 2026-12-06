@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>药明康德：跟着分子走到商业化，发票系在一个客户身上</title>
+<style>
+    
+:root {
+  --bg-primary: #F2F2F0;
+  --bg-secondary: #FFFFFF;
+  --bg-accent: #E5E5E5;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --accent-primary: #1A1A1A;
+  --accent-secondary: #E8F5E9;
+  --font-serif: 'Playfair Display', 'Times New Roman', Times, serif;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-sc: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+html[lang='zh'] .font-serif,
+.font-serif:lang(zh),
+.font-serif:lang(zh-CN) {
+  font-family: var(--font-serif-sc) !important;
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg { width: 100%; height: 100%; display: block; }
+    .font-serif { font-family: var(--font-serif); }
+    .page { min-height: 100vh; background: var(--bg-primary); }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .article-shell { max-width: 768px; margin: 0 auto; padding: 0 24px; }
+    .lang-en [data-locale="zh"], .lang-zh [data-locale="en"] { display: none !important; }
+
+    .site-header { width: 100%; padding: 32px 0; background: transparent; position: relative; z-index: 50; }
+    .site-header-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand-mark { width: 40px; height: 40px; padding: 6px; background: #000; color: #fff; border-radius: 12px; flex: none; }
+    .brand-title { font-family: var(--font-sans); font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: -0.02em; color: var(--text-primary); }
+    .nav-center { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary); }
+    .nav-right svg { width: 16px; height: 16px; }
+    .lang-link { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .lang-link.active { color: #000; font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .nav-center { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; transform: translateX(-50%); }
+      .nav-pill { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: all .2s ease; }
+      .nav-pill:hover { color: #000; background: rgba(0, 0, 0, 0.05); }
+      .nav-pill-icon { width: 16px; height: 16px; }
+    }
+
+    .breadcrumb { width: 100%; max-width: 1280px; padding: 16px 24px 32px; margin: 0 auto; }
+    .breadcrumb ol { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 14px; color: #6b7280; }
+    .breadcrumb a:hover { color: #000; }
+    .breadcrumb .separator { color: #9ca3af; }
+    .breadcrumb .current { color: #111827; font-weight: 500; }
+
+    .hero { padding: 32px 24px 48px; max-width: 1024px; margin: 0 auto; }
+    .industry-tag { display: inline-block; padding: 4px 12px; margin-bottom: 24px; border-radius: 999px; background: #eef2ff; color: #4f46e5; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5vw, 48px); line-height: 1.1; font-weight: 800; color: #111827; text-align: center; }
+    .hero p { margin: 0; font-size: clamp(18px, 2vw, 20px); line-height: 1.7; color: #6b7280; text-align: left; }
+
+    .canvas-section { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+    .canvas-grid-top { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(200px, auto)); gap: 12px; }
+    .canvas-grid-bottom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .canvas-card { height: 100%; min-height: 100%; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; overflow: hidden; }
+    .canvas-card-header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #f3f4f6; }
+    .canvas-card-header h2 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: #1A1A1A; }
+    .canvas-icon-wrap { position: relative; width: 24px; height: 24px; flex: none; }
+    .canvas-icon-bg { position: absolute; inset: 0; background: rgb(238 242 255); border-radius: 999px; }
+    .canvas-icon { position: absolute; inset: 5px; color: rgb(79 70 229); }
+    .canvas-card-content { flex: 1; padding: 16px; }
+    .canvas-card-content ul { margin: 0; padding-left: 18px; color: #6b7280; font-size: 14px; line-height: 1.8; }
+    .canvas-card-content li { margin-bottom: 4px; }
+
+    .insight-section { width: 100%; background: #fff; border-top: 1px solid #e5e7eb; padding: 80px 0 0; display: flex; justify-content: center; }
+    .insight-inner { width: 100%; max-width: 768px; padding: 0 24px 0; }
+    .insight-title { margin: 0 0 48px; text-align: center; font-size: 36px; font-weight: 800; color: #111827; }
+    .article-body { font-family: var(--font-sans); }
+    .article-body blockquote { margin: 0 0 32px; padding: 0 0 0 18px; border-left: 4px solid #d1d5db; color: #4b5563; }
+    .article-body blockquote p { margin: 0 0 12px; }
+    .article-body h2 { margin: 48px 0 18px; padding-left: 16px; border-left: 8px solid #4f46e5; font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: #111827; }
+    .article-body h3 { margin: 30px 0 12px; padding-left: 16px; border-left: 8px solid #000; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: #111827; }
+    .article-body p { margin: 0 0 18px; color: #4A5563; font-size: 18px; line-height: 1.9; letter-spacing: 0.01em; }
+    .article-body ul { margin: 0 0 18px; padding-left: 24px; color: #4A5563; }
+    .article-body li { margin-bottom: 8px; line-height: 1.9; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .article-body th { background: #f8fafc; color: #374151; }
+    .article-body a { color: #4f46e5; }
+    .article-body code { background: #f3f4f6; border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+
+    .live-link-wrap { padding: 36px 0 20px; text-align: center; }
+    .live-link { display: inline-flex; align-items: center; gap: 8px; color: #6b7280; font-size: 14px; font-weight: 500; border-bottom: 1px solid #d1d5db; padding-bottom: 2px; }
+    .live-link svg { width: 16px; height: 16px; }
+    .live-link:hover { color: #000; border-bottom-color: #000; }
+
+    .site-footer { width: 100%; background: #111111; padding: 96px 0 48px; border-top: 1px solid #111111; overflow: hidden; position: relative; margin-top: 0; }
+    .site-footer::before { content: 'BusinessModelCraft'; position: absolute; left: 24px; top: 24px; font-family: var(--font-serif); font-size: min(12vw, 128px); line-height: 0.8; color: #fff; opacity: 0.06; letter-spacing: -0.04em; white-space: nowrap; }
+    .site-footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin-left: auto; width: fit-content; }
+    .footer-link { display: flex; align-items: center; gap: 12px; color: #6b7280; font-size: 14px; font-weight: 500; }
+    .footer-link:hover { color: #fff; }
+    .footer-link-icon-wrap { width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,0.1); display: inline-flex; align-items: center; justify-content: center; }
+    .footer-link:hover .footer-link-icon-wrap { background: #fff; color: #000; }
+    .footer-link-icon-wrap svg { width: 16px; height: 16px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; display: flex; justify-content: center; color: #6b7280; font-size: 13px; }
+
+    @media (min-width: 768px) {
+      .footer-links { align-items: flex-end; }
+      .footer-bottom { justify-content: flex-end; }
+    }
+
+    @media (max-width: 1023px) {
+      .canvas-grid-top { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+      .canvas-slot[style] { grid-column: auto !important; grid-row: auto !important; }
+      .canvas-grid-bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .site-header-inner { align-items: flex-start; }
+      .brand-title { font-size: 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      .breadcrumb, .canvas-section, .insight-inner, .site-header-inner, .site-footer-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-right { margin-left: auto; }
+      .hero h1 { font-size: 36px; }
+      .insight-title { font-size: 30px; }
+      .article-body p { font-size: 17px; }
+      .canvas-grid-top { grid-template-columns: 1fr; }
+    }
+  
+.case-switch-wrap { display: inline-flex; align-items: center; margin-left: 8px; }
+.case-switch-wrap select { height: 36px; border-radius: 999px; border: 1px solid #e5e7eb; padding: 0 12px; background: #fff; color: #111; font-size: 14px; }
+</style>
+<style id="company-bar-style">
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+</style></head>
+<body class="page lang-zh" id="page-body">
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand external-link" data-href-en="index.html" data-href-zh="index.html" href="index.html">
+<span class="brand-mark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" width="14" x="5" y="5"></rect><path d="M9 5v14" stroke="currentColor" stroke-width="2"></path><path d="M15 5v14" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="brand-title">商业模式画布</span>
+</a>
+
+</div>
+</header><nav aria-label="切换公司" class="company-bar"><a class="company-chip" href="index.html">全部</a><a class="company-chip" href="eastroc.html">东鹏饮料</a><a class="company-chip" href="yili.html">伊利</a><a class="company-chip" href="catl.html">宁德时代</a><a class="company-chip" href="united-imaging.html">联影医疗</a><a class="company-chip" href="apple.html">苹果</a><a class="company-chip is-current" href="wuxi-apptec.html">药明康德</a><a class="company-chip" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<section class="hero">
+<span class="industry-tag">医药研发生产服务</span>
+<h1 class="font-serif">药明康德：跟着分子走到商业化，发票系在一个客户身上</h1>
+<p>药明康德把药物发现当作入口，把商业化生产当作利润。2026年前九个月收入已超过2025年全年，化学业务约占该期收入的86%，2025年毛利率随后期项目升至47.64%。护城河是已通过检查的产能和难以搬走的工艺与申报文件。裂缝同样具体：最大客户占2025年收入的37.92%，美国客户约占持续经营收入的72%，而美国对生物技术供应商的限制尚未落定。</p>
+</section>
+<section class="canvas-section">
+<div class="canvas-grid-top"><div class="canvas-slot" style="grid-column: 1; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>重要合作伙伴</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>最大客户是这套模式无法随便替换的合作方：占2025年收入37.92%，公司没有披露第二个同等体量的客户。</li><li>美国食品药品监督管理局及其他药监是准入方。常州、泰兴、金山2025年现场检查为零缺陷。</li><li>供应商可替换。2025年最大供应商占采购额4.29%，前五名合计11.25%。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 12h-4l-3 9-6-18-3 9H2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></span>
+</div>
+<h2>关键业务</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>把分子从发现转进开发和生产，并守住商业化供应的交付和申报场地。</li><li>在订单之前建产能：常州新基地、泰兴多肽反应釜、特拉华制剂，以及仍在建设的新加坡。</li><li>维持能接受检查的质量体系。美国供应商资格未落定时，这是负责人无法交给别人的一周。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" fill="none" stroke="currentColor" stroke-width="2"></path><path d="m3.3 7 8.7 5 8.7-5" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M12 22V12" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>核心资源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>截至2026年9月30日的小分子管线3863个分子，其中商业化103个、临床III期94个，工艺和申报绑在现有场地。</li><li>已检查过的硬件：2025年末原料药反应釜超过4000立方米，多肽固相合成超过10万升。</li><li>2026年9月30日持续经营在手订单767.4亿元。单个化学家可替换，检查记录不可。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 3; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="4" rx="1" stroke="currentColor" stroke-width="2" width="18" x="3" y="8"></rect><path d="M12 8v13" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16.5 8a2.5 2.5 0 1 0 0-5C14 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>价值主张</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>跟随分子：发现阶段交付化合物，是进入后期工艺和商业化生产的路径。</li><li>吞吐量是公开证据。滚动交付超过45万个化合物，2026年前三季度有314个分子从发现转到开发。</li><li>检查官已经走过的工厂。三座原料药基地在2025年以零缺陷通过美国食品药品监督管理局检查。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 21-1.45-1.32C5.4 15.36 2 12.28 2 8.5A4.5 4.5 0 0 1 6.5 4 5 5 0 0 1 12 7a5 5 0 0 1 5.5-3A4.5 4.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.18Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户关系</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>后期生产是高客单、长周期关系。工艺和申报绑在场地，商业化阶段的转换成本升高。</li><li>发现业务负责养成使用习惯。2025年交付超过42万个化合物，公司未单独披露该块收入。</li><li>黏性集中在少数客户。2025年末前五名占毛应收47.17%，一年前为26.89%。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10 17h4V5H2v12h3" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M14 9h4l4 4v4h-2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="7" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle><circle cx="17" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle></svg></span>
+</div>
+<h2>渠道通路</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>发现和生物学是获客渠道。生物学贡献超过20%的新客户。</li><li>2025年销售费用约占收入1.8%。订单沿科学家和既有项目进来。</li><li>美国、欧洲、中国的基地按阶段接单。特拉华米德尔顿制剂基地于2026年11月30日投产，离美国客户更近。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 5; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户细分</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>全球药企和生物技术公司。付钱的是研发或生产负责人，买的是可申报、可放量的分子。</li><li>科学家是使用者。他们要的是速度和化合物数量，和付款人要的检查记录是两件事。</li><li>名单长、发票短：截至2025年6月30日有2550个客户，一个客户占2025年收入37.92%，前五名占48.11%。</li></ul>
+</div>
+</section></div></div><div class="canvas-grid-bottom"><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M2 7h20v10H2z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="16" cy="12" fill="currentColor" r="1"></circle></svg></span>
+</div>
+<h2>成本结构</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>规模驱动。成本在生产，不在费用表。2025年销售、管理、研发费用率约为1.8%、5.9%、2.5%。</li><li>2025年毛利率47.64%，化学业务51.89%。后期项目占比上升后，固定的厂房成本被摊开。</li><li>2026年资本开支指引80亿至85亿元。新工厂在爬坡前是固定成本。订单若停，利润率会先掉。</li></ul>
+</div>
+</section></div><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 7h6v6" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>收入来源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>化学业务是收入主体：2026年前三季度393.6亿元，约占当期收入86%。</li><li>小分子工艺生产与TIDES按项目阶段收费。后期和商业化项目抬高单价和利用率。</li><li>2025年TIDES收入113.7亿元，同比增长96%。股权出售收益推高报表净利润，不属于服务收入。</li></ul>
+</div>
+</section></div></div>
+</section>
+<section class="insight-section">
+<div class="insight-inner">
+<h2 class="insight-title font-serif">深度解析</h2>
+<blockquote>
+<p>药明康德给全球药企做药物发现和商业化生产。2026 年前九个月的收入已经超过 2025 年全年，9 月 30 日持续经营在手订单 <strong>767.4 亿元</strong>。2025 年最大客户占收入 <strong>37.92%</strong>，美国客户占持续经营收入约 <strong>72%</strong>。分子越往后走，工厂越赚钱。发票和政治许可，堆在同一侧。</p>
+<p>[来源: 药明康德 2026 年第三季度报告；药明康德 2025 年年度报告；药明康德 2025 年年度报告（H 股）]</p>
+</blockquote>
+<h2>一、解码商业基因</h2>
+<p>药企雇药明康德，是为了不必自建一支大规模化学团队、也不必自建一座已经接受过监管检查的原料药工厂，就能把化合物做成可以申报、可以放量的药。付钱的是药企的研发和生产负责人。天天使用服务的是做实验的科学家。两边的要求分开：科学家要下周拿到化合物，生产负责人要一个已经写进申报文件、检查官走过且没有开出观察项的车间。</p>
+<p>价值主张因此有一条约束。早期服务要完成的任务，是把分子交到后期生产手里。公司把这套打法叫“跟随分子”。2025 年的资产出售把这句话写成了组织边界。WuXi ATU 在美国、英国和中国的细胞与基因治疗运营主体退出了，美国医疗器械测试、美国临床数据统计、药物质量研究及生产放行，以及中国临床研究服务也退出持续经营。中国临床研究的两家公司，上海康德弘翼和上海药明津石，转让价款 28 亿元，处置收益 20.66 亿元。持续经营里剩下化学、测试和生物学。</p>
+<p>[来源: 药明康德 2025 年年度报告]</p>
+<p>2026 年前三季度，化学业务收入 393.6 亿元，占当期收入 455.4 亿元的 86%。生物学和测试还在运转，角色是给化学管线引流。生物学业务持续带来超过 20% 的新客户。测试业务里，药物安全性评价在 2026 年前三季度同比增长 40.6%。价格方向相反：2025 年全年测试毛利率降到 29.26%，生物学降到 34.66%，公司两条都写成市场价格。前端在降价获客，化学产能在承接后期项目。</p>
+<p>[来源: 药明康德 2026 年第三季度报告；药明康德 2025 年年度报告]</p>
+<h2>二、赚钱的逻辑</h2>
+<p>收入按分子所处的阶段拉开，部门名称只是报表归类。</p>
+<p>发现业务是漏斗口。公司没有单独披露这块收入，披露的是吞吐量和转化个数。2025 年公司合成并交付超过 42 万个新化合物，当年 310 个分子从发现转到开发。到 2026 年三季报，滚动 12 个月交付超过 45 万个新化合物，前三季度从发现转到开发的分子有 314 个。公开材料里，发现端的角色是占住分子。毛利率上升，公司另行归因于后期和商业化项目。</p>
+<p>[来源: 药明康德 2025 年年度报告；药明康德 2026 年第三季度报告]</p>
+<p>工艺开发和商业化生产是发票变厚的地方。2025 年小分子工艺研发与生产收入 199.2 亿元，同比增长 11.4%。2026 年前三季度，同一块收入 235.8 亿元，同比增长 65.6%。截至 2026 年 9 月 30 日，小分子工艺与生产管线有 3,863 个分子：商业化 103 个，临床 III 期 94 个，临床 II 期 402 个，临床前和临床 I 期 3,264 个。前三季度新进 1,089 个分子，商业化和 III 期合计增加 23 个。分子从临床前走到商业化，收入量级上去，客户离开的难度也上去。工艺、质量体系和申报文件绑在具体场地。更换供应商要重新验证，往往还要再接受一次检查。</p>
+<p>[来源: 药明康德 2026 年第三季度报告；药明康德 2025 年年度报告]</p>
+<p>多肽和寡核苷酸，公司称作 TIDES。2025 年这块收入的增速远高于当年的小分子工艺与生产。TIDES 收入 113.7 亿元，同比增长 96.0%，在手订单同比增长 20.2%。2025 年 9 月，泰兴多肽产能提前建成，固相合成反应釜总体积超过 10 万升。2026 年前三季度 TIDES 收入 115.2 亿元，同比增长 46.9%，公司预计全年大约增长 47%。TIDES 工艺与生产的客户数同比增加 37%，服务分子数同比增加 86%。小分子原料药反应釜总体积在 2025 年末超过 4,000 立方米。常州、泰兴、金山三座原料药基地在 2025 年以零缺陷通过美国食品药品监督管理局的现场检查。</p>
+<p>[来源: 药明康德 2025 年年度报告；药明康德 2026 年第三季度报告]</p>
+<p>毛利率跟着后期项目走。2025 年全年营业收入 454.56 亿元，同比增长 15.84%；毛利 216.55 亿元，毛利率 47.64%，上升 6.16 个百分点。化学业务毛利率 51.89%，上升 5.50 个百分点。公司的解释是同一件事：临床后期和商业化项目占比上升，产能利用率、人员和运营效率上去了。2026 年上半年毛利率 53.2%，上年同期 43.8%。公司另算的经调整非国际财务报告准则毛利率为 53.9%，其中化学业务 56.4%。</p>
+<p>[来源: 药明康德 2025 年年度报告；药明康德 2026 年中期业绩公告]</p>
+<blockquote>
+<p><strong>业务快照</strong>（截至 2026 年 9 月 30 日的在手订单与当年累计；全年利润取 2025 年）</p>
+<table>
+<tr>
+<th>指标</th>
+<th>数值</th>
+</tr>
+<tr>
+<td>持续经营在手订单</td>
+<td>767.4 亿元</td>
+</tr>
+<tr>
+<td>2026 年前三季度营业收入</td>
+<td>455.4 亿元</td>
+</tr>
+<tr>
+<td>2025 年全年营业收入</td>
+<td>454.56 亿元</td>
+</tr>
+<tr>
+<td>2025 年毛利率</td>
+<td>47.64%</td>
+</tr>
+<tr>
+<td>2025 年最大客户收入占比</td>
+<td>37.92%</td>
+</tr>
+<tr>
+<td>2025 年美国客户占持续经营收入</td>
+<td>约 72%</td>
+</tr>
+</table>
+<p>[来源：药明康德 2026 年第三季度报告；药明康德 2025 年年度报告；药明康德 2025 年年度报告（H 股）]</p>
+</blockquote>
+<p>这门生意的主成本不在费用表上。2025 年销售费用 8.07 亿元，管理费用 26.61 亿元，研发费用 11.19 亿元，大约相当于全年收入的 1.8%、5.9% 和 2.5%。现金主要花在营业成本和厂房上。购建固定资产、无形资产和其他长期资产支付的现金为 55.38 亿元。2026 年资本开支指引在三季报里上调到 80 亿至 85 亿元，原因是常州新基地提前开工。</p>
+<p>利润表上还有一块和反应釜无关的收益，必须拆开看。2025 年归属于上市公司股东的净利润 191.51 亿元，同比增长 102.65%；扣除非经常性损益后 132.41 亿元，同比增长 32.56%。A 股非经常性损益里，非流动性资产处置损益 73.13 亿元，公司说明主要来自出售联营公司药明合联的部分股权，以及剥离部分业务。港股业绩公告解释其他收益及亏损的同比增加时，出售药明合联股权贡献了 42.02 亿元的增幅，剥离业务贡献了 21.70 亿元的增幅。港股口径的经调整非国际财务报告准则归母净利润为 149.57 亿元，利润率 32.9%。经营活动产生的现金流量净额 172.03 亿元，同比增长 38.66%。扣非净利润、经调整净利润和经营现金流，描述的是服务生意。归母净利润翻倍，描述的是服务生意加上卖资产。</p>
+<p>[来源: 药明康德 2025 年年度报告；药明康德 2025 年年度业绩公告]</p>
+<p>2026 年前三季度把同一结构又走了一遍。营业收入 455.37 亿元，同比增长 38.59%。这个总增速被终止经营业务的消失压低了：持续经营收入同比增长 46.32%，上年同期的终止经营收入当年已归零。归母净利润 193.98 亿元，同比增长 60.64%；扣非 164.77 亿元，同比增长 73.03%。第三季度归母净利润同比增长 136.67%。前三季度非流动性资产处置损益 31.08 亿元，绝大部分记在第三季度，公司说明主要仍是出售药明合联部分股权。经营现金流 171.93 亿元。9 月 30 日货币资金 371.34 亿元，交易性金融资产 163.43 亿元。</p>
+<p>在手订单从 2025 年末的 580.0 亿元，升到 2026 年 6 月末的 664.3 亿元，再到 9 月末的 767.4 亿元，同比增幅分别是 28.8%、25.2% 和 36.4%。全年收入指引从年初的 513 亿至 530 亿元，到中报改为 585 亿至 605 亿元，三季报再改为 610 亿至 619 亿元，持续经营收入同比增速的指引同时改到 40% 至 42%。这是管理层预测。公告写明的前提是全球医药行业、国际贸易和主要运营地监管环境保持稳定，不构成盈利承诺。</p>
+<p>[来源: 药明康德 2026 年第三季度报告；药明康德 2026 年半年度报告；药明康德 2025 年年度报告]</p>
+<p>客户结构比费用率更能说明单位经济。2025 年最大客户占收入 37.92%，前五大客户占 48.11%。第二名到第五名加起来约 10 个百分点。A 股年报确认，不存在单个客户销售超过总额 50% 的情形，与这个 37.92% 相容。供应商一侧很散：最大供应商占采购额 4.29%，前五大占 11.25%。截至 2025 年 6 月 30 日，公司在投资者日材料中列出 2,550 个客户。名单很长，发票很短。</p>
+<p>地区同样偏。2025 年持续经营收入 434.2 亿元，其中美国客户 312.5 亿元，同比增长 34.3%；欧洲客户 48.2 亿元，同比下降 4.0%；中国客户 54.7 亿元，同比下降 3.5%；其他地区 18.8 亿元，同比增长 4.1%。312.5 除以 434.2，约为 72%。按同一张地区表，2024 年美国客户占持续经营收入约 65%。新增的收入几乎全部来自美国客户，欧洲和中国在减少。</p>
+<p>[来源: 药明康德 2025 年年度报告（H 股）；药明康德 2025 年业绩公告；药明康德 2025 年投资者日材料]</p>
+<h2>三、增长飞轮与护城河</h2>
+<p>飞轮的顺序就写在转化数字里。生物学和发现先拿到客户和分子。2026 年前三季度，生物学仍贡献超过 20% 的新客户，滚动 12 个月交付超过 45 万个化合物。分子一旦从发现进入开发，就进入那条 3,863 个分子的管线。管线向 III 期和商业化移动时，小分子工艺与生产收入在 2026 年前三季度同比增长 65.6%，化学业务在 2026 年上半年的经调整毛利率达到 56.4%。利用率上来之后，现金再去修下一座工厂。2026 年资本开支指引 80 亿至 85 亿元，常州新基地提前动工。特拉华、新加坡和瑞士在同一张产能地图上。</p>
+<p>[来源: 药明康德 2026 年第三季度报告；药明康德 2026 年中期业绩公告]</p>
+<p>复制这家公司，混凝土是便宜的那一部分。一年 80 亿元量级的资本开支可以买反应釜。买不到三样已经形成的东西。管线里有 103 个商业化项目和 94 个 III 期项目，工艺和申报文件挂在现有场地上。常州、泰兴、金山在 2025 年以零缺陷通过检查，这种记录不能随设备交货。客户更换商业化原料药供应商的成本，发生在重新验证和供应中断上，发生在药明康德的报价单之外。</p>
+<p>截至 2025 年末，员工 33,834 人，其中技术人员 25,983 人。人是产能的一部分。单个化学家离开，公司不会停摆。停摆的条件是检查记录、工艺包和已经放量的反应釜一起失效。</p>
+<p>这里没有网络效应。多一个药企客户，不会让另一个药企的批次更好。自我强化发生在单个分子的生命周期里面：阶段越靠后，收入越高，离开越难，工厂越满。TIDES 上面另外有一段时间窗口。2025 年该业务收入同比增长 96%，2026 年公司把全年增速预期放在大约 47%。多肽产能在行业里补齐之前，先建好超过 10 万升固相合成能力的一方，吃到价格和订单。产能铺开以后，加工费会回到更普通的水平。公司没有在定期报告里披露 TIDES 客户的名称，也没有写明最大客户是否属于多肽客户。两件事实落在同一年：TIDES 接近翻倍，最大客户占到收入的 37.92%。它们可以对照着看。公司并未确认它们是同一笔订单。</p>
+<p>[来源: 药明康德 2025 年年度报告；药明康德 2026 年第三季度报告]</p>
+<p>地理上的布置落在 2026 年 11 月 30 日。公司宣布美国特拉华州米德尔顿基地投产，已投资 5 亿美元，占地 174 万平方英尺，全部投产后预计约 500 个全职岗位。实验室和口服固体制剂产线已经运行，无菌灌装预计 2027 年第四季度启用。这座基地接在 2016 年以来就在加利福尼亚州圣地亚哥运转的美国业务旁边。瑞士业务在 2026 年完成扩展，新加坡产能仍在建设。公司的公开说法是，客户需要更靠近自己运营所在地的生产选择。新基地增加了美国产能。它没有把收入从美国客户身上移开。</p>
+<p>[来源: 药明康德官方发布，2026 年 11 月 30 日；药明康德 2025 年投资者日材料]</p>
+<h2>四、风险与隐忧</h2>
+<p>能让这套模式失效的，是两个外部开关。同行再浇一座混凝土工厂，比这两个开关慢。</p>
+<p>第一个开关是最大客户。37.92% 的收入来自一个公司未披露名称的客户。前五大客户占毛应收总额的比例，含合同资产和贸易性质的关联方款项，从 2024 年末的 26.89% 升到 2025 年末的 47.17%。收入在增长，集中度也在上升。这个客户若把商业化产量拆给第二家供应商，或把下一款分子留在自己的工厂，后期收入会先缺掉一块，利用率再跟着掉。发现端滚动 12 个月超过 45 万个化合物补不上这块。2025 年测试毛利率 29.26%，生物学 34.66%，化学业务 51.89%。同年欧洲和中国客户的收入在下降。</p>
+<p>[来源: 药明康德 2025 年年度报告；药明康德 2025 年年度报告（H 股）；药明康德 2026 年第三季度报告]</p>
+<p>第二个开关是美国规则。2025 年持续经营收入约 72% 来自美国客户，这个比例还在升高。2025 年 12 月，《生物安全法案》写入美国 2026 年度国防授权法并生效，建立针对“受关注生物技术公司”的联邦采购和联邦资金使用限制。2026 年 6 月 10 日，美国国防部在《联邦公报》将药明康德列入 1260H 项下的“中国军工企业”名单。哥伦比亚特区联邦地区法院于 8 月 7 日批准初步禁令。11 月 10 日，国防部在《联邦公报》公告将公司从该名单移除，并写明不排除日后以其他或补充理由重新列入。公司 11 月 17 日的自愿公告确认，移除自 11 月 10 日（美国时间）生效，双方已共同撤诉，法院于 11 月 16 日准许。</p>
+<p>[来源: 财联社，2026 年 11 月 10 日；美国《联邦公报》2026 年 11 月 10 日，文件号 2026-22840；药明康德自愿公告，2026 年 11 月 17 日]</p>
+<p>1260H 名单的移除没有关掉另一条路径。财联社援引公司此前的业绩电话会：进入受关注生物技术公司清单，除 1260H 这条线之外，还有美国行政管理和预算局牵头的独立审查；公司当时表示尚未收到相关通知。同一报道写明，按法案安排，首份清单需在 2026 年 12 月 18 日前公布。本文写作日是 2026 年 12 月 6 日，没有已公布的清单结果可以引用。法院在 8 月 7 日的意见里点过商业上的损伤方式：部分客户一旦把项目转走，事后即使名单撤销，合作也未必回来。药明康德的护城河是申报文件和检查记录。法律要做的事，是让客户在诉讼结束之前改写供应商名单。</p>
+<p>[来源: 财联社，2026 年 11 月 10 日]</p>
+<p>还有两道内部裂缝，不至于单独拆掉商业模式，但会扭曲利润的读法。2025 年测试和生物学毛利率下降，合并毛利率的上升主要来自化学业务的利用率。工艺与生产如果减速，没有第二个板块能接住利润率。另一边，2025 年净利润翻倍，以及 2026 年第三季度净利润同比 136.67%，里面都有药明合联股权出售。看服务生意，要用扣非净利润和经调整后的净利润。新工厂的固定成本也还没有完全变成收入。无菌灌装要到 2027 年第四季度，资本开支指引已经到 80 亿元以上。2026 年经调整自由现金流指引被上调到 145 亿至 155 亿元，说明眼下的订单盖得住在建工程。盖不住的情形，是订单停在新反应釜开始折旧之后。</p>
+<p>[来源: 药明康德 2025 年年度报告；药明康德 2026 年第三季度报告]</p>
+<h2>五、终局</h2>
+<p>公司处在规模期。减法已经做过。细胞与基因治疗、中国临床研究、美国器械测试，这些和化学业务协同弱、或者在美国政策下更暴露的资产，到 2025 年基本退出持续经营。加法正在发生：小分子反应釜、多肽合成、特拉华的制剂，以及新加坡仍在建设的产能。</p>
+<p>终局更接近受监管产能上的规模报酬，再加上新分子种类的一段时间窗口。客户之间没有互相增强的网络，谈不上赢家通吃。增强发生在分子内部。一个分子走得越远，药明康德越难被换掉，工厂越满，下一座工厂越有现金可建。天花板是全球小分子和多肽的外包预算，减去客户为了供应安全而留在自己工厂、或交给第二供应商的那一部分。对客户来说，双供应商是理性的。对一份 37.92% 的收入来说，双供应商是直接减项。</p>
+<p>工厂大门以内，这是一门好生意。发现业务用化合物吞吐量和转化个数换后期生产的资格，检查记录守住商业化供应，1.8% 的销售费用率说明总部没有把毛利吃掉。大门以外，这门生意很脆。一个客户卡住发票，一个国家卡住政治许可。特拉华基地是把产能放到客户那一侧的尝试。它不分散客户。往后几年要盯的变量，是最大客户和美国采购规则把这家工厂放进哪一类：难以替换的产能，还是必须按时间表替换的供应商。</p>
+<h2>六、总结与点评</h2>
+<p>画布上咬合的地方，是发现到商业化生产的交接。2025 年超过 42 万个化合物、310 个从发现转入开发的分子，喂的是同一条后来装下 103 个商业化项目的管线。对不上的地方也出在这次交接。分子越成功，收入越堆进少数真正放量的品种。这些品种属于少数公司，其中一家在 2025 年写下了 37.92% 的收入。卖掉细胞与基因治疗和中国临床研究，清理的是左侧那些不赚钱、或更容易撞上数据与临床监管的格子。客户集中那一格还在，2025 年比 2024 年更重。</p>
+<p>2026 年 9 月的订单、现金和米德尔顿新基地，说明这台机器当时转得很快。画布外面的问题，画布自己回答不了：客户或法律，会不会把分子要回去。</p>
+</div>
+</section>
+</main>
+</body>
+</html>

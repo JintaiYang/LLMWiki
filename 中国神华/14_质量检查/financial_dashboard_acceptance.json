@@ -1,0 +1,181 @@
+{
+  "metrics": 100,
+  "periods": 13,
+  "csv_rows": 1300,
+  "latest_controls": "11项与既有核验表一致",
+  "report_checks": [
+    {
+      "period": "2016-12-31",
+      "available": 93,
+      "cash_difference": 0.0,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": -1.7763568394002505e-15
+    },
+    {
+      "period": "2017-12-31",
+      "available": 93,
+      "cash_difference": 1.1368683772161603e-13,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": 1.7763568394002505e-15
+    },
+    {
+      "period": "2018-12-31",
+      "available": 94,
+      "cash_difference": -2.2737367544323206e-13,
+      "held_for_sale_adjustment": {
+        "value": -5.35,
+        "page": 124,
+        "raw": "现金及现金等价物划分为持有待售资产 (535) -",
+        "source": "AR2018"
+      },
+      "dupont_difference": -1.7763568394002505e-15
+    },
+    {
+      "period": "2019-12-31",
+      "available": 99,
+      "cash_difference": 1.1368683772161603e-13,
+      "held_for_sale_adjustment": {
+        "value": 0.0,
+        "page": 143,
+        "raw": "持有待售资产 -   (535)",
+        "source": "AR2019"
+      },
+      "dupont_difference": 0.0
+    },
+    {
+      "period": "2020-12-31",
+      "available": 98,
+      "dupont_difference": -1.7763568394002505e-15
+    },
+    {
+      "period": "2021-12-31",
+      "available": 97,
+      "dupont_difference": 1.7763568394002505e-15
+    },
+    {
+      "period": "2022-12-31",
+      "available": 98,
+      "cash_difference": -4.547473508864641e-13,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": 0.0
+    },
+    {
+      "period": "2023-12-31",
+      "available": 99,
+      "cash_difference": -4.547473508864641e-13,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": 0.0
+    },
+    {
+      "period": "2024-12-31",
+      "available": 100,
+      "cash_difference": 1.1368683772161603e-13,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": 0.0
+    },
+    {
+      "period": "2025-12-31",
+      "available": 99,
+      "cash_difference": -8.526512829121202e-14,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": 0.0
+    },
+    {
+      "period": "2026-03-31",
+      "available": 99,
+      "cash_difference": -1.7053025658242404e-13,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": -4.440892098500626e-16
+    },
+    {
+      "period": "2026-06-30",
+      "available": 99,
+      "cash_difference": 0.0,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": -8.881784197001252e-16
+    },
+    {
+      "period": "2026-09-30",
+      "available": 99,
+      "cash_difference": -3.410605131648481e-13,
+      "held_for_sale_adjustment": null,
+      "dupont_difference": -1.7763568394002505e-15
+    }
+  ],
+  "http_assets": [
+    {
+      "path": "dashboard/index.html",
+      "status": 200
+    },
+    {
+      "path": "dashboard/style.css",
+      "status": 200
+    },
+    {
+      "path": "dashboard/app.js",
+      "status": 200
+    },
+    {
+      "path": "dashboard/financial-data.js",
+      "status": 200
+    },
+    {
+      "path": "dashboard/财务数据.csv",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2016-2016年年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2017-2017年年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2018-2018年年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2019-2019年年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2020-中国神华2020年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2021-中国神华2021年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2022-中国神华2022年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2023-中国神华2023年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2024-中国神华2024年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/AR2025-中国神华2025年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/N1225185746-中国神华2026年第一季度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/N1225531759-中国神华2026年半年度报告.pdf",
+      "status": 200
+    },
+    {
+      "path": "02_原始资料/定期报告与公告/N1225620903-中国神华2026年第三季度报告.pdf",
+      "status": 200
+    }
+  ],
+  "missing_policy": "未披露不补零",
+  "ui_checks": "另由agent-browser核验年度/季度切换、指标搜索、分组、三表切换和响应式排版"
+}

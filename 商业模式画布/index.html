@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>商业模式画布对比</title>
+<style>
+:root { --bg:#F2F2F0; --ink:#1A1A1A; --muted:#4A5563; --line:#e5e7eb; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter,system-ui,-apple-system,"PingFang SC","Noto Sans SC",sans-serif; }
+header { max-width:1100px; margin:0 auto; padding:28px 24px 0; }
+.brand { font-family:"Songti SC","Noto Serif SC",serif; font-size:28px; font-weight:700; }
+main { max-width:1100px; margin:0 auto; padding:8px 24px 64px; }
+h1 { font-family:"Songti SC","Noto Serif SC",serif; font-size:40px; line-height:1.25; margin:18px 0 8px; }
+.lead { color:var(--muted); font-size:16px; margin:0 0 28px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px; }
+.card { display:block; background:#fff; border:1px solid var(--line); border-radius:16px; padding:20px; text-decoration:none; color:inherit; }
+.card:hover { border-color:#111; }
+.kicker { color:#4f46e5; font-size:13px; }
+.card h2 { margin:8px 0 6px; font-size:24px; }
+.title { margin:0 0 10px; font-weight:650; line-height:1.45; }
+.intro { margin:0; color:var(--muted); font-size:15px; line-height:1.7; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+
+</style>
+</head>
+<body>
+<header><div class="brand">商业模式画布</div></header>
+<nav class="company-bar" aria-label="切换公司"><a class="company-chip is-current" href="index.html">全部</a><a class="company-chip" href="eastroc.html">东鹏饮料</a><a class="company-chip" href="yili.html">伊利</a><a class="company-chip" href="catl.html">宁德时代</a><a class="company-chip" href="united-imaging.html">联影医疗</a><a class="company-chip" href="apple.html">苹果</a><a class="company-chip" href="wuxi-apptec.html">药明康德</a><a class="company-chip" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<h1>放在一起看</h1>
+<p class="lead">点上面的公司名称直接切换。页面只有中文。</p>
+<div class="grid">
+<a class="card" href="eastroc.html">
+<div class="kicker">能量饮料 / 功能饮料</div>
+<h2>东鹏饮料</h2>
+<p class="title">东鹏特饮：卖出最多瓶子的公司，利润仍停在这一瓶上</p>
+<p class="intro">东鹏饮料把疲劳场景做成全国复购，2025年营业收入208.75亿元。东鹏特饮销量份额51.6%、销售额份额38.3%，监测价格约为能量饮料市场均价的四分之三。产品毛利约84.6%来自毛利率50.79%的能量饮料。通路是3479家经销商和450余万终端：预收货款27.89亿元，返利计提已升至31.85亿元。2026年前九个月特饮收入只增长1.7%，增量改由茶饮料承担，公司毛利率上升主要来自包材锁价。</p>
+</a><a class="card" href="yili.html">
+<div class="kicker">乳制品 / 包装食品</div>
+<h2>伊利</h2>
+<p class="title">伊利：经销商先打款，利润留在原奶价差里</p>
+<p class="intro">伊利在年报里自称中国乳业第一。2025 年液体乳卖出 875.5 万吨，这条业务的收入仍少了 45.8 亿元。降价和更便宜的产品结构是主因，销量只占很小一块。利润修复是因为原奶成本降得比货架价更多。经销占收入的 96.3%，货款预付。2026 年上半年营收增长 4%，归母净利润下降 20%，澳优商誉减值 15.5 亿元。这是一门进入收获期的价差生意。第二曲线的溢价已经减掉。</p>
+</a><a class="card" href="catl.html">
+<div class="kicker">动力电池与储能</div>
+<h2>宁德时代</h2>
+<p class="title">宁德时代：技术领先如何变成利润与现金</p>
+<p class="intro">宁德时代通过研发、规模制造和客户适配，将电池性能转化为车企及储能客户可使用的方案。商业优势需要持续兑现为合理利润和现金回报，降价压力、资本投入及交付周期决定规模扩张的质量。</p>
+</a><a class="card" href="united-imaging.html">
+<div class="kicker">医学影像与放射治疗设备</div>
+<h2>联影医疗</h2>
+<p class="title">联影医疗商业模式：从设备出海到服务飞轮</p>
+<p class="intro">联影医疗依靠全栈研发销售高端影像与放疗设备，再用维修与升级延长客户价值。海外与服务持续扩张，2026 年前三季度收入增长但利润下降、经营现金流转负，说明服务潜力尚未消除工业设备周期。</p>
+</a><a class="card" href="apple.html">
+<div class="kicker">消费电子与服务</div>
+<h2>苹果</h2>
+<p class="title">苹果：确定感卖出了年金，增长仍靠一部手机</p>
+<p class="intro">截至 2026 年 9 月 26 日的这一年，苹果净销售额 4,788.3 亿美元，服务毛利率 76.2%，产品毛利率 39.3%。服务占收入从 26.2% 降到 25.8%，因为 626.7 亿美元的收入增量里有 445.1 亿来自 iPhone。硬件工程出身的约翰·特努斯于 2026 年 9 月 1 日接任首席执行官，同一季节公司在存储更紧的市场上提了价。账号里的锁定还在。它解释不了这一年的增长。</p>
+</a><a class="card" href="wuxi-apptec.html">
+<div class="kicker">医药研发生产服务</div>
+<h2>药明康德</h2>
+<p class="title">药明康德：跟着分子走到商业化，发票系在一个客户身上</p>
+<p class="intro">药明康德把药物发现当作入口，把商业化生产当作利润。2026年前九个月收入已超过2025年全年，化学业务约占该期收入的86%，2025年毛利率随后期项目升至47.64%。护城河是已通过检查的产能和难以搬走的工艺与申报文件。裂缝同样具体：最大客户占2025年收入的37.92%，美国客户约占持续经营收入的72%，而美国对生物技术供应商的限制尚未落定。</p>
+</a><a class="card" href="mengniu.html">
+<div class="kicker">乳制品 / 包装食品</div>
+<h2>蒙牛</h2>
+<p class="title">蒙牛：原奶便宜了三年，经营利润率还停在 8%</p>
+<p class="intro">蒙牛把原奶做成可以天天重复的品牌习惯。2025 年毛利率升到 39.9%，经营利润率仍停在 8.0%，因为销售费用的绝对额几乎和伊利一样，收入却少了将近三成。液态奶仍在支付账单。奶酪和鲜奶在增长，体量还改不了这张损益表。</p>
+</a><a class="card" href="kweichow-moutai.html">
+<div class="kicker">高端白酒</div>
+<h2>贵州茅台</h2>
+<p class="title">贵州茅台：品牌共识的溢价与渠道的再平衡</p>
+<p class="intro">贵州茅台以品质和品牌认知支撑高溢价，通过经销与直销实现收入。当前经营重点是让渠道调整服务于真实消费，并维持产品价格、经销积极性与消费者接受度之间的平衡。</p>
+</a><a class="card" href="mindray.html">
+<div class="kicker">医疗器械 / 数智医疗</div>
+<h2>迈瑞医疗</h2>
+<p class="title">迈瑞医疗商业模式：从装机入口到医院基础设施</p>
+<p class="intro">迈瑞医疗用覆盖多个科室的设备矩阵取得装机，再通过试剂、耗材、软件和服务复利化医院关系。它的护城河来自临床信任、装机数据、本地化网络和跨科室工作流的叠加。下一阶段的关键检验，是AI与数智方案能否转化为可量化的医院运营结果。</p>
+</a>
+</div>
+</main>
+</body>
+</html>

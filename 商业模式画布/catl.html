@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>宁德时代：技术领先如何变成利润与现金</title>
+<style>
+    
+:root {
+  --bg-primary: #F2F2F0;
+  --bg-secondary: #FFFFFF;
+  --bg-accent: #E5E5E5;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --accent-primary: #1A1A1A;
+  --accent-secondary: #E8F5E9;
+  --font-serif: 'Playfair Display', 'Times New Roman', Times, serif;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-sc: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+html[lang='zh'] .font-serif,
+.font-serif:lang(zh),
+.font-serif:lang(zh-CN) {
+  font-family: var(--font-serif-sc) !important;
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg { width: 100%; height: 100%; display: block; }
+    .font-serif { font-family: var(--font-serif); }
+    .page { min-height: 100vh; background: var(--bg-primary); }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .article-shell { max-width: 768px; margin: 0 auto; padding: 0 24px; }
+    .lang-en [data-locale="zh"], .lang-zh [data-locale="en"] { display: none !important; }
+
+    .site-header { width: 100%; padding: 32px 0; background: transparent; position: relative; z-index: 50; }
+    .site-header-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand-mark { width: 40px; height: 40px; padding: 6px; background: #000; color: #fff; border-radius: 12px; flex: none; }
+    .brand-title { font-family: var(--font-sans); font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: -0.02em; color: var(--text-primary); }
+    .nav-center { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary); }
+    .nav-right svg { width: 16px; height: 16px; }
+    .lang-link { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .lang-link.active { color: #000; font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .nav-center { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; transform: translateX(-50%); }
+      .nav-pill { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: all .2s ease; }
+      .nav-pill:hover { color: #000; background: rgba(0, 0, 0, 0.05); }
+      .nav-pill-icon { width: 16px; height: 16px; }
+    }
+
+    .breadcrumb { width: 100%; max-width: 1280px; padding: 16px 24px 32px; margin: 0 auto; }
+    .breadcrumb ol { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 14px; color: #6b7280; }
+    .breadcrumb a:hover { color: #000; }
+    .breadcrumb .separator { color: #9ca3af; }
+    .breadcrumb .current { color: #111827; font-weight: 500; }
+
+    .hero { padding: 32px 24px 48px; max-width: 1024px; margin: 0 auto; }
+    .industry-tag { display: inline-block; padding: 4px 12px; margin-bottom: 24px; border-radius: 999px; background: #eef2ff; color: #4f46e5; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5vw, 48px); line-height: 1.1; font-weight: 800; color: #111827; text-align: center; }
+    .hero p { margin: 0; font-size: clamp(18px, 2vw, 20px); line-height: 1.7; color: #6b7280; text-align: left; }
+
+    .canvas-section { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+    .canvas-grid-top { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(200px, auto)); gap: 12px; }
+    .canvas-grid-bottom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .canvas-card { height: 100%; min-height: 100%; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; overflow: hidden; }
+    .canvas-card-header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #f3f4f6; }
+    .canvas-card-header h2 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: #1A1A1A; }
+    .canvas-icon-wrap { position: relative; width: 24px; height: 24px; flex: none; }
+    .canvas-icon-bg { position: absolute; inset: 0; background: rgb(238 242 255); border-radius: 999px; }
+    .canvas-icon { position: absolute; inset: 5px; color: rgb(79 70 229); }
+    .canvas-card-content { flex: 1; padding: 16px; }
+    .canvas-card-content ul { margin: 0; padding-left: 18px; color: #6b7280; font-size: 14px; line-height: 1.8; }
+    .canvas-card-content li { margin-bottom: 4px; }
+
+    .insight-section { width: 100%; background: #fff; border-top: 1px solid #e5e7eb; padding: 80px 0 0; display: flex; justify-content: center; }
+    .insight-inner { width: 100%; max-width: 768px; padding: 0 24px 0; }
+    .insight-title { margin: 0 0 48px; text-align: center; font-size: 36px; font-weight: 800; color: #111827; }
+    .article-body { font-family: var(--font-sans); }
+    .article-body blockquote { margin: 0 0 32px; padding: 0 0 0 18px; border-left: 4px solid #d1d5db; color: #4b5563; }
+    .article-body blockquote p { margin: 0 0 12px; }
+    .article-body h2 { margin: 48px 0 18px; padding-left: 16px; border-left: 8px solid #4f46e5; font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: #111827; }
+    .article-body h3 { margin: 30px 0 12px; padding-left: 16px; border-left: 8px solid #000; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: #111827; }
+    .article-body p { margin: 0 0 18px; color: #4A5563; font-size: 18px; line-height: 1.9; letter-spacing: 0.01em; }
+    .article-body ul { margin: 0 0 18px; padding-left: 24px; color: #4A5563; }
+    .article-body li { margin-bottom: 8px; line-height: 1.9; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .article-body th { background: #f8fafc; color: #374151; }
+    .article-body a { color: #4f46e5; }
+    .article-body code { background: #f3f4f6; border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+
+    .live-link-wrap { padding: 36px 0 20px; text-align: center; }
+    .live-link { display: inline-flex; align-items: center; gap: 8px; color: #6b7280; font-size: 14px; font-weight: 500; border-bottom: 1px solid #d1d5db; padding-bottom: 2px; }
+    .live-link svg { width: 16px; height: 16px; }
+    .live-link:hover { color: #000; border-bottom-color: #000; }
+
+    .site-footer { width: 100%; background: #111111; padding: 96px 0 48px; border-top: 1px solid #111111; overflow: hidden; position: relative; margin-top: 0; }
+    .site-footer::before { content: 'BusinessModelCraft'; position: absolute; left: 24px; top: 24px; font-family: var(--font-serif); font-size: min(12vw, 128px); line-height: 0.8; color: #fff; opacity: 0.06; letter-spacing: -0.04em; white-space: nowrap; }
+    .site-footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin-left: auto; width: fit-content; }
+    .footer-link { display: flex; align-items: center; gap: 12px; color: #6b7280; font-size: 14px; font-weight: 500; }
+    .footer-link:hover { color: #fff; }
+    .footer-link-icon-wrap { width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,0.1); display: inline-flex; align-items: center; justify-content: center; }
+    .footer-link:hover .footer-link-icon-wrap { background: #fff; color: #000; }
+    .footer-link-icon-wrap svg { width: 16px; height: 16px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; display: flex; justify-content: center; color: #6b7280; font-size: 13px; }
+
+    @media (min-width: 768px) {
+      .footer-links { align-items: flex-end; }
+      .footer-bottom { justify-content: flex-end; }
+    }
+
+    @media (max-width: 1023px) {
+      .canvas-grid-top { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+      .canvas-slot[style] { grid-column: auto !important; grid-row: auto !important; }
+      .canvas-grid-bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .site-header-inner { align-items: flex-start; }
+      .brand-title { font-size: 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      .breadcrumb, .canvas-section, .insight-inner, .site-header-inner, .site-footer-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-right { margin-left: auto; }
+      .hero h1 { font-size: 36px; }
+      .insight-title { font-size: 30px; }
+      .article-body p { font-size: 17px; }
+      .canvas-grid-top { grid-template-columns: 1fr; }
+    }
+  
+.case-switch-wrap { display: inline-flex; align-items: center; margin-left: 8px; }
+.case-switch-wrap select { height: 36px; border-radius: 999px; border: 1px solid #e5e7eb; padding: 0 12px; background: #fff; color: #111; font-size: 14px; }
+</style>
+<style>
+ .canvas-section{padding-bottom:36px}.article-body table{font-size:14px;display:block;overflow-x:auto}
+ .hero h1{line-height:1.3}.site-footer::before{content:'商业模式画布'}
+ @media print{.site-header,.site-footer,.breadcrumb,.live-link-wrap{display:none}.canvas-grid-top,.canvas-grid-bottom{break-inside:avoid}.hero{padding-top:20px}}
+</style><style id="company-bar-style">
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+</style></head>
+<body class="page lang-zh" id="page-body">
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand external-link" data-href-en="index.html" data-href-zh="index.html" href="index.html">
+<span class="brand-mark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" width="14" x="5" y="5"></rect><path d="M9 5v14" stroke="currentColor" stroke-width="2"></path><path d="M15 5v14" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="brand-title">商业模式画布</span>
+</a>
+
+</div>
+</header><nav aria-label="切换公司" class="company-bar"><a class="company-chip" href="index.html">全部</a><a class="company-chip" href="eastroc.html">东鹏饮料</a><a class="company-chip" href="yili.html">伊利</a><a class="company-chip is-current" href="catl.html">宁德时代</a><a class="company-chip" href="united-imaging.html">联影医疗</a><a class="company-chip" href="apple.html">苹果</a><a class="company-chip" href="wuxi-apptec.html">药明康德</a><a class="company-chip" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<section class="hero">
+<span class="industry-tag">动力电池与储能</span>
+<h1 class="font-serif">宁德时代：技术领先如何变成利润与现金</h1>
+<p>宁德时代通过研发、规模制造和客户适配，将电池性能转化为车企及储能客户可使用的方案。商业优势需要持续兑现为合理利润和现金回报，降价压力、资本投入及交付周期决定规模扩张的质量。</p>
+</section>
+<p style="text-align:center;color:#666;font-size:14px;padding:0 24px;">资料截至 2026 年 12 月 6 日｜画布为分析归纳，事实出处与计算口径见下文。</p><section class="canvas-section">
+<div class="canvas-grid-top"><div class="canvas-slot" style="grid-column: 1; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>重要合作伙伴</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>材料与设备供应商：共同控制成本、质量与供货稳定性。</li><li>车企及合资伙伴：协同适配和量产，也会争取采购自主权。</li><li>储能集成、工程及开发伙伴：共同完成交付与验收。</li><li>回收和资源合作方：补充材料供给，需管理资源价格风险。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 12h-4l-3 9-6-18-3 9H2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></span>
+</div>
+<h2>关键业务</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>材料、系统与工艺研发，将性能转化为可量产方案。</li><li>良率和质量管理，减少报废、返工及长期售后风险。</li><li>组织产能、订单和交付，避免扩产超过可盈利需求。</li><li>管理应收与存货，缩短投入到回款的周期。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" fill="none" stroke="currentColor" stroke-width="2"></path><path d="m3.3 7 8.7 5 8.7-5" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M12 22V12" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>核心资源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>材料与系统研发、知识产权及制造工艺积累。</li><li>量产和验证经验，帮助降低客户导入及交付风险。</li><li>供应链、工厂和资本，支持跨区域规模供货。</li><li>客户工程协作积累，形成有限度的切换成本。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 3; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="4" rx="1" stroke="currentColor" stroke-width="2" width="18" x="3" y="8"></rect><path d="M12 8v13" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16.5 8a2.5 2.5 0 1 0 0-5C14 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>价值主张</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>对车企：在安全、续航、快充、寿命与成本之间提供可交付组合。</li><li>对储能客户：以效率、寿命和可靠性支持项目长期收益。</li><li>对合作方：提供研发、制造及供应链协作能力。</li><li>溢价需要由综合价值证明，参数领先须经过量产验证。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 21-1.45-1.32C5.4 15.36 2 12.28 2 8.5A4.5 4.5 0 0 1 6.5 4 5 5 0 0 1 12 7a5 5 0 0 1 5.5-3A4.5 4.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.18Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户关系</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>项目适配、验证、量产供货与售后形成持续协作。</li><li>同一车型或项目切换有成本，新项目仍需重新争取。</li><li>共同开发与长期合作提高黏性，客户也可多方采购。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10 17h4V5H2v12h3" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M14 9h4l4 4v4h-2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="7" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle><circle cx="17" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle></svg></span>
+</div>
+<h2>渠道通路</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>企业项目开发、产品定点、商务供货和售后服务。</li><li>自建及合资基地支持贴近客户的交付。</li><li>技术授权拓展合作，收益和责任取决于具体协议。</li><li>定点和意向订单需继续转成实际交付与收入。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 5; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户细分</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>乘用车及商用车企业：需要产品竞争力与稳定量产供货。</li><li>储能系统集成商、开发商及电力相关客户：关注运行收益与履约。</li><li>材料和回收业务客户：关注规格、成本与供应连续性。</li><li>最终驾驶者和电站运营方的诉求，经采购客户传导。</li></ul>
+</div>
+</section></div></div><div class="canvas-grid-bottom"><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M2 7h20v10H2z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="16" cy="12" fill="currentColor" r="1"></circle></svg></span>
+</div>
+<h2>成本结构</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>材料、制造人工与能源、设备折旧及产线爬坡。</li><li>研发、销售管理、售后质保及海外运营。</li><li>库存、应收、预付款与产能建设占用资本。</li><li>降本要兼顾安全、性能和交付质量。</li></ul>
+</div>
+</section></div><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 7h6v6" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>收入来源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>动力电池及储能电池系统销售构成收入主体。</li><li>电池材料与回收、矿产及其他业务提供补充收入。</li><li>授权、系统交付等需按具体合同和业务口径判断。</li><li>收入受销量、售价、组合与确认时点共同影响。</li></ul>
+</div>
+</section></div></div>
+</section>
+<section class="insight-section">
+<div class="insight-inner">
+<h2 class="insight-title font-serif">深度解析</h2>
+<blockquote>
+<p>车企需要电池按时装车，储能项目需要设备在多年运行中兑现性能承诺。宁德时代通过研发、规模制造和客户协作，把这些要求转化为可交付的产品。它能留住多少利润，取决于技术与可靠性的价值，能否覆盖持续降价、扩产和资金占用的代价。</p>
+</blockquote>
+<p>分析对象为宁德时代新能源科技股份有限公司及其合并范围，沿用中文交付。资料检索截至 2026 年 12 月 6 日，经营底账采用 2025 年全年和 2026 年前三季度数据。下文区分公告事实、管理层陈述和分析判断；季度报告未经审计。[来源: 资料甲、乙；检索日期为本次工作日期]</p>
+<h2>二、价值的起源：客户愿意为什么付钱</h2>
+<h3>对车企：让一款车可以规模交付</h3>
+<p>分析判断：车企的采购目标包含电池价格，也包含续航、快充、安全、整车空间、寿命与准时交付。更便宜的电芯如果增加整车适配成本、拖延上市或带来保修风险，综合价值可能更低。宁德时代需要证明其方案能提高整车的实际竞争力，同时让采购部门接受价格。</p>
+<p>电池进入车型后，结构、热管理、软件控制和验证工作会形成切换成本。这种约束主要作用于已导入项目。下一代车型仍可能重新选择方案，车企也可以增加供应商、建设自有电池能力。因此，客户黏性需要持续依靠产品和服务维护，不能视为永久锁定。</p>
+<h3>对储能客户：让全生命周期收益更可预测</h3>
+<p>分析判断：储能项目关注每次有效充放电的成本、可用率、衰减、安全与运维。购置价格只是项目现金流的一部分；效率下降、提前更换电池或停机，都可能降低收益。对于需要融资的项目，供应商履约能力和质量记录也可能影响投资方对长期运行的信心，但这不代表任何项目天然能够获得融资。</p>
+<p>公司的年报将电芯、系统及相关解决方案列为业务内容，并披露与系统集成商、投资商、开发商、电网公司及工程总包商合作。管理层在近期业绩交流中表示，储能产品正在从电芯和直流侧产品延伸至交流侧和系统产品，交付及收入确认周期也随之延长。[来源: 资料甲、丙；交流内容为管理层陈述]</p>
+<h2>三、赚钱的逻辑：规模、组合与现金转化</h2>
+<h3>经营底账</h3>
+<p>金额为人民币亿元，四舍五入。毛利率按合并营业收入与营业成本计算，归母净利润占收入比例是分析指标，不等同于合并净利润率。</p>
+<table>
+<tr>
+<th>指标</th>
+<th>2025 年全年</th>
+<th>2026 年前三季度</th>
+<th>来源</th>
+</tr>
+<tr>
+<td>营业收入</td>
+<td>4,237.02，同比增长 17.04%</td>
+<td>4,421.37，同比增长 56.19%</td>
+<td>资料甲、乙</td>
+</tr>
+<tr>
+<td>归母净利润</td>
+<td>722.01，同比增长 42.28%</td>
+<td>645.30，同比增长 31.60%</td>
+<td>资料甲、乙</td>
+</tr>
+<tr>
+<td>扣非归母净利润</td>
+<td>不在此表展开</td>
+<td>578.76，同比增长 32.68%</td>
+<td>资料乙</td>
+</tr>
+<tr>
+<td>经营活动现金流量净额</td>
+<td>约 1,332，同比增长 37.35%</td>
+<td>616.25，同比下降 23.60%</td>
+<td>资料甲、乙</td>
+</tr>
+<tr>
+<td>合并毛利率</td>
+<td>约 26.27%</td>
+<td>约 22.72%，上年同期约 25.31%</td>
+<td>据资料甲、乙原值计算</td>
+</tr>
+<tr>
+<td>归母净利润占收入比例</td>
+<td>约 17.04%</td>
+<td>约 14.60%，上年同期约 17.32%</td>
+<td>据资料甲、乙原值计算</td>
+</tr>
+</table>
+<p>2026 年前三季度收入增长较快，毛利率和归母净利润占收入比例却低于上年同期。这是观察单位价值捕获的信号，但报表还受产品结构、成本、汇率及投资收益等影响，不能据此将全部变化归因于售价或客户议价。[来源: 资料乙；机制解释为分析判断]</p>
+<p>管理层在 2026 年 10 月的业绩交流中，将第三季度单位盈利变化归因于产品结构，以及消费税和出口退税的影响，并表示正在与客户沟通分担影响。该表述反映管理层解释；现有节选没有提供各因素的金额桥接，不能推算每项对利润的贡献，也不能将单季解释直接套用到前三季度全部变化。[来源: 资料丙]</p>
+<h3>动力电池仍是主体，储能尚未主导收入</h3>
+<table>
+<tr>
+<th>业务</th>
+<th>2025 年收入</th>
+<th>占总收入比例</th>
+<th>2025 年毛利率</th>
+</tr>
+<tr>
+<td>动力电池系统</td>
+<td>3,165.06 亿元</td>
+<td>74.70%</td>
+<td>23.84%</td>
+</tr>
+<tr>
+<td>储能电池系统</td>
+<td>624.40 亿元</td>
+<td>14.74%</td>
+<td>26.71%</td>
+</tr>
+<tr>
+<td>电池材料及回收</td>
+<td>218.61 亿元</td>
+<td>5.16%</td>
+<td>27.27%</td>
+</tr>
+<tr>
+<td>电池矿产资源</td>
+<td>59.78 亿元</td>
+<td>1.41%</td>
+<td>11.25%</td>
+</tr>
+<tr>
+<td>其他业务</td>
+<td>169.17 亿元</td>
+<td>3.99%</td>
+<td>本表不列示</td>
+</tr>
+</table>
+<p>[来源: 资料甲；金额由千元换算为亿元]</p>
+<p>动力和储能合计贡献 89.44% 的收入。储能毛利率高于动力电池，但其收入规模仍小得多；不同业务对研发、交付、质保及资本的占用也不同，不能单凭毛利率判断各自的资本回报。材料与矿产业务又暴露于资源价格、库存及投资回收风险。[来源: 资料甲；占比为加总计算，资本回报讨论为分析判断]</p>
+<p>年报披露全年锂离子电池销量约 661 吉瓦时，动力约 541 吉瓦时，储能约 121 吉瓦时。分项和总量存在取整差异，不据此编造未披露的精确销量。出货销量、下游装车使用量及收入确认口径不同，也不宜机械相除后将结果称为某款产品的售价。[来源: 资料甲]</p>
+<h3>制造规模如何变成利润</h3>
+<p>分析判断：利润来自售价与材料、制造、研发和履约成本之间的空间。规模能分摊研发及产线成本，改善采购与生产安排；良率提升可以减少报废和返工。但客户也会要求分享降本收益，因此企业需要持续降低单位成本，才有条件同时保住订单和利润。</p>
+<p>2025 年研发投入约 221.47 亿元，占收入 5.23%。年报成本构成中，电池行业主营业务的直接材料占对应营业成本 71.79%，该比例不能当作全公司所有业务的成本结构。原料价格变化会影响成本和合同定价，采购降价并不必然全部留在公司利润中。[来源: 资料甲；传导机制为分析判断]</p>
+<p>年报披露电池系统产能约 772 吉瓦时、产能利用率 96.9%、产量约 748 吉瓦时，期末实物库存约 186 吉瓦时、同比增加 75.47%。这些数据说明产线使用与库存需要一起观察；高利用率无法单独证明全部产出已被终端需求吸收。[来源: 资料甲；最后一句为分析判断]</p>
+<h3>现金流是另一张成绩单</h3>
+<p>2026 年第三季度末，应收账款约 1,129.12 亿元，较年初增加 47.78%；存货约 1,447.70 亿元，增加 53.15%；预付款约 264.60 亿元，增加 85.26%。公司分别解释为业务规模增加及支付供应商款项增加。这些是期末对年初的比较，不能与前三季度收入同比增幅直接相减来判断周转恶化。[来源: 资料乙]</p>
+<p>管理层在业绩交流中表示，近几个季度存货周转天数相对稳定，增长主要来自发出商品，储能系统交付与确认周期也有所延长。当前资料未提供足以独立复算的完整周转明细，故将这一解释保留为管理层陈述。[来源: 资料丙]</p>
+<p>分析判断：公司需要在采购、生产、发货、验收和收款之间垫付资金。经营现金流下降需要联看供应商支付、客户回款、票据及税费；本次取得的交流节选未完整覆盖现金流问答，不作单一原因归因。经营现金流也没有扣除全部资本开支，不能直接等同于自由现金流或可分配利润。</p>
+<h2>四、防御体系：研发、量产与客户验证的循环</h2>
+<p>年报引述行业机构统计，2025 年公司全球动力电池使用量份额为 39.2%；境外收入约 1,296.41 亿元，占收入 30.60%。份额属于公司引用的外部统计，本次未独立复核原始数据库；境外收入也不等于海外工厂收入。[来源: 资料甲]</p>
+<p>分析判断：宁德时代的竞争优势可以拆成一条有条件的循环：研发与工艺改善 → 产品更容易获得客户认可 → 扩大可盈利交付 → 分摊研发及制造成本 → 支持下一轮投入。循环成立，需要新增订单的价格足以覆盖资本和履约成本。</p>
+<p>实验室性能只是其中一步。客户需要不同批次、不同产线生产的电池都能稳定工作，供应商还要处理原材料波动、生产爬坡和现场问题。量产经验可以降低再次交付的风险，但新工厂、新化学体系和新应用场景仍需要重新验证。</p>
+<p>客户协作也产生工程积累。已经共同完成适配的项目，重新导入供应商通常要付出时间和成本。然而，车企希望保留议价权，会通过多供应商和自研降低依赖。宁德时代的竞争位置取决于客户能否找到综合价值足够接近的替代方案。</p>
+<p>这套机制具有规模经济和学习效应。它也存在管理边界：更多国家、工厂、产品与客户会增加组织复杂度。把每一次扩产都视为自动加深优势，会忽略新基地爬坡、闲置设备和质量事故的代价。</p>
+<h2>五、结构性风险与新业务的边界</h2>
+<h3>客户更强，供应商必须持续证明价值</h3>
+<p>年报披露前五名客户合计占年度销售额 38.96%，第一名占 13.73%，未在对应表格公开实名。客户集中度不能被解读为依赖某一家已猜测出的车企，也不能由此推算具体合作合同条件。[来源: 资料甲]</p>
+<p>分析判断：客户整车或项目利润承压时，会要求更低价格、更长账期或更灵活的订单安排。如果行业供给充足，已有技术优势也可能更多转化为客户收益。应跟踪公司能否在客户降本要求下维持合理毛利，以及订单能否按预期转成现金。</p>
+<h3>技术路线变化会检验存量资产</h3>
+<p>公司披露覆盖不同锂离子电池体系，并将研发延伸至钠电池等化学体系。[来源: 资料甲]</p>
+<p>分析判断：多路线储备有助于适配客户需求，也需要研发和设备投入。若新的材料、结构或工艺显著改变竞争条件，既有产线可能需要改造。技术发布与稳定量产、客户验证、成本达标分属不同阶段，不能由发布会参数直接确认新的利润来源，也不预测某条路线的胜负和商业化年份。</p>
+<h3>海外本地化让交付更近，也让经营更复杂</h3>
+<p>年报披露以自建基地为主，同时采用合资建厂、技术授权等方式扩充交付能力，并通过长期协议和合资合作组织供应链。[来源: 资料甲]</p>
+<p>分析判断：海外建厂有助于贴近客户，但需要处理当地运营、用工、能源、认证及政策条件。授权模式有机会减少直接资本投入，却也涉及技术边界、质量责任、收费和合作方履约。现有节选未单列授权收入和利润，不能把授权业务按成熟软件许可业务估算。</p>
+<h3>系统集成与换电：收入增加后，还要检验回报</h3>
+<p>分析判断：储能系统交付扩大了单个项目的供货范围，也增加工程协调、验收、售后和资金占用。随着公司向更完整的系统延伸，原有集成商可能同时具备客户、伙伴和竞争者身份，合作边界需要重新协商。</p>
+<p>公司年报披露推进换电网络；近期交流也介绍了建设进展。当前资料没有给出能够完整评估换电单站回报的独立损益和现金流，故将其作为待验证业务。[来源: 资料甲、丙]</p>
+<p>换电的商业检验包括车辆兼容性、站点利用率、电池资产占用、建设及运维成本。站点越多可能提升便利性，但低利用率站点仍会消耗资本；只有网络使用密度改善并产生合理回报，规模扩张才有经济意义。这一判断不能通过站点数量单独验证。</p>
+<h2>六、终局判断与点评</h2>
+<p>宁德时代是一家拥有研发、制造与客户协作积累的工业企业。它持续向车企和储能客户提供性能、成本与交付的可用组合，并通过规模摊薄长期投入。2025 年动力与储能构成主要收入，2026 年前三季度的收入增长、利润率变化和现金流表现，则提示增长质量需要分别检验。[来源: 资料甲、乙；整体评价为分析判断]</p>
+<p>对这门生意，后续可持续跟踪以下问题：</p>
+<ul>
+<li>动力和储能新增订单能否在合理利润下交付，产品结构变化是否改善长期收益？</li>
+<li>降本和制造改善能否跟上客户降价要求，毛利变化是否有可核实解释？</li>
+<li>应收、存货与供应商支付安排如何影响经营现金流，扩产后资本回报是否改善？</li>
+<li>海外本地化、系统集成、授权和换电分别需要多少资本，能够形成多少可持续现金收益？</li>
+</ul>
+<p>与前一份茅台分析相比，茅台更依赖消费者对品牌价值的认可；宁德时代更依赖企业客户对综合性能、成本和履约能力的持续选择。宁德时代需要反复把技术领先转化为可盈利的量产交付，并在客户、供应商和自身之间保留足够收益。这是判断其长期商业质量的主线。</p>
+<h2>资料来源与计算口径</h2>
+<ul>
+<li>资料甲：《宁德时代2025年年度报告》及摘要、《截至2025年12月31日止年度的年度业绩公告》，接口标记披露日期为 2026 年 3 月 10 日。使用合并报表、业务分类、产销、客户集中度、研发及经营模式节选。</li>
+<li>资料乙：《宁德时代2026年第三季度报告／2026年三季度报告》。接口同时返回 2026 年 10 月 20 日和 21 日的披露记录，核心财务数字一致，本报告不据此推定单一版本的确切发布时间。使用合并年初至报告期末数据，未经审计。</li>
+<li>资料丙：《宁德时代2026年10月20日投资者关系活动记录表》，接口标记披露日期为 2026 年 10 月 21 日。仅将获取到的问答作为管理层陈述，不补写截断内容。</li>
+<li>来源为同花顺公告检索接口，返回相关节选，未提供可验证的全文直达地址。“公告来源节选.json”保留取得内容，可按公告标题在巨潮资讯网检索全文；未虚构全文链接。</li>
+<li>原表金额主要以千元列示，换算亿元时除以十万。毛利率＝（营业收入－营业成本）÷营业收入；归母净利润占收入比例＝归母净利润÷营业收入。比例使用未取整原值计算。总量与分项取整差异保留。</li>
+<li>实物库存与报表存货金额分别反映数量和货币价值，不混用；期末对年初变动、年度同比和单季同比各保留原口径。合并口径与母公司报表不拼接。</li>
+<li>本次未取得可靠的单客户毛利、合同账期、授权独立利润、换电单站回报和分业务资本回报，不作数值估计。技术与客户切换、价值分配、风险传导均属分析判断。</li>
+</ul>
+</div>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>东鹏特饮：卖出最多瓶子的公司，利润仍停在这一瓶上</title>
+<style>
+    
+:root {
+  --bg-primary: #F2F2F0;
+  --bg-secondary: #FFFFFF;
+  --bg-accent: #E5E5E5;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --accent-primary: #1A1A1A;
+  --accent-secondary: #E8F5E9;
+  --font-serif: 'Playfair Display', 'Times New Roman', Times, serif;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-sc: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+html[lang='zh'] .font-serif,
+.font-serif:lang(zh),
+.font-serif:lang(zh-CN) {
+  font-family: var(--font-serif-sc) !important;
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg { width: 100%; height: 100%; display: block; }
+    .font-serif { font-family: var(--font-serif); }
+    .page { min-height: 100vh; background: var(--bg-primary); }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .article-shell { max-width: 768px; margin: 0 auto; padding: 0 24px; }
+    .lang-en [data-locale="zh"], .lang-zh [data-locale="en"] { display: none !important; }
+
+    .site-header { width: 100%; padding: 32px 0; background: transparent; position: relative; z-index: 50; }
+    .site-header-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand-mark { width: 40px; height: 40px; padding: 6px; background: #000; color: #fff; border-radius: 12px; flex: none; }
+    .brand-title { font-family: var(--font-sans); font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: -0.02em; color: var(--text-primary); }
+    .nav-center { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary); }
+    .nav-right svg { width: 16px; height: 16px; }
+    .lang-link { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .lang-link.active { color: #000; font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .nav-center { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; transform: translateX(-50%); }
+      .nav-pill { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: all .2s ease; }
+      .nav-pill:hover { color: #000; background: rgba(0, 0, 0, 0.05); }
+      .nav-pill-icon { width: 16px; height: 16px; }
+    }
+
+    .breadcrumb { width: 100%; max-width: 1280px; padding: 16px 24px 32px; margin: 0 auto; }
+    .breadcrumb ol { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 14px; color: #6b7280; }
+    .breadcrumb a:hover { color: #000; }
+    .breadcrumb .separator { color: #9ca3af; }
+    .breadcrumb .current { color: #111827; font-weight: 500; }
+
+    .hero { padding: 32px 24px 48px; max-width: 1024px; margin: 0 auto; }
+    .industry-tag { display: inline-block; padding: 4px 12px; margin-bottom: 24px; border-radius: 999px; background: #eef2ff; color: #4f46e5; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5vw, 48px); line-height: 1.1; font-weight: 800; color: #111827; text-align: center; }
+    .hero p { margin: 0; font-size: clamp(18px, 2vw, 20px); line-height: 1.7; color: #6b7280; text-align: left; }
+
+    .canvas-section { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+    .canvas-grid-top { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(200px, auto)); gap: 12px; }
+    .canvas-grid-bottom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .canvas-card { height: 100%; min-height: 100%; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; overflow: hidden; }
+    .canvas-card-header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #f3f4f6; }
+    .canvas-card-header h2 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: #1A1A1A; }
+    .canvas-icon-wrap { position: relative; width: 24px; height: 24px; flex: none; }
+    .canvas-icon-bg { position: absolute; inset: 0; background: rgb(238 242 255); border-radius: 999px; }
+    .canvas-icon { position: absolute; inset: 5px; color: rgb(79 70 229); }
+    .canvas-card-content { flex: 1; padding: 16px; }
+    .canvas-card-content ul { margin: 0; padding-left: 18px; color: #6b7280; font-size: 14px; line-height: 1.8; }
+    .canvas-card-content li { margin-bottom: 4px; }
+
+    .insight-section { width: 100%; background: #fff; border-top: 1px solid #e5e7eb; padding: 80px 0 0; display: flex; justify-content: center; }
+    .insight-inner { width: 100%; max-width: 768px; padding: 0 24px 0; }
+    .insight-title { margin: 0 0 48px; text-align: center; font-size: 36px; font-weight: 800; color: #111827; }
+    .article-body { font-family: var(--font-sans); }
+    .article-body blockquote { margin: 0 0 32px; padding: 0 0 0 18px; border-left: 4px solid #d1d5db; color: #4b5563; }
+    .article-body blockquote p { margin: 0 0 12px; }
+    .article-body h2 { margin: 48px 0 18px; padding-left: 16px; border-left: 8px solid #4f46e5; font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: #111827; }
+    .article-body h3 { margin: 30px 0 12px; padding-left: 16px; border-left: 8px solid #000; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: #111827; }
+    .article-body p { margin: 0 0 18px; color: #4A5563; font-size: 18px; line-height: 1.9; letter-spacing: 0.01em; }
+    .article-body ul { margin: 0 0 18px; padding-left: 24px; color: #4A5563; }
+    .article-body li { margin-bottom: 8px; line-height: 1.9; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .article-body th { background: #f8fafc; color: #374151; }
+    .article-body a { color: #4f46e5; }
+    .article-body code { background: #f3f4f6; border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+
+    .live-link-wrap { padding: 36px 0 20px; text-align: center; }
+    .live-link { display: inline-flex; align-items: center; gap: 8px; color: #6b7280; font-size: 14px; font-weight: 500; border-bottom: 1px solid #d1d5db; padding-bottom: 2px; }
+    .live-link svg { width: 16px; height: 16px; }
+    .live-link:hover { color: #000; border-bottom-color: #000; }
+
+    .site-footer { width: 100%; background: #111111; padding: 96px 0 48px; border-top: 1px solid #111111; overflow: hidden; position: relative; margin-top: 0; }
+    .site-footer::before { content: 'BusinessModelCraft'; position: absolute; left: 24px; top: 24px; font-family: var(--font-serif); font-size: min(12vw, 128px); line-height: 0.8; color: #fff; opacity: 0.06; letter-spacing: -0.04em; white-space: nowrap; }
+    .site-footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin-left: auto; width: fit-content; }
+    .footer-link { display: flex; align-items: center; gap: 12px; color: #6b7280; font-size: 14px; font-weight: 500; }
+    .footer-link:hover { color: #fff; }
+    .footer-link-icon-wrap { width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,0.1); display: inline-flex; align-items: center; justify-content: center; }
+    .footer-link:hover .footer-link-icon-wrap { background: #fff; color: #000; }
+    .footer-link-icon-wrap svg { width: 16px; height: 16px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; display: flex; justify-content: center; color: #6b7280; font-size: 13px; }
+
+    @media (min-width: 768px) {
+      .footer-links { align-items: flex-end; }
+      .footer-bottom { justify-content: flex-end; }
+    }
+
+    @media (max-width: 1023px) {
+      .canvas-grid-top { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+      .canvas-slot[style] { grid-column: auto !important; grid-row: auto !important; }
+      .canvas-grid-bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .site-header-inner { align-items: flex-start; }
+      .brand-title { font-size: 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      .breadcrumb, .canvas-section, .insight-inner, .site-header-inner, .site-footer-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-right { margin-left: auto; }
+      .hero h1 { font-size: 36px; }
+      .insight-title { font-size: 30px; }
+      .article-body p { font-size: 17px; }
+      .canvas-grid-top { grid-template-columns: 1fr; }
+    }
+  
+.case-switch-wrap { display: inline-flex; align-items: center; margin-left: 8px; }
+.case-switch-wrap select { height: 36px; border-radius: 999px; border: 1px solid #e5e7eb; padding: 0 12px; background: #fff; color: #111; font-size: 14px; }
+</style>
+<style id="company-bar-style">
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+</style></head>
+<body class="page lang-zh" id="page-body">
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand external-link" data-href-en="index.html" data-href-zh="index.html" href="index.html">
+<span class="brand-mark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" width="14" x="5" y="5"></rect><path d="M9 5v14" stroke="currentColor" stroke-width="2"></path><path d="M15 5v14" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="brand-title">商业模式画布</span>
+</a>
+
+</div>
+</header><nav aria-label="切换公司" class="company-bar"><a class="company-chip" href="index.html">全部</a><a class="company-chip is-current" href="eastroc.html">东鹏饮料</a><a class="company-chip" href="yili.html">伊利</a><a class="company-chip" href="catl.html">宁德时代</a><a class="company-chip" href="united-imaging.html">联影医疗</a><a class="company-chip" href="apple.html">苹果</a><a class="company-chip" href="wuxi-apptec.html">药明康德</a><a class="company-chip" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<section class="hero">
+<span class="industry-tag">能量饮料 / 功能饮料</span>
+<h1 class="font-serif">东鹏特饮：卖出最多瓶子的公司，利润仍停在这一瓶上</h1>
+<p>东鹏饮料把疲劳场景做成全国复购，2025年营业收入208.75亿元。东鹏特饮销量份额51.6%、销售额份额38.3%，监测价格约为能量饮料市场均价的四分之三。产品毛利约84.6%来自毛利率50.79%的能量饮料。通路是3479家经销商和450余万终端：预收货款27.89亿元，返利计提已升至31.85亿元。2026年前九个月特饮收入只增长1.7%，增量改由茶饮料承担，公司毛利率上升主要来自包材锁价。</p>
+</section>
+<section class="canvas-section">
+<div class="canvas-grid-top"><div class="canvas-slot" style="grid-column: 1; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>重要合作伙伴</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>3479家经销商是承重伙伴：没有这张网，450余万终端次日补不上货。单个经销商可替换，整网不可。</li><li>PET、糖和内容物供应商：直接材料占营业成本79.63%，包装占采购额44.99%，原料价格直接进毛利率。</li><li>委托加工5.12万吨，自产574万吨。生产不依赖单一外部工厂。</li><li>体育、出行和电竞伙伴用来加固疲劳和出汗场景。某个赞助结束，饮料仍然卖得出去。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 12h-4l-3 9-6-18-3 9H2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></span>
+</div>
+<h2>关键业务</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>把冰柜放进终端，并让特饮占住手最容易拿到的那一格。2025年渠道推广费同比增加57.55%，年报将其归因于冰柜投入。</li><li>维持经销秩序：五码关联、库存规则和返利考核，避免窜货打穿价格。</li><li>以销定产，并把工厂放到增量区域。14个基地中10个已投产，天津基地2025年12月投产。</li><li>不能失手的是特饮动销。新品发布的数量排在后面。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" fill="none" stroke="currentColor" stroke-width="2"></path><path d="m3.3 7 8.7 5 8.7-5" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M12 22V12" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>核心资源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>“累了、困了、喝东鹏特饮”在疲劳场合的条件反射。广告买得到，已经形成的反应买不到。</li><li>450余万终端，以及预先打款的3479家经销商。华南单商收入约1930万元，华北约329万元。</li><li>保健食品蓝帽子。2026年半年报称，东鹏特饮是国内少数能做抗疲劳声称的能量饮料。</li><li>2025年研发费用0.66亿元，约占收入0.3%。配方可以被复制。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 3; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="4" rx="1" stroke="currentColor" stroke-width="2" width="18" x="3" y="8"></rect><path d="M12 8v13" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16.5 8a2.5 2.5 0 1 0 0-5C14 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>价值主张</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>疲劳还没迫使人停下来时，用一瓶有功能声称、价格低于品类均价的冰镇饮料把状态续上。</li><li>2025年销量份额51.6%、销售额份额38.3%，监测价格约为能量饮料均价的四分之三。这个缺口就是价格约束。</li><li>补水啦用同一张网承接出汗后的补水，这是特饮覆盖不了的第二件任务。</li><li>主销装保持随手可复购的价格。改成高价小罐，会打断路上和夜班的再次购买。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 21-1.45-1.32C5.4 15.36 2 12.28 2 8.5A4.5 4.5 0 0 1 6.5 4 5 5 0 0 1 12 7a5 5 0 0 1 5.5-3A4.5 4.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.18Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户关系</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>低价、高频。复购靠口号、冰镇和扫码红包，不靠订阅。</li><li>经销商垫库存：2025年末预收货款27.89亿元，应收账款仅0.91亿元。</li><li>返利与折扣计提升至31.85亿元，增幅约71%。关系靠把毛利让回去维持。</li><li>每个活跃终端一年出厂收入约4600元。丢掉冰柜位置或业务员拜访，复购就停。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10 17h4V5H2v12h3" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M14 9h4l4 4v4h-2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="7" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle><circle cx="17" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle></svg></span>
+</div>
+<h2>渠道通路</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>经销占2025年主营收入85.66%。3479家经销商覆盖450余万活跃终端，选择的重点是密度。</li><li>成熟市场逐店精耕，新市场借用本地经销商的覆盖。加油站和商超等重客直营，毛利率50.13%，经销为44.04%。</li><li>线上约占3%，毛利率约50%。这套模式不靠线上成立。</li><li>14个生产基地、10个已投产，用来在离开广东之后缩短运输距离。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 5; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户细分</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>疲劳时刻的自购者：司机、夜班、加班和长时间看屏幕的人，给自己买一瓶冰饮料。付钱的人和喝的人是同一个。</li><li>补水啦的出汗场景：运动、学生和日常失水，范围大于专业运动员。</li><li>决策发生在夫妻店、加油站或商超冰柜前的几秒里。价格必须一眼看懂，瓶子必须是冰的。</li></ul>
+</div>
+</section></div></div><div class="canvas-grid-bottom"><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M2 7h20v10H2z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="16" cy="12" fill="currentColor" r="1"></circle></svg></span>
+</div>
+<h2>成本结构</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>成本加规模：材料是大头，直接人工只占营业成本2.02%，利润来自采购规模、工厂半径和销售费用率。</li><li>2025年销售费用34.05亿元，占收入16.3%。这是守住终端的成本。研发可以忽略。</li><li>每吨毛利约为能量饮料2155元、电解质饮料776元、其他饮料348元。车上装什么，决定赚多少。</li><li>经营现金流61.74亿元，购建长期资产22.69亿元。工厂仍由卖饮料的现金覆盖。</li></ul>
+</div>
+</section></div><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 7h6v6" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>收入来源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>能量饮料：2025年155.99亿元，占主营74.78%，毛利率50.79%，约占产品毛利84.6%。</li><li>电解质饮料：32.74亿元，占收入15.70%，毛利率34.77%，吨均收入大约是特饮的一半。</li><li>其他饮料：19.86亿元，毛利率15.53%。果之茶和东鹏大咖各自超过5亿元，对利润池几乎没有贡献。</li><li>顾客付钱，买的是立刻续上状态，或出汗之后把水补上。</li></ul>
+</div>
+</section></div></div>
+</section>
+<section class="insight-section">
+<div class="insight-inner">
+<h2 class="insight-title font-serif">深度解析</h2>
+<blockquote>
+<p>2025 年，东鹏饮料的营业收入达到 208.75 亿元。核心单品东鹏特饮在中国能量饮料市场拿下 51.6% 的销量份额，销售额份额是 38.3%。卖出去的瓶子和收回来的钱之间，隔着大约十三个百分点。这家公司用“累了、困了、喝东鹏特饮”把疲劳场景做成了全国复购，利润的大头仍来自毛利率 50.79% 的能量饮料。2026 年前九个月，这瓶特饮的收入只增长 1.7%，增量改由茶饮料承担。</p>
+</blockquote>
+<p>资料截至 2026 年 12 月 6 日，下文数字来自东鹏饮料 2025 年年度报告、2026 年半年度报告和 2026 年第三季度报告。三季报未经审计。凡是由披露数字相除得到的结果，文中都标明“按年报计算”或“按公告计算”。尼尔森 IQ 的份额采用公司年报转述。本分析没有另行取得原始监测数据。</p>
+<h2>一、解码商业基因</h2>
+<p>东鹏特饮被雇佣去完成的任务很具体。人还没累到必须停下来，但已经不适合作下一件事：再开两小时车，再值一个夜班，再撑完一场考试或一局排位。冰柜前的决策只有几秒。付钱的人和喝的人通常是同一个人，所以没有“采购经理要功能、使用者要好喝”这种分裂。产品必须同时满足三件事：功能声称站得住，价格让人不用商量，瓶子是冰的、伸手就拿得到。</p>
+<p>公司自己的价格带，写在份额缺口里。2025 年销量份额 51.6%，销售额份额 38.3%；2024 年这两个数字是 47.9% 和 34.9%。用销售额份额除以销量份额，2025 年约等于 74%，2024 年约等于 73%。东鹏特饮的监测售价大约是中国能量饮料市场均价的四分之三，而且这一年价格带没有突然下移。它赢下的是“够用、够便宜、到处都有”的位置，把更高的单价留给仍然卖得更贵的对手。[来源: 2025 年年度报告对尼尔森 IQ 的转述；比值为按年报数字计算]</p>
+<p>这个位置是一条约束线。公司可以加无糖、加“东方大鹏”这类低糖版本，也可以把电解质、茶和即饮咖啡塞进同一张网。它很难把主销装改成高价小罐，因为那会打断司机和夜班工人的随手复购。2025 年能量饮料销售收入 155.99 亿元，销量 367.57 万吨，吨均收入 4,243.84 元。按年报披露的收入增速 17.25% 和销量增速 19.21% 回推，上年吨均收入约 4,315 元，一年下降约 1.6%。降幅不大。2025 年公司没有靠大幅降价换份额。份额缺口则表明，它本来就站在市场均价下方。[来源: 2025 年年度报告分产品收入与产销量表]</p>
+<p>第二套任务是出汗之后的补水。“东鹏补水啦”在 2025 年做成 32.74 亿元的单品，同比增加 118.99%，毛利率 34.77%。它服务的场景从专业运动扩到学生、高温作业和日常出汗。吨均收入按年报计算约 2,233 元，大约是特饮的一半。同一家公司、同一张终端网，卖的是更便宜的一瓶水。客户愿意付钱，是因为“流汗了，喝这个”比“再研究一次配方”更省事。[来源: 2025 年年度报告]</p>
+<p>茶、即饮咖啡和植物蛋白被公司放进“1+6”的后半段。2025 年其他饮料收入 19.86 亿元，同比增加 94.08%，毛利率 15.53%。果之茶和东鹏大咖各自超过 5 亿元。这些产品证明渠道能把新品铺进去。它们还没有证明客户愿意为“东鹏”这两个字，在茶和咖啡上支付与特饮相近的毛利。[来源: 2025 年年度报告]</p>
+<h2>二、赚钱的逻辑</h2>
+<p>这门生意的利润池比收入表窄得多。按 2025 年分产品收入和成本计算，能量饮料毛利 79.22 亿元，电解质饮料 11.38 亿元，其他饮料 3.08 亿元。能量饮料占主营收入 74.78%，占这三块产品毛利的 84.6%。其他饮料贡献了 9.52% 的收入，只贡献 3.3% 的产品毛利。综合性饮料集团是收入口径上的事实，利润口径上仍然是一瓶特饮。[来源: 2025 年年度报告；占比为按年报计算]</p>
+<blockquote>
+<p><strong>业务快照</strong>（2025 年全年）</p>
+<table>
+<tr>
+<th>指标</th>
+<th>数值</th>
+</tr>
+<tr>
+<td>营业收入</td>
+<td>208.75 亿元，同比 +31.80%</td>
+</tr>
+<tr>
+<td>归母净利润</td>
+<td>44.15 亿元，同比 +32.72%</td>
+</tr>
+<tr>
+<td>毛利率</td>
+<td>44.91%（上年 44.81%）</td>
+</tr>
+<tr>
+<td>能量饮料收入 / 毛利率</td>
+<td>155.99 亿元 / 50.79%</td>
+</tr>
+<tr>
+<td>电解质饮料收入 / 毛利率</td>
+<td>32.74 亿元 / 34.77%</td>
+</tr>
+<tr>
+<td>其他饮料收入 / 毛利率</td>
+<td>19.86 亿元 / 15.53%</td>
+</tr>
+<tr>
+<td>销售费用</td>
+<td>34.05 亿元，占收入 16.3%</td>
+</tr>
+<tr>
+<td>研发费用</td>
+<td>0.66 亿元，占收入 0.32%</td>
+</tr>
+<tr>
+<td>经营现金流</td>
+<td>61.74 亿元</td>
+</tr>
+<tr>
+<td>购建长期资产支付的现金</td>
+<td>22.69 亿元</td>
+</tr>
+</table>
+<p>[来源: 2025 年年度报告；费用率按年报科目相除]</p>
+</blockquote>
+<p>单位经济按吨计算。冰柜、货车和业务员按体积送货。2025 年能量饮料每吨毛利约 2,155 元，电解质饮料约 776 元，其他饮料约 348 元。特饮一吨的毛利，大约是补水啦的 2.8 倍，是其他饮料的 6 倍。经销网络把三种液体送进同一只冰柜时，冰柜格位是稀缺的。多放一瓶毛利 348 元的茶，就少放一瓶毛利 2,155 元的特饮，除非那瓶茶打开了特饮进不去的场合。[来源: 按 2025 年年度报告收入、成本与销量计算]</p>
+<p>渠道选择把覆盖放在利润率前面。2025 年经销收入 178.68 亿元，占主营业务 85.66%，毛利率 44.04%。重客（加油站、商超等直营精细化终端）收入 23.63 亿元，毛利率 50.13%。线上收入 6.25 亿元，毛利率 50.06%，大约只占 3%。重客和线上更赚钱，公司仍把八成半的货交给经销商。原因是财务上可行的铺货方式：3,479 家经销商、450 余万个活跃终端，公司自己养不了这么多送货员。[来源: 2025 年年度报告]</p>
+<p>渠道还替公司垫着库存，但这笔垫款在 2025 年没有跟着收入长大。年末合同负债 59.74 亿元，看起来像一张很厚的预收款。拆开之后，应付销售返利与折扣 31.85 亿元，预收货款 27.89 亿元。预收货款比上年末的 28.97 亿元还少了 3.7%，而营业收入增加了 31.80%。合同负债增加 25.50%，几乎全是返利计提。返利与折扣从上年末的 18.64 亿元增至 31.85 亿元，增幅约 71%，远快于收入。应收账款只有 0.91 亿元。公司很少赊销，但也在用越来越多的事后让利，换经销商把货推进去。销售返利与折扣的估计，是审计报告里的关键审计事项。[来源: 2025 年年度报告合同负债附注及审计报告]</p>
+<p>成本结构配得上这门生意的类型：材料占大头，规模用来压采购和运费，品牌费用是另一条必须花的钱。营业成本里，直接材料占 79.63%，直接人工 2.02%，制造费用 11.10%，运费 7.25%。采购额中内容物占 50.79%，包装材料占 44.99%。这是一门把配方、糖、水和瓶子组装起来的生意，毛利率对 PET 和大宗原料敏感。年报把 2025 年毛利率从 44.81% 升到 44.91% 归因于原材料价格下降，升幅只有 0.1 个百分点，成本红利在这一年几乎被销量结构吃掉。[来源: 2025 年年度报告]</p>
+<p>真正的经营费用在销售端。销售费用 34.05 亿元，同比增加 27.00%，慢于收入的 31.80%，所以 2025 年利润增速还能跟上收入。年报写明，渠道推广费同比增加 57.55%，主因是冰柜投放；销售人员薪酬增加 23.04%，因为全国化要加人。研发费用 0.66 亿元。配方可以被仿，冰柜位置和拜访频次才是每周都要花钱守住的东西。经营现金流 61.74 亿元，购建固定资产等长期资产支付 22.69 亿元。到 2025 年，工厂扩建仍由卖饮料的现金覆盖，不依赖外部输血。[来源: 2025 年年度报告]</p>
+<p>全国化正在把这张网铺薄。华南战区收入 62.15 亿元，占主营 29.80%，毛利率 48.21%，同比只增长 18.09%。华北战区收入 27.33 亿元，同比增加 67.86%，毛利率 41.59%。华南 322 家经销商，平均每家约 1,930 万元收入；华北 831 家，平均每家约 329 万元。广东及周边是少商、高产、高毛利；北方是多商、低产、低毛利。公司用 14 个生产基地里已经投产的 10 个去缩短配送半径，天津基地 2025 年 12 月才投产。工厂是对毛利缺口的回应，2025 年的区域毛利率还没有把缺口补上。[来源: 2025 年年度报告；单商收入按战区收入除以年末经销商数量]</p>
+<p>按 450 万个活跃终端估算，2025 年每个终端对应的出厂收入约 4,600 元。单店很瘦。模式成立，是因为能量饮料的吨毛利够厚，而服务一家小店的增量成本主要是一只冰柜格和业务员的下一次拜访。一旦冰柜被低毛利新品占满，单店收入不变，单店利润会先掉。</p>
+<h2>三、增长飞轮与护城河</h2>
+<p>飞轮的顺序很土，也因此难拆。口号把疲劳和这只金瓶子连在一起，冰柜让瓶子在决策的那三秒里出现，复购让经销商愿意把货款先打进来，货款和返利政策再支持下一批冰柜和业务员，新的冰柜让口号有地方落地。2025 年公司在驾驶、夜班、电竞和通勤广告上继续砸场景，卖的就是这句连接不要断。[来源: 2025 年年度报告品牌与渠道章节]</p>
+<p>十亿美元在三年里够买工厂、冰柜和广告片。场景记忆和经销商的回款习惯已经攒在账外，这笔钱换不来。疲劳场合里的条件反射是第一件。东鹏特饮连续五年销量第一，出自公司对尼尔森的转述。一个上市季的投放，复制不了这句广告语在司机和年轻人中的普及程度。回款习惯是第二件：3,479 家经销商，年末仍有 27.89 亿元预收货款，应收账款只有 0.91 亿元。单个经销商可以换，2025 年就减少了 347 家、新增 633 家。整张网的秩序换不了。公司用“五码关联”把产品从工厂追到流通环节，用来阻止窜货打穿价格。追溯是维护飞轮的日常工作。护城河仍是场景记忆和这套回款纪律。[来源: 2025 年年度报告]</p>
+<p>保健食品“蓝帽子”是一条合规资源。2026 年半年度报告称，东鹏特饮是国内少数同时持有这一资质的能量饮料品牌，动物实验评价支持其抗疲劳声称。对手可以卖含咖啡因的饮料，不能在同一套标识下做同样的功能表述。资质可以被申请，时间成本真实存在。它保护的是特饮的功能说法，保护不了茶和咖啡。[来源: 2026 年半年度报告]</p>
+<p>规模在配送上仍然帮公司省钱。直接人工只占营业成本 2%，运费占 7.25%，多一个靠近销量的工厂，就能少拉一些从广东出发的货。规模在品类上不自动加深护城河。补水啦用的是同一张网，吨毛利只有特饮的大约三分之一。其他饮料吨毛利大约只有六分之一。网越大，往网里塞低毛利液体的诱惑越大，因为特饮在 2026 年已经长不动了。</p>
+<p>多一家夫妻店，下一瓶特饮不会更好喝，拜访、冰柜和返利的账单却更长。密度在广东已经很深，继续往华北、华西铺，是在用更低的单商产出换增量。飞轮还在转，转一圈的毛利在变薄。</p>
+<h2>四、风险与隐忧</h2>
+<p>特饮一旦停止增长，公司又继续用同一只冰柜培养毛利更低的品类，这套模式就会变样。2026 年已经走到这一步的半途。前九个月营业收入 185.96 亿元，同比增加 10.40%；归母净利润 41.45 亿元，同比增加 10.21%。能量饮料收入 127.80 亿元，同比只增加 1.7%，收入占比从上年同期的 74.63% 降到 68.80%。电解质饮料 30.32 亿元，同比增加 6.5%，2025 年全年那种 119% 的增速没有延续。茶饮料 16.38 亿元，同比增加 183%，占比从 3.44% 升到 8.82%。[来源: 2026 年第三季度报告]</p>
+<p>把半年报和三季报拼在一起，第三季度的特饮更弱。2026 年上半年能量饮料收入 89.37 亿元，同比增加 6.89%。前九个月 127.80 亿元减去上半年，第三季度约 38.43 亿元。2025 年上半年按 6.89% 的增速回推约 83.61 亿元，2025 年前九个月能量饮料 125.63 亿元，对应的 2025 年第三季度约 42.02 亿元。按公告计算，2026 年第三季度能量饮料收入同比下降约 8.6%。同期公司单季营业收入 61.53 亿元，只增长 0.75%；单季归母净利润 12.78 亿元，下降 7.80%。增长引擎在一个季度里换成了茶，利润没有一起换过去。[来源: 2026 年半年度报告、2026 年第三季度报告；季度拆分为按公告计算]</p>
+<p>返利正在顶替预收款。2025 年返利与折扣计提增长约 71%，预收货款反而下降。如果 51.6% 的销量份额有一部分是用让利买来的，份额越高，维护费用越贵。审计师把这项估计列为关键审计事项。数字里含有管理层判断，超出了已结算的发票。三季报只披露合同负债余额从年初的 59.74 亿元降到 9 月末的 50.90 亿元，没有再拆返利和预收。不能把下降直接读成经销商拒绝打款，年末本来就是铺货高峰。能确定的是，预收款这台小飞轮在 2025 年已经不再随收入放大。[来源: 2025 年年度报告、2026 年第三季度报告]</p>
+<p>费用杠杆已经反转。2026 年前九个月销售费用 29.74 亿元，同比增加 13.8%，快于收入的 10.40%。2025 年销售费用增速还慢于收入。全国化进人、进冰柜的账单，在动销放缓时不会自动缩小。华北单商收入只有华南的大约六分之一，冰柜投到低产门店上，回收期更长。[来源: 2026 年第三季度报告；2025 年费用增速见年度报告]</p>
+<p>原料价格是盖子，盖子会揭开。直接材料占营业成本近八成，包装占采购额近一半。2026 年前九个月毛利率从 45.17% 升到 47.47%，公司归因于对 PET 等主要原材料锁价。能量饮料收入占比同期下降近 6 个百分点，毛利率仍在上升。成本下降暂时盖过了产品结构变差。锁价协议有到期日。材料价格往回走的时候，低毛利新品的占比已经比 2025 年更高，两头会一起挤压利润。2026 年三季报没有披露茶饮料的毛利率。2025 年含茶和咖啡在内的其他饮料毛利率是 15.53%，低于公司 16.3% 的销售费用率。若新品接近这个水平，分摊渠道费用之后，新增的是收入，利润仍落在特饮上。分品类费用尚未披露，方向已经写在 2025 年的毛利率表上。[来源: 2025 年年度报告、2026 年第三季度报告]</p>
+<p>功能声称站在监管边界上。抗疲劳表述依赖蓝帽子，也依赖咖啡因和糖的规则。疲劳饮用若被健康舆论或标识规则收紧，特饮的功能溢价会先受影响，84.6% 的产品毛利挂在这个声称上。公司已经在推无糖和低糖版本，用来对冲这条边界。[来源: 2025 年年度报告、2026 年半年度报告]</p>
+<p>海外和资本市场改变不了上述结构。产品已销往 32 个国家和地区，收入里的“其他”含线上、海外和餐饮，2025 年只占主营 3.55%。2026 年 2 月公司在香港联交所上市，第三季度末归母权益较上年末增加 96.96%，股本增加来自 H 股。账上更厚了。第三季度收入几乎没有增长，当前的约束在动销。[来源: 2025 年年度报告、2026 年第三季度报告]</p>
+<h2>五、终局</h2>
+<p>东鹏饮料处在份额抢夺的后段，和全国配送网的中段。能量饮料的窗口用得差不多了：销量份额过半，2026 年前九个月收入只剩 1.7% 的增长，第三季度按公告计算还在收缩。窗口里留下的资产是真实的，那就是疲劳场景的记忆、蓝帽子，以及一张能收到预付款的经销网。这些资产不会因为公司多注册几个品类就自动升值。</p>
+<p>三种终局里，它最接近“规模报酬先递增、再在边际上递减”。工厂和采购规模仍在降低每一吨的配送和包材成本，所以核心瓶的成本曲线还没有走平。线下网点不会因为用户变多而让产品更好，每新开一个低产区域，业务员、冰柜和经销商管理都是线性成本。华北毛利率比华南低 6.6 个百分点，单商收入不到华南的六分之一，就是递减的证据。人力不会随瓶数涨到餐饮连锁的程度，也没有支付网络那种赢家通吃。中国能量饮料可以长期并存一个低价巨头和一个高价品牌。东鹏已经坐上低价这一侧。</p>
+<p>天花板由两件更小的事决定。疲劳场景的饮用频次有限：人一天能喝几瓶提神饮料，健康习惯允许喝几瓶。冰柜格位也有限。补水啦在 2025 年证明第二曲线可以长到 30 亿元，也证明它的吨毛利薄。2026 年连这条曲线都慢下来了，增长让给了毛利率尚未披露、但在 2025 年被归进 15.53% 那一档的茶饮。期权是有的。行权价是主销装的毛利。</p>
+<p>十亿美元买得起工厂、冰柜和广告片。三年内追平 450 万终端和那句广告语的概率不高。追平并不必要。对手只需要在华北的新网点、在电解质和即饮茶上，用更高的费用把东鹏的冰柜格挤窄。2026 年半年报已经写到，电解质赛道的参与者在变多，传统饮料公司也在加码。东鹏的护城河护住的是特饮，护不住“什么饮料都能用这张网卖出利润”这件事。</p>
+<h2>六、总结与点评</h2>
+<p>这张画布里真正咬合的部分，是一句疲劳口号、一只到处都在的冰柜，和经销商预先打款的纪律。三者一起，让一瓶低于市场均价的功能饮料，做出了 50.79% 的毛利率和 84.6% 的产品毛利。研发几乎可以忽略。人才和办公室都可以替换。不能替换的是场景记忆，以及经销商愿意先打 27.89 亿元货款的习惯。</p>
+<p>画布里互相打架的部分，是同一张网正在被用来完成第二件、第三件任务。补水啦的吨毛利约为特饮的三分之一，其他饮料约为六分之一。2025 年合同负债的增量来自返利计提，增幅约 71%，预收货款本身在下降。公司在用让利维持动销，同时把低毛利新品推进同一批门店。2026 年前九个月，特饮几乎不增长，茶饮料占比升到 8.82%，公司毛利率却升到 47.47%，因为包材锁价盖住了结构变化。这层盖子会到期。</p>
+<p>要盯的变量只有一个：冰柜最容易被拿走的那一格，装的是吨毛利 2,155 元的特饮，还是吨毛利 348 元的新品。特饮还能增长，这张网就是放大器，新品是附带的试验。特饮停止增长，而这张网继续为新品让出格位，东鹏就会从能量饮料公司，变成一家把自己的渠道租给自己更弱品牌的配送公司。配送公司仍然能赚钱。它赚的钱，会比 2025 年那张 44.91% 的毛利率表所暗示的少，也更依赖原料价格不要从锁价协议里走出来。</p>
+</div>
+</section>
+</main>
+</body>
+</html>

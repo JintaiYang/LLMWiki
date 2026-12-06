@@ -1,0 +1,88 @@
+{
+  "filings": [
+    {
+      "title": "2023年年度报告",
+      "date": "2024-03-19",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603259&announcementId=1219331349&orgId=9900035584&announcementTime=2024-03-19",
+      "kind": "annual",
+      "year": "2023",
+      "file": "02_原始资料/定期报告/annual_2023_1219331349.pdf",
+      "announcement_id": "1219331349",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2024-03-19/1219331349.PDF",
+      "text": true,
+      "bytes": 4992527
+    },
+    {
+      "title": "2024年年度报告",
+      "date": "2025-03-18",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603259&announcementId=1222822835&orgId=9900035584&announcementTime=2025-03-18",
+      "kind": "annual",
+      "year": "2024",
+      "file": "02_原始资料/定期报告/annual_2024_1222822835.pdf",
+      "announcement_id": "1222822835",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-03-18/1222822835.PDF",
+      "text": true,
+      "bytes": 5137851
+    },
+    {
+      "title": "2025年年度报告",
+      "date": "2026-03-24",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603259&announcementId=1225025225&orgId=9900035584&announcementTime=2026-03-24",
+      "kind": "annual",
+      "year": "2025",
+      "file": "02_原始资料/定期报告/annual_2025_1225025225.pdf",
+      "announcement_id": "1225025225",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-03-24/1225025225.PDF",
+      "text": true,
+      "bytes": 1608226
+    },
+    {
+      "title": "2025年半年度报告",
+      "date": "2025-07-29",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603259&announcementId=1224317427&orgId=9900035584&announcementTime=2025-07-29",
+      "kind": "interim",
+      "year": "2025",
+      "file": "02_原始资料/定期报告/interim_2025_1224317427.pdf",
+      "announcement_id": "1224317427",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2025-07-29/1224317427.PDF",
+      "text": true,
+      "bytes": 3102910
+    },
+    {
+      "title": "2026年半年度报告",
+      "date": "2026-08-04",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603259&announcementId=1225455027&orgId=9900035584&announcementTime=2026-08-04",
+      "kind": "interim",
+      "year": "2026",
+      "file": "02_原始资料/定期报告/interim_2026_1225455027.pdf",
+      "announcement_id": "1225455027",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-08-04/1225455027.PDF",
+      "text": true,
+      "bytes": 1216470
+    },
+    {
+      "title": "2026年第一季度报告",
+      "date": "2026-04-28",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603259&announcementId=1225200544&orgId=9900035584&announcementTime=2026-04-28",
+      "kind": "q1",
+      "year": "2026",
+      "file": "02_原始资料/定期报告/q1_2026_1225200544.pdf",
+      "announcement_id": "1225200544",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225200544.PDF",
+      "text": true,
+      "bytes": 297174
+    },
+    {
+      "title": "2026年第三季度报告",
+      "date": "2026-10-27",
+      "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603259&announcementId=1225624435&orgId=9900035584&announcementTime=2026-10-27",
+      "kind": "q3",
+      "year": "2026",
+      "file": "02_原始资料/定期报告/q3_2026_1225624435.pdf",
+      "announcement_id": "1225624435",
+      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225624435.PDF",
+      "text": true,
+      "bytes": 236799
+    }
+  ]
+}

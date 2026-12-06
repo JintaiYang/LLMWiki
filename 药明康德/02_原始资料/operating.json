@@ -1,0 +1,124 @@
+{
+  "company": "药明康德",
+  "as_of": "2026-12-06",
+  "note": "只收录已保存定期报告里的句子。亿元只保留原文精度。客户药物名称在这些报告里没有出现。",
+  "employees_2025": {"value": 33834, "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "page": 11},
+  "deducted_parent_net_income": {
+    "2023": 9747587804.59,
+    "2024": 9988102785.24,
+    "2025": 13240556954.42,
+    "unit": "CNY",
+    "file": "02_原始资料/定期报告/annual_2025_1225025225.txt",
+    "page": 7
+  },
+  "geography_continuing_2025": {
+    "basis": "持续经营业务客户所在地",
+    "continuing_revenue": 43420000000,
+    "us": {"revenue": 31250000000, "yoy": 0.343},
+    "europe": {"revenue": 4820000000, "yoy": -0.040},
+    "china": {"revenue": 5470000000, "yoy": -0.035},
+    "other": {"revenue": 1880000000, "yoy": 0.041},
+    "precision": "原文以亿元保留一位小数",
+    "file": "02_原始资料/定期报告/annual_2025_1225025225.txt",
+    "page": 11
+  },
+  "backlog": [
+    {"period_end": "2025-12-31", "scope": "持续经营业务", "amount": 58000000000, "yoy": 0.288, "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "page": 11},
+    {"period_end": "2026-06-30", "scope": "持续经营业务", "amount": 66430000000, "yoy": 0.252, "file": "02_原始资料/定期报告/interim_2026_1225455027.txt", "page": 11},
+    {"period_end": "2026-09-30", "scope": "持续经营业务", "amount": 76740000000, "yoy": 0.364, "file": "02_原始资料/定期报告/q3_2026_1225624435.txt", "page": 4}
+  ],
+  "restated_segments": [
+    {"period": "2025", "fp": "FY", "name": "化学业务", "revenue_wanyuan": 3646584.69, "yoy": 0.2552, "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "page": 13},
+    {"period": "2025", "fp": "FY", "name": "测试业务", "revenue_wanyuan": 404170.10, "yoy": 0.0469, "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "page": 13},
+    {"period": "2025", "fp": "FY", "name": "生物学业务", "revenue_wanyuan": 267717.50, "yoy": 0.0524, "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "page": 13},
+    {"period": "2025", "fp": "FY", "name": "其他业务", "revenue_wanyuan": 23610.08, "yoy": -0.2378, "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "page": 13},
+    {"period": "2025", "fp": "FY", "name": "持续经营业务小计", "revenue_wanyuan": 4342082.37, "yoy": 0.2140, "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "page": 13},
+    {"period": "2025", "fp": "FY", "name": "终止经营业务", "revenue_wanyuan": 203534.20, "yoy": -0.4142, "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "page": 13},
+    {"period": "2026", "fp": "Q3", "name": "化学业务", "revenue_wanyuan": 3936172.96, "yoy": 0.5152, "file": "02_原始资料/定期报告/q3_2026_1225624435.txt", "page": 4},
+    {"period": "2026", "fp": "Q3", "name": "测试业务", "revenue_wanyuan": 391087.79, "yoy": 0.3197, "file": "02_原始资料/定期报告/q3_2026_1225624435.txt", "page": 4},
+    {"period": "2026", "fp": "Q3", "name": "生物学业务", "revenue_wanyuan": 218778.98, "yoy": 0.1235, "file": "02_原始资料/定期报告/q3_2026_1225624435.txt", "page": 4},
+    {"period": "2026", "fp": "Q3", "name": "其他业务", "revenue_wanyuan": 7703.36, "yoy": -0.6690, "file": "02_原始资料/定期报告/q3_2026_1225624435.txt", "page": 4},
+    {"period": "2026", "fp": "Q3", "name": "持续经营业务小计", "revenue_wanyuan": 4553743.08, "yoy": 0.4632, "file": "02_原始资料/定期报告/q3_2026_1225624435.txt", "page": 4}
+  ],
+  "modes_2025": {
+    "small_molecule_dm": {"revenue": 19920000000, "yoy": 0.114, "page": 14},
+    "tides": {"revenue": 11370000000, "yoy": 0.960, "backlog_yoy": 0.202, "backlog_amount": null, "page": 14},
+    "compounds_delivered": "超过42万个",
+    "r_to_d": 310,
+    "new_molecules": 839,
+    "pipeline": {"total": 3452, "commercial": 83, "phase3": 91, "phase2": 377, "early": 2901, "late_increase": 22},
+    "reactors": {"small_molecule_kl": "超4,000kL", "peptide_l": "超100,000L"},
+    "file": "02_原始资料/定期报告/annual_2025_1225025225.txt"
+  },
+  "modes_2026_q3": {
+    "small_molecule_dm": {"revenue": 23580000000, "yoy": 0.656},
+    "tides": {"revenue": 11520000000, "yoy": 0.469, "full_year_guidance_yoy": "约47%"},
+    "compounds_delivered_ltm": "超过45万个",
+    "r_to_d": 314,
+    "new_molecules": 1089,
+    "pipeline": {"total": 3863, "commercial": 103, "phase3": 94, "phase2": 402, "early": 3264, "late_increase": 23},
+    "tides_customers_yoy": 0.37,
+    "tides_molecules_yoy": 0.86,
+    "file": "02_原始资料/定期报告/q3_2026_1225624435.txt",
+    "page": "4-5"
+  },
+  "customers_2025": {
+    "top5_revenue": 21868302000,
+    "top5_share": 0.4811,
+    "related_party_revenue": 0,
+    "single_customer_over_half": false,
+    "names_disclosed": false,
+    "file": "02_原始资料/定期报告/annual_2025_1225025225.txt",
+    "page": 17
+  },
+  "guidance": [
+    {"as_of": "2025-12-31", "source_page": "14", "file": "02_原始资料/定期报告/annual_2025_1225025225.txt", "revenue": "513-530亿元", "continuing_yoy": "18%-22%", "label": "公司指引"},
+    {"as_of": "2026-06-30", "source_page": "11", "file": "02_原始资料/定期报告/interim_2026_1225455027.txt", "revenue": "585-605亿元", "continuing_yoy": "35%-39%", "label": "公司指引"},
+    {"as_of": "2026-09-30", "source_page": "6", "file": "02_原始资料/定期报告/q3_2026_1225624435.txt", "revenue": "610-619亿元", "continuing_yoy": "40%-42%", "capex": "80-85亿元", "adjusted_fcf": "145-155亿元", "tides_yoy": "约47%", "label": "公司指引"}
+  ],
+  "adjusted_non_ifrs_q3_2026": {
+    "unit": "百万元人民币",
+    "parent": 18379.5,
+    "parent_prior": 10537.1,
+    "gross_margin": 0.548,
+    "gross_margin_prior": 0.470,
+    "chemistry_margin": 0.571,
+    "testing_margin": 0.408,
+    "biology_margin": 0.374,
+    "adjusted_cfo": 17280.3,
+    "adjusted_fcf": 12198.5,
+    "adjustment_detail": "调整项明细在香港联交所同日报告，本库未保存该明细",
+    "file": "02_原始资料/定期报告/q3_2026_1225624435.txt",
+    "page": 15
+  },
+  "convertible_2026_h1": {
+    "name": "2027年到期之美元结算零息可转换债券",
+    "issue_date": "2026-05-21",
+    "principal": "人民币67.8亿元",
+    "liability_2026_06_30": 6585807315.53,
+    "classification": "其他流动负债里的短期应付债券，不是应付债券科目",
+    "initial_conversion_price": "每股H股153.00港元",
+    "file": "02_原始资料/定期报告/interim_2026_1225455027.txt",
+    "page": "130-131"
+  },
+  "disposals": [
+    {
+      "name": "药明合联部分股权",
+      "what": "2025年通过大宗交易出售WuXi XDC Cayman Inc.股票，分三次：8600万股、5080万股、3030万股",
+      "file": "02_原始资料/定期报告/annual_2025_1225025225.txt",
+      "page": 26
+    },
+    {
+      "name": "康德弘翼与药明津石",
+      "what": "上海药明康德新药开发有限公司以基准价款人民币28亿元转让上海康德弘翼医学临床研究有限公司和上海药明津石医药科技有限公司100%股权。2025-12-16完成交割，不再纳入合并范围。",
+      "file": "02_原始资料/定期报告/annual_2025_1225025225.txt",
+      "page": "26-27"
+    },
+    {
+      "name": "WuXi ATU美国和英国运营主体",
+      "what": "2025年完成WuXi ATU业务的美国和英国运营主体以及美国医疗器械测试相关业务的处置。",
+      "file": "02_原始资料/定期报告/annual_2025_1225025225.txt",
+      "page": 20
+    }
+  ]
+}

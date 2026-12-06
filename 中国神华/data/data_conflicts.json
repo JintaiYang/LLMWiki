@@ -1,0 +1,186 @@
+[
+  {
+    "year": 2021,
+    "metric": "revenue",
+    "api_value": 3356.4,
+    "adopted_value": 3352.16,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2021"
+  },
+  {
+    "year": 2021,
+    "metric": "profit",
+    "api_value": 500.84,
+    "adopted_value": 502.69,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2021"
+  },
+  {
+    "year": 2021,
+    "metric": "cfo",
+    "api_value": 943.5,
+    "adopted_value": 945.75,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2021"
+  },
+  {
+    "year": 2021,
+    "metric": "capex",
+    "api_value": 236.38,
+    "adopted_value": 238.63,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2021"
+  },
+  {
+    "year": 2021,
+    "metric": "assets",
+    "api_value": 6068.27,
+    "adopted_value": 6070.52,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2021"
+  },
+  {
+    "year": 2021,
+    "metric": "equity",
+    "api_value": 3766.9,
+    "adopted_value": 3768.75,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2021"
+  },
+  {
+    "year": 2021,
+    "metric": "eps",
+    "api_value": 2.521,
+    "adopted_value": 2.53,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2021"
+  },
+  {
+    "year": 2022,
+    "metric": "profit",
+    "api_value": 696.48,
+    "adopted_value": 696.26,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2022"
+  },
+  {
+    "year": 2022,
+    "metric": "assets",
+    "api_value": 6218.43,
+    "adopted_value": 6217.01,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2022"
+  },
+  {
+    "year": 2022,
+    "metric": "equity",
+    "api_value": 3939.0,
+    "adopted_value": 3938.54,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2022"
+  },
+  {
+    "year": 2022,
+    "metric": "liabilities",
+    "api_value": 1625.24,
+    "adopted_value": 1624.56,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2022"
+  },
+  {
+    "year": 2022,
+    "metric": "eps",
+    "api_value": 3.505,
+    "adopted_value": 3.504,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2022"
+  },
+  {
+    "year": 2024,
+    "metric": "revenue",
+    "api_value": 3397.88,
+    "adopted_value": 3383.75,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2024"
+  },
+  {
+    "year": 2024,
+    "metric": "profit",
+    "api_value": 558.05,
+    "adopted_value": 586.71,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2024"
+  },
+  {
+    "year": 2024,
+    "metric": "cfo",
+    "api_value": 910.86,
+    "adopted_value": 933.48,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2024"
+  },
+  {
+    "year": 2024,
+    "metric": "capex",
+    "api_value": 377.08,
+    "adopted_value": 370.32,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2024"
+  },
+  {
+    "year": 2024,
+    "metric": "assets",
+    "api_value": 6680.22,
+    "adopted_value": 6580.68,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2024"
+  },
+  {
+    "year": 2024,
+    "metric": "equity",
+    "api_value": 4195.59,
+    "adopted_value": 4268.66,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2024"
+  },
+  {
+    "year": 2024,
+    "metric": "liabilities",
+    "api_value": 1713.77,
+    "adopted_value": 1541.16,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2024"
+  },
+  {
+    "year": 2024,
+    "metric": "eps",
+    "api_value": 2.809,
+    "adopted_value": 2.953,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2024"
+  },
+  {
+    "year": 2025,
+    "metric": "assets",
+    "api_value": 9038.3,
+    "adopted_value": 6277.61,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2025"
+  },
+  {
+    "year": 2025,
+    "metric": "equity",
+    "api_value": 5120.16,
+    "adopted_value": 4091.07,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2025"
+  },
+  {
+    "year": 2025,
+    "metric": "liabilities",
+    "api_value": 3002.03,
+    "adopted_value": 1463.1,
+    "reason": "恢复当年年报原披露版本",
+    "source": "AR2025"
+  }
+]

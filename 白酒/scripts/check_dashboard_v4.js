@@ -154,7 +154,7 @@ async function main() {
     await page.waitForFunction(() => Chart.getChart(document.getElementById("ind-cash")).isDatasetVisible(0) === true);
     await go("index.html");
     await page.locator('[data-style-filter="missing"]').click();
-    assert.equal(await page.locator("#comparison-table tbody tr").count(), data.companies.filter((c) => classify(c, 2025).id === "missing").length);
+    assert.equal(await page.locator("#comparison-table tbody tr[data-code]").count(), data.companies.filter((c) => classify(c, 2025).id === "missing").length);
     await page.locator('[data-style-filter="all"]').click();
     await page.locator('#comparison-mode').click();
     await page.locator('[data-select="600519"]').check();

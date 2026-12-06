@@ -2752,13 +2752,13 @@
         "fcff": -1683294060.307582
       }
     ],
-    "base_cash_flow_CNY": 284087304.21000004,
+    "base_cash_flow_CNY": -1683294060.307582,
     "base_year": 2025,
     "base_years": [
       2025
     ],
-    "base_method": "latest_annual_owner_fcf",
-    "base_label": "2025A owner FCF",
+    "base_method": "latest_annual_fcff",
+    "base_label": "2025A FCFF",
     "growth_basis": {
       "anchor": 0.04058728623484731,
       "revenue_cagr_3y": 0.04058728623484731,
@@ -2773,756 +2773,78 @@
       "status": "derived_trend_assumption",
       "method": "2022-2025 revenue CAGR clipped to mature-industry bounds; not a cash-flow average"
     },
-    "net_cash_CNY": null,
-    "net_cash_status": "not_verified",
+    "net_cash_CNY": 13605041165.18,
+    "net_cash_status": "verified",
     "price_comparable": false,
-    "assumptions": "现金流基数直接取最新完整年报 2025A 的 FCFF，不使用多年度均值或中位数；该年 FCFF 缺失或非正时，回退到同年 owner FCF = 经营现金流 - 资本开支，并使用成本权益率代理。同年回退现金流仍缺失或非正时，不借用旧年现金流外推。owner FCF 未加入净借款，且未区分维持性与扩张性资本开支，不等同于严格 FCFE 或 Buffett owner earnings。起始增长仍以 2022A-2025A 营收 CAGR 为趋势假设，限制在 -5% 至 6%，不是现金流平均；悲观下调 5 个百分点、乐观上调 3 个百分点，情景限制在 -10% 至 8%。趋势缺失时回退 3% 并标记默认假设。预测期 5 年，年度增长线性收敛到永续增长率。净现金仅使用同一年报，货币资金、短期借款、长期借款和应付债券均有明确数字时才计入，空单元格不写成 0。",
-    "value_type": "enterprise_value_per_share_before_net_cash",
-    "scenarios": [
-      {
-        "name": "悲观",
-        "value_per_share": 5.85,
-        "upside": null,
-        "margin_of_safety": null,
-        "assumptions": {
-          "growth": -0.009412713765152694,
-          "terminal_growth": 0.01,
-          "discount_rate": 0.125,
-          "rate_kind": "成本权益率代理",
-          "base_year": 2025,
-          "base_label": "2025A owner FCF",
-          "base_cash_flow_CNY": 284087304.21000004,
-          "forecast_years": 5,
-          "growth_fades_to_terminal": true
+    "estimate_comparable": false,
+    "assumptions": "所有公司统一使用最新完整年报 2025A 的企业自由现金流 FCFF = 调整后EBIT × (1 - 税率) + 折旧摊销 - 资本开支 - 经营性营运资金增加额，以WACC折现。现金流基数不使用多年均值或中位数，不使用经营现金流减资本开支替代。最新年FCFF缺失或非正时不外推价值，也不使用旧年度正值。经营现金流及简化FCF仅供报表对照，财务公司同业存款及成员单位存款变动不直接作为FCFF基数。起始增长仍以 2022A-2025A 营收 CAGR 为趋势假设，限制在 -5% 至 6%，不是现金流平均；悲观下调 5 个百分点、乐观上调 3 个百分点，情景限制在 -10% 至 8%。趋势缺失时回退 3% 并标记默认假设。预测期 5 年，年度增长线性收敛到永续增长率。净现金仅使用同一年报，空债务字段不写成0。采用原文核验输入时，另外扣除一年内到期的非流动负债与租赁负债。货币资金未另扣受限和经营必需资金，此处为模型简化净现金，不等于可分配超额现金。尚未核验净现金时，按用户指定使用未调整净现金的预估值判断价格。",
+    "input_verification": {
+      "code": "000596",
+      "name": "古井贡酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-29",
+      "source_file": "02_原始资料/03_公司披露/2025年报/000596.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604281821694768_1.pdf",
+      "sha256": "8f92fefd5feca4d22da968c629a04f918142b2097ae9392b403988c2b25e7644",
+      "fields": {
+        "cash": {
+          "value": 14187463729.81,
+          "page": 56,
+          "line": "货币资金14,187,463,729.8115,894,104,466.53",
+          "basis": "reported_amount"
         },
-        "breakdown": {
-          "cashflows": [
-            {
-              "year": 2026,
-              "growth_rate": -0.009412713765152694,
-              "fcff_CNY": 281413271.7311574,
-              "discount_factor": 1.125,
-              "present_value_CNY": 250145130.42769548
-            },
-            {
-              "year": 2027,
-              "growth_rate": -0.00455953532386452,
-              "fcff_CNY": 280130157.97809494,
-              "discount_factor": 1.265625,
-              "present_value_CNY": 221337408.77281576
-            },
-            {
-              "year": 2028,
-              "growth_rate": 0.0002936431174236538,
-              "fcff_CNY": 280212416.270968,
-              "discount_factor": 1.423828125,
-              "present_value_CNY": 196802135.9818047
-            },
-            {
-              "year": 2029,
-              "growth_rate": 0.005146821558711828,
-              "fcff_CNY": 281654619.57605016,
-              "discount_factor": 1.601806640625,
-              "present_value_CNY": 175835592.407179
-            },
-            {
-              "year": 2030,
-              "growth_rate": 0.010000000000000002,
-              "fcff_CNY": 284471165.77181065,
-              "discount_factor": 1.802032470703125,
-              "present_value_CNY": 157861287.40555626
-            }
-          ],
-          "projected_fcff_pv_CNY": 1001981554.9950511,
-          "terminal_value_CNY": 2498398934.1698155,
-          "terminal_value_pv_CNY": 1386433915.4748855,
-          "net_cash_CNY": null,
-          "equity_value_CNY": 2388415470.4699364,
-          "shares": 408600000.0,
-          "base_cash_flow_CNY": 284087304.21000004,
-          "discount_rate": 0.125,
-          "terminal_growth": 0.01,
-          "value_per_share": 5.845363363852022
+        "short_debt": {
+          "value": 184830263.45,
+          "page": 57,
+          "line": "短期借款184,830,263.4550,038,194.44",
+          "basis": "reported_amount"
+        },
+        "long_debt": {
+          "value": 260199589.94,
+          "page": 58,
+          "line": "长期借款260,199,589.9441,600,000.00",
+          "basis": "reported_amount"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 58,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 61253882.81,
+          "page": 57,
+          "line": "一年内到期的非流动负债61,253,882.8189,836,200.57",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 76138828.43,
+          "page": 58,
+          "line": "租赁负债76,138,828.4384,453,588.30",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 1947212977.0,
+          "page": 65,
+          "line": "经营活动产生的现金流量净额1,947,212,977.004,727,652,873.85",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 1663125672.79,
+          "page": 65,
+          "line": "购建固定资产、无形资产和其他长期1,663,125,672.792,427,403,146.80",
+          "basis": "reported_amount_matches_snapshot"
         }
       },
-      {
-        "name": "基准",
-        "value_per_share": 8.25,
-        "upside": null,
-        "margin_of_safety": null,
-        "assumptions": {
-          "growth": 0.04058728623484731,
-          "terminal_growth": 0.02,
-          "discount_rate": 0.11,
-          "rate_kind": "成本权益率代理",
-          "base_year": 2025,
-          "base_label": "2025A owner FCF",
-          "base_cash_flow_CNY": 284087304.21000004,
-          "forecast_years": 5,
-          "growth_fades_to_terminal": true
-        },
-        "breakdown": {
-          "cashflows": [
-            {
-              "year": 2026,
-              "growth_rate": 0.04058728623484731,
-              "fcff_CNY": 295617636.9416574,
-              "discount_factor": 1.11,
-              "present_value_CNY": 266322195.4429346
-            },
-            {
-              "year": 2027,
-              "growth_rate": 0.03544046467613548,
-              "fcff_CNY": 306094463.36133087,
-              "discount_factor": 1.2321000000000002,
-              "present_value_CNY": 248433133.15585652
-            },
-            {
-              "year": 2028,
-              "growth_rate": 0.030293643117423656,
-              "fcff_CNY": 315367179.7946183,
-              "discount_factor": 1.3676310000000003,
-              "present_value_CNY": 230593763.81101206
-            },
-            {
-              "year": 2029,
-              "growth_rate": 0.025146821558711827,
-              "fcff_CNY": 323297661.9903878,
-              "discount_factor": 1.5180704100000004,
-              "present_value_CNY": 212966183.82172912
-            },
-            {
-              "year": 2030,
-              "growth_rate": 0.02,
-              "fcff_CNY": 329763615.2301956,
-              "discount_factor": 1.6850581551000008,
-              "present_value_CNY": 195698655.40375108
-            }
-          ],
-          "projected_fcff_pv_CNY": 1154013931.6352835,
-          "terminal_value_CNY": 3737320972.608884,
-          "terminal_value_pv_CNY": 2217918094.5758457,
-          "net_cash_CNY": null,
-          "equity_value_CNY": 3371932026.211129,
-          "shares": 408600000.0,
-          "base_cash_flow_CNY": 284087304.21000004,
-          "discount_rate": 0.11,
-          "terminal_growth": 0.02,
-          "value_per_share": 8.252403392587198
-        }
-      },
-      {
-        "name": "乐观",
-        "value_per_share": 10.53,
-        "upside": null,
-        "margin_of_safety": null,
-        "assumptions": {
-          "growth": 0.07058728623484731,
-          "terminal_growth": 0.025,
-          "discount_rate": 0.1,
-          "rate_kind": "成本权益率代理",
-          "base_year": 2025,
-          "base_label": "2025A owner FCF",
-          "base_cash_flow_CNY": 284087304.21000004,
-          "forecast_years": 5,
-          "growth_fades_to_terminal": true
-        },
-        "breakdown": {
-          "cashflows": [
-            {
-              "year": 2026,
-              "growth_rate": 0.07058728623484731,
-              "fcff_CNY": 304140256.06795746,
-              "discount_factor": 1.1,
-              "present_value_CNY": 276491141.8799613
-            },
-            {
-              "year": 2027,
-              "growth_rate": 0.05919046467613548,
-              "fcff_CNY": 322142459.1513387,
-              "discount_factor": 1.2100000000000002,
-              "present_value_CNY": 266233437.3151559
-            },
-            {
-              "year": 2028,
-              "growth_rate": 0.04779364311742365,
-              "fcff_CNY": 337538820.87698704,
-              "discount_factor": 1.3310000000000004,
-              "present_value_CNY": 253597912.00374675
-            },
-            {
-              "year": 2029,
-              "growth_rate": 0.03639682155871183,
-              "fcff_CNY": 349824161.10958475,
-              "discount_factor": 1.4641000000000004,
-              "present_value_CNY": 238934609.0496446
-            },
-            {
-              "year": 2030,
-              "growth_rate": 0.025,
-              "fcff_CNY": 358569765.13732433,
-              "discount_factor": 1.6105100000000006,
-              "present_value_CNY": 222643612.9780779
-            }
-          ],
-          "projected_fcff_pv_CNY": 1257900713.2265863,
-          "terminal_value_CNY": 4900453456.876764,
-          "terminal_value_pv_CNY": 3042796044.03373,
-          "net_cash_CNY": null,
-          "equity_value_CNY": 4300696757.260317,
-          "shares": 408600000.0,
-          "base_cash_flow_CNY": 284087304.21000004,
-          "discount_rate": 0.1,
-          "terminal_growth": 0.025,
-          "value_per_share": 10.525444829320403
-        }
-      }
-    ],
-    "sensitivity": [
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.97,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 8.85,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 9.74,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 8.92,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 9.91,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 10.9,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 10.16,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 11.29,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.08,
-        "effective_discount_rate": 0.095,
-        "wacc": 0.08,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 12.42,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.13,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.92,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 8.71,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.87,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 8.74,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 9.61,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 8.8,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 9.78,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.09,
-        "effective_discount_rate": 0.105,
-        "wacc": 0.09,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 10.76,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.44,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.16,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.88,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.03,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.82,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 8.6,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.76,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 8.63,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.1,
-        "effective_discount_rate": 0.115,
-        "wacc": 0.1,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 9.49,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 5.88,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.53,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.19,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.36,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.07,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.78,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.95,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.72,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.11,
-        "effective_discount_rate": 0.125,
-        "wacc": 0.11,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 8.49,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 5.41,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.01,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.01,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.61,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 5.81,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.45,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.02,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.1,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 0.9,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.28,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.0,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 6.98,
-        "upside": null,
-        "margin_of_safety": null
-      },
-      {
-        "discount_rate": 0.12,
-        "effective_discount_rate": 0.135,
-        "wacc": 0.12,
-        "terminal_growth": 0.03,
-        "growth": 0.04058728623484731,
-        "cash_flow_multiplier": 1.1,
-        "rate_kind": "成本权益率代理",
-        "value_per_share": 7.68,
-        "upside": null,
-        "margin_of_safety": null
-      }
-    ],
-    "status": "research_hypothesis",
+      "net_cash_CNY": 13605041165.18,
+      "additional_debt_CNY": 137392711.24
+    },
+    "net_cash_formula": "货币资金 - 短期借款 - 长期借款 - 应付债券 - 一年内到期的非流动负债 - 租赁负债",
+    "scenarios": [],
+    "sensitivity": [],
+    "status": "nonpositive_fcff",
     "missing": [
-      "净现金未核验；每股值不用于和现价比较"
+      "2025A FCFF 非正"
     ]
   },
   "price": {
@@ -22647,13 +21969,13 @@
     "rank": 5
   },
   "style": {
-    "id": "missing",
-    "label": "DCF估值待核验",
+    "id": "cashflow_invalid",
+    "label": "FCFF非正",
     "tone": "warn",
-    "order": 8,
+    "order": 7,
     "pe": 10.666563075312146,
-    "reason": "2025A 单年现金流DCF；基准8.25元（未核验为可比股权价值）；现价 92.65元；安全边际 不可比；净现金 未核验；V5财务分 86.51；经营韧性得分率 66.5%。仅以可比的基准DCF判断价格，不使用PE或股息率替代。",
-    "basis": "latest_annual_dcf",
+    "reason": "2025A 单年FCFF/WACC估值；基准预估不可用；现价 92.65元；预估安全边际 不可比；净现金 已核验并调整；V5财务分 86.51；经营韧性得分率 66.5%。不以经营现金流减资本开支替代FCFF。",
+    "basis": "latest_annual_fcff_dcf_estimate",
     "base_year": 2025,
     "value_per_share": null,
     "margin_of_safety": null,

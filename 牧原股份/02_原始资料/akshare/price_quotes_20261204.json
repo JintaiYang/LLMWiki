@@ -1,0 +1,24 @@
+{
+  "retrieved_at": "2026-12-06",
+  "a_share": {
+    "source": "新浪 hq.sinajs.cn list=sz002714",
+    "raw_file": "02_原始资料/akshare/price_sina_quote_20261204.txt",
+    "date": "2026-12-04",
+    "close": 43.0,
+    "currency": "CNY",
+    "adjust": "不复权"
+  },
+  "h_share": {
+    "source": "新浪 hq.sinajs.cn list=hk02714",
+    "date": "2026-12-04",
+    "close": 38.52,
+    "currency": "HKD",
+    "ticker": "02714.HK"
+  },
+  "fx": {
+    "source": "新浪 hq.sinajs.cn list=HKDCNY",
+    "date": "2026-12-05",
+    "hkd_cny": 0.8508,
+    "note": "汇率日期比收盘价晚一个自然日"
+  }
+}

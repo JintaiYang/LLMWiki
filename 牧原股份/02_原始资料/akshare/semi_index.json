@@ -1,0 +1,61 @@
+{
+  "retrieved_at": "2026-12-06T09:07:19.254475+00:00",
+  "akshare_version": "1.16.99",
+  "task": "semi_index",
+  "params": {
+    "function": "stock_zh_a_disclosure_report_cninfo",
+    "keyword": "半年度报告"
+  },
+  "columns": [
+    "代码",
+    "简称",
+    "公告标题",
+    "公告时间",
+    "公告链接"
+  ],
+  "records": [
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年<em>半年度报告</em>",
+      "公告时间": "2026-08-21",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225485220&orgId=9900022995&announcementTime=2026-08-21"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年<em>半年度报告</em>摘要",
+      "公告时间": "2026-08-21",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225485219&orgId=9900022995&announcementTime=2026-08-21"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年<em>半年度报告</em>摘要",
+      "公告时间": "2025-08-21",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224525614&orgId=9900022995&announcementTime=2025-08-21"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年<em>半年度报告</em>",
+      "公告时间": "2025-08-21",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224525611&orgId=9900022995&announcementTime=2025-08-21"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年<em>半年度报告</em>摘要",
+      "公告时间": "2024-08-03",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220788952&orgId=9900022995&announcementTime=2024-08-03"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年<em>半年度报告</em>",
+      "公告时间": "2024-08-03",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220788951&orgId=9900022995&announcementTime=2024-08-03"
+    }
+  ],
+  "sha256": "214194d6ba284346ac2ed3e737be6056adac99e47ba9f6bb6300614803f69e1a"
+}

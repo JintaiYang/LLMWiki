@@ -1,0 +1,253 @@
+======================================================================
+报告数据抽检清单
+文件：11_决策与复盘/宁德时代深度研究报告-20261206.md
+总提取数据点：116  |  抽样比例：15%  |  抽检数量：18
+随机种子：20261206（可用于复现同一批样本）
+======================================================================
+
+ ID     行号  数据标签                                          报告值  单位
+───  ─────  ───────────────────────────────────  ────────────  ──────
+116     13  研究日                                       2026.00  
+  3     24  H股收盘 · 采用值                                 302.80  
+  9     28  注册总股本 · 口径                                  11.00  
+ 32    146  收入 · 当期                                   4421.37  
+ 35    147  归母利润 · 上年同期                                490.34  
+ 41    150  CFO · 上年同期                                 806.60  
+ 45    152  合并简化现金剩余 · 上年同期                            505.73  
+ 50    247  2028—2031利润增速 · 乐观                          12.00  %
+ 59    250  股息分配率假设 · 乐观                                55.00  %
+ 70    254  统一基准股权折现率r · 乐观                              8.00  %
+ 77    267  基准 · 假设DPS                                   9.72  
+ 84    268  乐观 · 十年现金流加终值折现                            567.45  
+ 95    292  基准现金估值，元/股 · 9%                            264.15  
+ 97    293  对A股的条件股息年化回报 · 6%                           15.31  %
+104    316  基准现金估值 · 人民币元/股                            309.92  
+107    318  悲观静态PE参照 · 人民币元/股                          182.61  
+111    376  动力优势保持 · 研究预警，非机械交易规则                        3.00  
+112    379  海外项目回报合理 · 研究预警，非机械交易规则                     12.00  
+
+↑ 请对上述每个数据点，从以下信源取数，填入 fetched_value：
+  美股：macrotrends.net（主）+ stockanalysis.com（副）
+  港股：aastocks.com（主）+ macrotrends ADR（副）
+  A股： eastmoney.com（主）+ cninfo.com.cn（副）
+
+抽检清单 JSON（填入 fetched_value 后，传给 verdict 命令）：
+
+[
+  {
+    "id": 116,
+    "label": "研究日",
+    "reported_value": 2026.0,
+    "unit": "",
+    "line_number": 13,
+    "raw_text": "研究日：2026年12月6日；行情截至12月4日收盘，财务截至2026年三季度。全球动力装机更新至10月，储能行业出货至前三季度，最新公司需求新闻至12月4日。金额默认亿元人民币；每股人民币元，H股价格标港元；电量GWh。",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 3,
+    "label": "H股收盘 · 采用值",
+    "reported_value": 302.8,
+    "unit": "",
+    "line_number": 24,
+    "raw_text": "| H股收盘 | 302.80港元 | 腾讯与iFinD一致；12月4日 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 9,
+    "label": "注册总股本 · 口径",
+    "reported_value": 11.0,
+    "unit": "",
+    "line_number": 28,
+    "raw_text": "| 注册总股本 | 46.27249686亿股 | 11月底证券月报法定数 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 32,
+    "label": "收入 · 当期",
+    "reported_value": 4421.37,
+    "unit": "",
+    "line_number": 146,
+    "raw_text": "| 收入 | 4,421.37 | 2,830.72 | +56.19% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 35,
+    "label": "归母利润 · 上年同期",
+    "reported_value": 490.34,
+    "unit": "",
+    "line_number": 147,
+    "raw_text": "| 归母利润 | 645.30 | 490.34 | +31.60% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 41,
+    "label": "CFO · 上年同期",
+    "reported_value": 806.6,
+    "unit": "",
+    "line_number": 150,
+    "raw_text": "| CFO | 616.25 | 806.60 | −23.60% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 45,
+    "label": "合并简化现金剩余 · 上年同期",
+    "reported_value": 505.73,
+    "unit": "",
+    "line_number": 152,
+    "raw_text": "| 合并简化现金剩余 | 194.58 | 505.73 | 明显下降 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 50,
+    "label": "2028—2031利润增速 · 乐观",
+    "reported_value": 12.0,
+    "unit": "%",
+    "line_number": 247,
+    "raw_text": "| 2028—2031利润增速 | 0% | 8% | 12% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 59,
+    "label": "股息分配率假设 · 乐观",
+    "reported_value": 55.0,
+    "unit": "%",
+    "line_number": 250,
+    "raw_text": "| 股息分配率假设 | 40% | 50% | 55% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 70,
+    "label": "统一基准股权折现率r · 乐观",
+    "reported_value": 8.0,
+    "unit": "%",
+    "line_number": 254,
+    "raw_text": "| 统一基准股权折现率r | 8% | 8% | 8% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 77,
+    "label": "基准 · 假设DPS",
+    "reported_value": 9.72,
+    "unit": "",
+    "line_number": 267,
+    "raw_text": "| 基准 | 19.45 | 9.72 | 311.20 | 309.92 | 64.43% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 84,
+    "label": "乐观 · 十年现金流加终值折现",
+    "reported_value": 567.45,
+    "unit": "",
+    "line_number": 268,
+    "raw_text": "| 乐观 | 24.85 | 13.67 | 497.06 | 567.45 | 64.99% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 95,
+    "label": "基准现金估值，元/股 · 9%",
+    "reported_value": 264.15,
+    "unit": "",
+    "line_number": 292,
+    "raw_text": "| 基准现金估值，元/股 | 459.59 | 371.80 | 309.92 | 264.15 | 229.07 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 97,
+    "label": "对A股的条件股息年化回报 · 6%",
+    "reported_value": 15.31,
+    "unit": "%",
+    "line_number": 293,
+    "raw_text": "| 对A股的条件股息年化回报 | 15.31% | 13.61% | 12.22% | 11.06% | 10.06% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 104,
+    "label": "基准现金估值 · 人民币元/股",
+    "reported_value": 309.92,
+    "unit": "",
+    "line_number": 316,
+    "raw_text": "| 基准现金估值 | 309.92 | 需要65%转化、后续增长和终值成立 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 107,
+    "label": "悲观静态PE参照 · 人民币元/股",
+    "reported_value": 182.61,
+    "unit": "",
+    "line_number": 318,
+    "raw_text": "| 悲观静态PE参照 | 182.61 | 利润降至650亿元的盈利比较 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 111,
+    "label": "动力优势保持 · 研究预警，非机械交易规则",
+    "reported_value": 3.0,
+    "unit": "",
+    "line_number": 376,
+    "raw_text": "| 动力优势保持 | 有最新份额支持 | 每半年 | 同口径份额下降超过3个百分点并持续两个半年，复核客户和区域 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 112,
+    "label": "海外项目回报合理 · 研究预警，非机械交易规则",
+    "reported_value": 12.0,
+    "unit": "",
+    "line_number": 379,
+    "raw_text": "| 海外项目回报合理 | 在建和客户合作存在，回报未完全验证 | 每半年及公告 | 核心项目延期超12个月或预算上调超20%，重算投资；阈值为假设 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  }
+]

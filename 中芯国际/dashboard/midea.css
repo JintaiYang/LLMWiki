@@ -1,0 +1,5 @@
+.empty-state{padding:28px;color:var(--muted);background:#fff;border:1px dashed var(--border);border-radius:12px}
+.valuation-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.valuation-stat{background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px}
+.valuation-stat strong{display:block;font-size:22px;margin:6px 0}
+@media(max-width:720px){.valuation-results{grid-template-columns:1fr}}

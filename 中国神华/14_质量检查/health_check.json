@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-11-03",
+  "markdown_files": 92,
+  "source_nodes": 30,
+  "wikilinks": 975,
+  "resolved_wikilinks": 975,
+  "unresolved": [],
+  "orphan_pages": [],
+  "missing_files": [],
+  "invalid_pdfs": [],
+  "formula_errors": [],
+  "native_data_tables": 1,
+  "formula_count": 953,
+  "financial_reconciliations": {
+    "bs_latest_difference": 0.0,
+    "cash_latest_difference": -1.1368683772161603e-13,
+    "dividend_ttm": 2.99,
+    "annual_2025_dps": 2.01,
+    "implied_profit_ddm_base": 1465.7933465719723,
+    "market_cap_a_equivalent": 11243.8027431936,
+    "market_cap_combined": 10727.4262751776,
+    "ah_premium": 0.41828448860776124
+  },
+  "xlsx_matches_python": true,
+  "input_change_test": {
+    "before": 23.841355490811534,
+    "after": 25.256016025906398,
+    "restored": 23.841355490811534
+  },
+  "visual_review": "工作簿五张表已渲染检查；源PDF关键表格另有图像核验",
+  "limitations": [
+    "未在Excel桌面应用执行原生重算测试",
+    "维持性CapEx、完整债务到期及子公司上划预算仍为数据缺口",
+    "独立行业供需、一致预期和完整同行量化校准尚缺"
+  ]
+}

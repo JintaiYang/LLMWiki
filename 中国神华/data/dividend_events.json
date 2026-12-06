@@ -1,0 +1,93 @@
+[
+  {
+    "ex_date": "2017-07-10",
+    "dps": 0.45999999999999996,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2017-07-10",
+    "dps": 2.51,
+    "kind": "特别",
+    "source": "AR2017",
+    "profit_year": "特别分配；不纳入常态"
+  },
+  {
+    "ex_date": "2018-07-09",
+    "dps": 0.9099999999999999,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2019-07-08",
+    "dps": 0.8800000000000001,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2020-06-15",
+    "dps": 1.26,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2021-07-12",
+    "dps": 1.81,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2022-07-11",
+    "dps": 2.54,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2023-07-05",
+    "dps": 2.55,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2024-07-08",
+    "dps": 2.2600000000000002,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2025-07-07",
+    "dps": 2.2600000000000002,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2025-11-10",
+    "dps": 0.9800000000000001,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2026-07-13",
+    "dps": 1.03,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  },
+  {
+    "ex_date": "2026-10-26",
+    "dps": 0.9800000000000001,
+    "kind": "普通",
+    "source": "AK-DIV",
+    "profit_year": "需以公告确认"
+  }
+]

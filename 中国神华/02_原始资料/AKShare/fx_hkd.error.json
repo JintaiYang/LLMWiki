@@ -1,0 +1,5 @@
+{
+  "retrieved_at": "2026-11-03T13:50:03.510334+00:00",
+  "task": "fx_hkd",
+  "error": "Length mismatch: Expected axis has 6 elements, new values have 5 elements"
+}

@@ -1,0 +1,201 @@
+======================================================================
+报告数据抽检清单
+文件：11_决策与复盘/宁德时代-investment-research-20261206.md
+总提取数据点：91  |  抽样比例：15%  |  抽检数量：14
+随机种子：202612061（可用于复现同一批样本）
+======================================================================
+
+ ID     行号  数据标签                                          报告值  单位
+───  ─────  ───────────────────────────────────  ────────────  ──────
+  1     31  A股收盘 · 采用值                                 205.02  
+ 10     38  A/H分别定价合计市值 · 采用值                         9605.06  亿元
+ 14     79  动力电池 · 毛利率                                  23.84  %
+ 37    198  PE/前三季利润同比增速 · 限制                           31.60  %
+ 38    199  PE/基准三年等效增速 · 计算结果                           1.75  
+ 43    208  2025-12-31 · 验证                             26.28  
+ 49    216  归母利润TTM，亿元 · 比亚迪                           316.31  
+ 57    229  悲观 · 当前买入的条件三年股息年化回报                        -0.91  %
+ 61    230  基准 · 当前买入的条件三年股息年化回报                        24.54  %
+ 66    247  2027归母利润，亿元 · 悲观                           650.00  
+ 78    251  终值PE，公式推导 · 基准                              13.33  
+ 81    252  现金流加终值现值，元/股 · 基准                          309.92  
+ 85    253  股息加终值转售的条件十年年化 · 乐观                         19.77  %
+ 86    294  空仓者 · 研究建议                                 205.02  
+
+↑ 请对上述每个数据点，从以下信源取数，填入 fetched_value：
+  美股：macrotrends.net（主）+ stockanalysis.com（副）
+  港股：aastocks.com（主）+ macrotrends ADR（副）
+  A股： eastmoney.com（主）+ cninfo.com.cn（副）
+
+抽检清单 JSON（填入 fetched_value 后，传给 verdict 命令）：
+
+[
+  {
+    "id": 1,
+    "label": "A股收盘 · 采用值",
+    "reported_value": 205.02,
+    "unit": "",
+    "line_number": 31,
+    "raw_text": "| A股收盘 | 205.02元 | 腾讯与iFinD同日一致 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 10,
+    "label": "A/H分别定价合计市值 · 采用值",
+    "reported_value": 9605.06,
+    "unit": "亿元",
+    "line_number": 38,
+    "raw_text": "| A/H分别定价合计市值 | 9,605.06亿元 | 与全A等价市值区分 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 14,
+    "label": "动力电池 · 毛利率",
+    "reported_value": 23.84,
+    "unit": "%",
+    "line_number": 79,
+    "raw_text": "| 动力电池 | 3,165.06 | 23.84% | 1,921.25 | 20.63% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 37,
+    "label": "PE/前三季利润同比增速 · 限制",
+    "reported_value": 31.6,
+    "unit": "%",
+    "line_number": 198,
+    "raw_text": "| PE/前三季利润同比增速 | PEG约0.34 | 分母31.60%是历史同比，不能当长期预测 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 38,
+    "label": "PE/基准三年等效增速 · 计算结果",
+    "reported_value": 1.75,
+    "unit": "",
+    "line_number": 199,
+    "raw_text": "| PE/基准三年等效增速 | PEG约1.75 | 分母约6.18%也是研究假设 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 43,
+    "label": "2025-12-31 · 验证",
+    "reported_value": 26.2804,
+    "unit": "",
+    "line_number": 208,
+    "raw_text": "| 2025-12-31 | 26.28倍 | iFinD26.2804；同法复算一致 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 49,
+    "label": "归母利润TTM，亿元 · 比亚迪",
+    "reported_value": 316.31,
+    "unit": "",
+    "line_number": 216,
+    "raw_text": "| 归母利润TTM，亿元 | 876.97 | 316.31 | 65.59 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 57,
+    "label": "悲观 · 当前买入的条件三年股息年化回报",
+    "reported_value": -0.91,
+    "unit": "%",
+    "line_number": 229,
+    "raw_text": "| 悲观 | 650.00 | 182.61 | 158.54 | −0.91% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 61,
+    "label": "基准 · 当前买入的条件三年股息年化回报",
+    "reported_value": 24.54,
+    "unit": "%",
+    "line_number": 230,
+    "raw_text": "| 基准 | 1,049.76 | 362.98 | 313.37 | 24.54% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 66,
+    "label": "2027归母利润，亿元 · 悲观",
+    "reported_value": 650.0,
+    "unit": "",
+    "line_number": 247,
+    "raw_text": "| 2027归母利润，亿元 | 650 | 900 | 1,150 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 78,
+    "label": "终值PE，公式推导 · 基准",
+    "reported_value": 13.33,
+    "unit": "",
+    "line_number": 251,
+    "raw_text": "| 终值PE，公式推导 | 12.50 | 13.33 | 14.44 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 81,
+    "label": "现金流加终值现值，元/股 · 基准",
+    "reported_value": 309.92,
+    "unit": "",
+    "line_number": 252,
+    "raw_text": "| 现金流加终值现值，元/股 | 114.33 | 309.92 | 553.79 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 85,
+    "label": "股息加终值转售的条件十年年化 · 乐观",
+    "reported_value": 19.77,
+    "unit": "%",
+    "line_number": 253,
+    "raw_text": "| 股息加终值转售的条件十年年化 | 0.44% | 12.22% | 19.77% |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  },
+  {
+    "id": 86,
+    "label": "空仓者 · 研究建议",
+    "reported_value": 205.02,
+    "unit": "",
+    "line_number": 294,
+    "raw_text": "| 空仓者 | A股205.02元可列为有条件分阶段配置候选；现金桥接不足时只承担有限初始风险，H股等待更好条件 |",
+    "fetched_value": null,
+    "fetched_source": "",
+    "fetched_value2": null,
+    "fetched_source2": ""
+  }
+]

@@ -13,12 +13,17 @@ async function main() {
   for (const company of data.companies) {
     const latest = company.annual.filter((r) => r.period !== "quarterly_ytd").sort((a, b) => a.year - b.year).at(-1);
     const dcf = company.dcf;
-    const fcff = latest.fcff, owner = latest.owner_fcf ?? (latest.cfo !== null && latest.capex !== null ? latest.cfo - latest.capex : null);
+    const fcff = latest.fcff;
     assert.deepEqual(dcf.base_years, [latest.year]);
     assert.equal(dcf.base_year, latest.year);
-    assert.equal(dcf.base_cash_flow_CNY, fcff !== null && fcff > 0 ? fcff : owner, company.code + " single year cash flow");
-    assert.match(dcf.base_method, /^latest_annual_/);
+    assert.equal(dcf.base_cash_flow_CNY, fcff, company.code + " exclusively uses latest annual FCFF");
+    assert.equal(dcf.base_method, "latest_annual_fcff");
     assert(!dcf.base_label.includes("中位数"));
+    assert.equal(dcf.net_cash_status, "verified", company.code + " report inputs verified");
+    assert.equal(Object.keys(dcf.input_verification.fields).length, 8);
+    const verified = dcf.input_verification.fields;
+    const expectedNetCash = verified.cash.value - ["short_debt", "long_debt", "bonds", "current_debt", "lease_debt"].reduce((sum, key) => sum + verified[key].value, 0);
+    assert(Math.abs(dcf.net_cash_CNY - expectedNetCash) < .03);
     if (dcf.base_cash_flow_CNY === null || dcf.base_cash_flow_CNY <= 0) {
       assert.deepEqual(dcf.scenarios, []); assert.deepEqual(dcf.sensitivity, []);
     } else {
@@ -26,6 +31,13 @@ async function main() {
       for (const scenario of dcf.scenarios) {
         assert.equal(scenario.assumptions.base_cash_flow_CNY, dcf.base_cash_flow_CNY);
         assert.equal(scenario.breakdown.cashflows[0].year, latest.year + 1);
+        assert.equal(scenario.assumptions.rate_kind, "WACC");
+      }
+      for (const item of dcf.sensitivity) {
+        assert.equal(item.base_year, latest.year);
+        assert.equal(item.rate_kind, "WACC");
+        assert.equal(item.base_cash_flow_CNY, dcf.base_cash_flow_CNY);
+        assert.equal(item.effective_base_cash_flow_CNY, dcf.base_cash_flow_CNY * item.cash_flow_multiplier);
       }
     }
     const style = classify(company, data.classification.year);
@@ -50,17 +62,30 @@ async function main() {
     }
     await page.locator('[data-style-filter="all"]').click();
     await page.screenshot({ path: output + "/labels-desktop.png" });
-    for (const code of ["600519", "000858", "002304", "600779"]) {
+    for (const code of ["600519", "000858", "000596", "002304", "000799", "600779"]) {
       await go(`stock.html?code=${code}#stock-value`);
       const company = data.companies.find((c) => c.code === code);
       assert((await page.locator(".score-aside").innerText()).includes(company.style.label));
-      assert.match(await page.locator("#stock-value").innerText(), /直接取最新完整年报/);
+      assert.match(await page.locator("#stock-value").innerText(), /仅采用最新完整年报FCFF/);
       assert(!/连续三年现金流不足/.test(await page.locator("#stock-value").innerText()));
+      assert(!/DCF估值待核验|不可比/.test(await page.locator("#stock-value > .table-wrap").innerText()));
+      assert.equal(await page.locator("#dcf-verification tbody tr").count(), 9);
+      if (company.dcf.sensitivity.length) {
+        assert.match(await page.locator("#dcf-sensitivity summary").innerText(), /2025年单年现金流/);
+        await page.locator("#dcf-sensitivity summary").click();
+        assert.match(await page.locator("#dcf-sensitivity").innerText(), /仅使用这一年/);
+        const displayed = await page.locator("#dcf-sensitivity .heatmap tbody td").allTextContents();
+        const rates = [...new Set(company.dcf.sensitivity.filter((r) => r.cash_flow_multiplier === 1).map((r) => r.effective_discount_rate))].sort((a,b) => a-b);
+        const terms = [...new Set(company.dcf.sensitivity.map((r) => r.terminal_growth))].sort((a,b) => a-b);
+        const formatted = (n) => new Intl.NumberFormat("zh-CN", { maximumFractionDigits: 1 }).format(n);
+        const expected = terms.flatMap((t) => [formatted(t * 100) + "%", ...rates.map((rate) => formatted(company.dcf.sensitivity.find((r) => r.cash_flow_multiplier === 1 && r.effective_discount_rate === rate && r.terminal_growth === t).value_per_share))]);
+        assert.deepEqual(displayed, expected, "Every heatmap cell uses single-year sensitivity data");
+      }
       await page.locator("#stock-value > .banner").scrollIntoViewIfNeeded();
       await page.screenshot({ path: output + `/${code}-desktop.png` });
     }
     await go("score-formula.html#formula-style");
-    assert.match(await page.locator("#formula-style").innerText(), /最新年报基准DCF/);
+    assert.match(await page.locator("#formula-style").innerText(), /最新年报FCFF基准DCF/);
     assert.match(await page.locator("#formula-style").innerText(), /PE和股息率继续作为独立参考/);
     for (const width of [390, 320]) {
       await page.setViewportSize({ width, height: 844 });
@@ -89,7 +114,10 @@ async function main() {
     assert.match(await page.locator(".score-aside").innerText(), /质优不便宜/);
     company.dcf.net_cash_status = "not_verified";
     await go("stock.html?code=600519");
-    assert.match(await page.locator(".score-aside").innerText(), /DCF估值待核验/);
+    company.dcf.net_cash_CNY = null; company.dcf.price_comparable = false;
+    await go("stock.html?code=600519");
+    assert.match(await page.locator(".score-aside").innerText(), /质优不便宜/);
+    assert(!/DCF估值待核验/.test(await page.locator(".score-aside").innerText()));
     assert.deepEqual(errors, []);
     console.log("19 latest-year DCFs, scenario/sensitivity bases, all persisted labels/detail snapshots, filters/counts, valid DCF label changes, missing net cash, and desktop/mobile pages OK");
   } finally { await browser.close(); }

@@ -1,0 +1,105 @@
+{
+  "anchor": {
+    "profit": 592.04,
+    "thermal_volume": 491.3333333333333,
+    "thermal_price": 401,
+    "unit_cost": 157.5,
+    "other_coal_unit_cost": 80,
+    "group_da": 348.12,
+    "shares_100m": 216.89434304,
+    "horizon": 30,
+    "first_year": 2027,
+    "valuation_date": "2026-11-02",
+    "stub_years": 0.16153319644079397
+  },
+  "cases": [
+    {
+      "name": "悲观",
+      "thermal_volume": 480,
+      "thermal_price": 350,
+      "unit_cost": 170,
+      "noncoal_pbt_delta": -50,
+      "tax": 0.25,
+      "parent_share": 0.8,
+      "growth": -0.01,
+      "discount": 0.105,
+      "tail_growth": -0.02,
+      "payout": 0.65,
+      "multiple": 10,
+      "capex": [
+        620,
+        580,
+        540,
+        500,
+        480
+      ],
+      "wc": 30,
+      "repay": [
+        80,
+        70,
+        60,
+        40,
+        20
+      ]
+    },
+    {
+      "name": "基准",
+      "thermal_volume": 500,
+      "thermal_price": 410,
+      "unit_cost": 165,
+      "noncoal_pbt_delta": 0,
+      "tax": 0.25,
+      "parent_share": 0.8,
+      "growth": 0.02,
+      "discount": 0.09,
+      "tail_growth": -0.01,
+      "payout": 0.75,
+      "multiple": 13,
+      "capex": [
+        560,
+        520,
+        480,
+        450,
+        430
+      ],
+      "wc": 20,
+      "repay": [
+        60,
+        50,
+        40,
+        30,
+        20
+      ]
+    },
+    {
+      "name": "乐观",
+      "thermal_volume": 520,
+      "thermal_price": 470,
+      "unit_cost": 160,
+      "noncoal_pbt_delta": 40,
+      "tax": 0.25,
+      "parent_share": 0.8,
+      "growth": 0.03,
+      "discount": 0.08,
+      "tail_growth": 0,
+      "payout": 0.8,
+      "multiple": 15,
+      "capex": [
+        520,
+        480,
+        450,
+        430,
+        420
+      ],
+      "wc": 10,
+      "repay": [
+        40,
+        30,
+        20,
+        10,
+        0
+      ]
+    }
+  ],
+  "note": "所有情景为研究假设。简化FCFE，以归母利润为起点，归属比例是D&A与资本开支估计，不是法律现金可分配额；不额外加现金、不再扣存量债务；30年后现金流为零。2026余期股息未计入。"
+}

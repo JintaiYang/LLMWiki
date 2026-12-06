@@ -1,0 +1,250 @@
+{
+  "retrieved_at": "2026-12-06T09:07:20.837943+00:00",
+  "akshare_version": "1.16.99",
+  "task": "sales_index",
+  "params": {
+    "function": "stock_zh_a_disclosure_report_cninfo",
+    "keyword": "销售简报"
+  },
+  "columns": [
+    "代码",
+    "简称",
+    "公告标题",
+    "公告时间",
+    "公告链接"
+  ],
+  "records": [
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年10月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-11-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225660101&orgId=9900022995&announcementTime=2026-11-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年9月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-10-12",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225600460&orgId=9900022995&announcementTime=2026-10-12"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年8月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-09-08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225551030&orgId=9900022995&announcementTime=2026-09-08"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年7月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-08-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225460373&orgId=9900022995&announcementTime=2026-08-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年6月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-07-07",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225411958&orgId=9900022995&announcementTime=2026-07-07"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年5月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-06-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225354982&orgId=9900022995&announcementTime=2026-06-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年4月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-05-07",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225279922&orgId=9900022995&announcementTime=2026-05-07"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年3月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-04-09",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225085025&orgId=9900022995&announcementTime=2026-04-09"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年2月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-03-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224998404&orgId=9900022995&announcementTime=2026-03-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年1月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-02-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224969408&orgId=9900022995&announcementTime=2026-02-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年12月份<em>销售</em><em>简报</em>",
+      "公告时间": "2026-01-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224918783&orgId=9900022995&announcementTime=2026-01-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年11月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-12-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224853292&orgId=9900022995&announcementTime=2025-12-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年10月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-11-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224788383&orgId=9900022995&announcementTime=2025-11-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年9月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-10-10",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224703355&orgId=9900022995&announcementTime=2025-10-10"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年8月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-09-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224640987&orgId=9900022995&announcementTime=2025-09-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年7月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-08-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224400568&orgId=9900022995&announcementTime=2025-08-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年6月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-07-08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224091404&orgId=9900022995&announcementTime=2025-07-08"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年5月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-06-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1223788945&orgId=9900022995&announcementTime=2025-06-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年4月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-05-08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1223489194&orgId=9900022995&announcementTime=2025-05-08"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年3月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-04-08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1223020387&orgId=9900022995&announcementTime=2025-04-08"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年1-2月份<em>销售</em><em>简报</em>",
+      "公告时间": "2025-03-08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1222744668&orgId=9900022995&announcementTime=2025-03-08"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年12月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2025-01-07",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1222245533&orgId=9900022995&announcementTime=2025-01-07"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年11月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-12-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1221939997&orgId=9900022995&announcementTime=2024-12-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年10月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-11-05",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1221627005&orgId=9900022995&announcementTime=2024-11-05"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年9月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-10-09",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1221343163&orgId=9900022995&announcementTime=2024-10-09"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年8月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-09-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1221148490&orgId=9900022995&announcementTime=2024-09-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年7月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-08-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220797342&orgId=9900022995&announcementTime=2024-08-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年6月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-07-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220542009&orgId=9900022995&announcementTime=2024-07-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年5月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-06-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220272130&orgId=9900022995&announcementTime=2024-06-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年4月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-05-07",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1219985020&orgId=9900022995&announcementTime=2024-05-07"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年3月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-04-09",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1219536347&orgId=9900022995&announcementTime=2024-04-09"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年1-2月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-03-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1219241766&orgId=9900022995&announcementTime=2024-03-06"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2023年12月份生猪<em>销售</em><em>简报</em>",
+      "公告时间": "2024-01-06",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1218817267&orgId=9900022995&announcementTime=2024-01-06"
+    }
+  ],
+  "sha256": "7ecc390c289ae68a3df8f746fd4db94666e648523b3101c4055922f12e9b0b2d"
+}

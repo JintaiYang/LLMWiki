@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#087f70">
+<title>苹果 · 财务研究台</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/chart.umd.min.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#overview"><span class="brand-symbol">A</span>苹果<span class="brand-sub">财务研究台</span></a>
+  <nav aria-label="主导航">
+    <a href="#overview">公司概览</a>
+    <a href="#financials">财务指标</a>
+    <a href="#business">产品与地区</a>
+    <a href="#valuation">估值实验室</a>
+    <a href="#sources">数据来源</a>
+  </nav>
+  <span class="top-status"><i class="status-dot"></i>本地研究 · V1</span>
+</header>
+<div id="app"><main id="workspace" aria-busy="true"><p class="loading" role="status">正在读取苹果研究数据…</p></main></div>
+<dialog id="chart-dialog" class="chart-dialog">
+  <header><h2 id="dialog-title">图表详情</h2><button id="close-dialog" type="button">关闭</button></header>
+  <div class="chart-box"><canvas id="zoom-chart"></canvas></div>
+</dialog>
+<footer>苹果研究台 · 金额为亿美元，另有标注除外 · 财务截至 2026-09-26 · 行情 2026-12-04 · <a href="/Home.md" target="_blank">公司研究库</a></footer>
+</body>
+</html>

@@ -1,0 +1,4883 @@
+{
+  "as_of": "2026-12-06",
+  "company": "上海联影医疗科技股份有限公司",
+  "short": "联影医疗",
+  "ticker": "688271.SH",
+  "price": {
+    "date": "2026-12-04",
+    "close": 115.44
+  },
+  "shares": 824157988,
+  "treasury": {
+    "as_of": "2026-03-31",
+    "shares": 4134116
+  },
+  "market_cap_yi": 951.4079813472,
+  "ttm_parent_np": 17.841711163600003,
+  "pe_fy2025": 50.896462381632205,
+  "pe_ttm": 53.32492901735946,
+  "pb": 4.3086995627119435,
+  "cumulative": [
+    {
+      "id": "20181231",
+      "period_end": "2018-12-31",
+      "fy": 2018,
+      "fp": "FY",
+      "revenue": 20.346803831400003,
+      "cost": 12.3998431297,
+      "gross_profit": 7.946960701700001,
+      "gross_margin": 39.05753831191872,
+      "selling": 4.7236684448,
+      "admin": 1.7664195462999999,
+      "rd": 5.5135511325,
+      "rd_total": null,
+      "finance": 0.34200661060000004,
+      "operating_profit": -1.8614253666,
+      "parent_np": -1.2574568325,
+      "deduct_np": -3.0069719132999997,
+      "consolidated_np": -1.3207832317000001,
+      "cfo": 2.1179346236,
+      "cfi": -4.3162739492,
+      "cff": 4.8852747217,
+      "capex": 5.6079490211000005,
+      "owner_cash": -3.4900143975,
+      "sales_cash": 28.068816886900002,
+      "cash": 19.5641894133,
+      "trading_fa": null,
+      "short_loan": 11.034657387000001,
+      "long_loan": 3.9040636218,
+      "bonds": null,
+      "current_portion": 2.6035388888999997,
+      "inventory": 13.4833082429,
+      "receivables": 8.3759534356,
+      "contract_liab": null,
+      "assets": 69.1293450423,
+      "liabilities": 44.515761574799996,
+      "parent_equity": 23.088124583499997,
+      "total_equity": 24.6135834675,
+      "other_noncurrent": null,
+      "basic_eps": null,
+      "selling_ratio": 23.215776216951806,
+      "rd_ratio": 27.097873347514494,
+      "rd_total_ratio": null,
+      "parent_margin": -6.180119702925736,
+      "debt_ratio": 64.39488403594879,
+      "cfo_to_np": null,
+      "sales_cash_ratio": 137.95197083280019,
+      "net_cash": null,
+      "receivable_days": 150.25568778895735,
+      "inventory_days": 396.89272333379654
+    },
+    {
+      "id": "20191231",
+      "period_end": "2019-12-31",
+      "fy": 2019,
+      "fp": "FY",
+      "revenue": 29.7944988644,
+      "cost": 17.3425488476,
+      "gross_profit": 12.451950016800001,
+      "gross_margin": 41.792782196038985,
+      "selling": 6.943299924500001,
+      "admin": 2.0508017505000002,
+      "rd": 5.7868002947,
+      "rd_total": null,
+      "finance": 0.3968514197,
+      "operating_profit": -0.2300371132,
+      "parent_np": -0.7351979143,
+      "deduct_np": -2.5506243974,
+      "consolidated_np": -0.48047609280000003,
+      "cfo": 2.5754033698,
+      "cfi": -9.2688320524,
+      "cff": 2.678971766,
+      "capex": 6.4866158404,
+      "owner_cash": -3.9112124705999993,
+      "sales_cash": 36.9197935192,
+      "cash": 18.3446798129,
+      "trading_fa": null,
+      "short_loan": 13.606180727,
+      "long_loan": 3.2036593718,
+      "bonds": null,
+      "current_portion": 2.6247844249,
+      "inventory": 16.2985146263,
+      "receivables": 8.9650022143,
+      "contract_liab": null,
+      "assets": 77.96942674350001,
+      "liabilities": 53.7474162997,
+      "parent_equity": 22.4241143422,
+      "total_equity": 24.222010443800002,
+      "other_noncurrent": null,
+      "basic_eps": null,
+      "selling_ratio": 23.303966131802312,
+      "rd_ratio": 19.42237834251465,
+      "rd_total_ratio": null,
+      "parent_margin": -2.467562611628458,
+      "debt_ratio": 68.93396366311069,
+      "cfo_to_np": null,
+      "sales_cash_ratio": 123.91479946425166,
+      "net_cash": null,
+      "receivable_days": 109.82650935368889,
+      "inventory_days": 343.02673101150094
+    },
+    {
+      "id": "20201231",
+      "period_end": "2020-12-31",
+      "fy": 2020,
+      "fp": "FY",
+      "revenue": 57.6103374987,
+      "cost": 29.603188162,
+      "gross_profit": 28.0071493367,
+      "gross_margin": 48.614798233619084,
+      "selling": 7.5618918936,
+      "admin": 3.8980922112000003,
+      "rd": 7.555819327999999,
+      "rd_total": null,
+      "finance": 0.24290993100000002,
+      "operating_profit": 11.807968179500001,
+      "parent_np": 9.0291586345,
+      "deduct_np": 8.7771708574,
+      "consolidated_np": 9.3664450085,
+      "cfo": 33.0976014378,
+      "cfi": -3.7723010517,
+      "cff": -12.7026512186,
+      "capex": 7.0257387249,
+      "owner_cash": 26.0718627129,
+      "sales_cash": 81.5125026425,
+      "cash": 31.982227899,
+      "trading_fa": null,
+      "short_loan": 5.871195248099999,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.023550912599999998,
+      "inventory": 17.618621547300002,
+      "receivables": 6.5517362239,
+      "contract_liab": 23.121160294499997,
+      "assets": 96.6052303967,
+      "liabilities": 60.504472142,
+      "parent_equity": 36.0016836249,
+      "total_equity": 36.1007582547,
+      "other_noncurrent": null,
+      "basic_eps": 1.3,
+      "selling_ratio": 13.125928820970087,
+      "rd_ratio": 13.115388064113493,
+      "rd_total_ratio": null,
+      "parent_margin": 15.672809822896363,
+      "debt_ratio": 62.630638003288496,
+      "cfo_to_np": 3.533635376897436,
+      "sales_cash_ratio": 141.48936836959055,
+      "net_cash": null,
+      "receivable_days": 41.623353760104436,
+      "inventory_days": 217.82841263662544
+    },
+    {
+      "id": "20210331",
+      "period_end": "2021-03-31",
+      "fy": 2021,
+      "fp": "Q1",
+      "revenue": 13.816742319500001,
+      "cost": 6.7498886198,
+      "gross_profit": 7.0668536997,
+      "gross_margin": 51.147032609317236,
+      "selling": 2.116557102,
+      "admin": 0.6494399820000001,
+      "rd": 2.0727444574000002,
+      "rd_total": null,
+      "finance": -0.0848065221,
+      "operating_profit": 3.4917026515,
+      "parent_np": 3.0046997839,
+      "deduct_np": 2.5289139508000003,
+      "consolidated_np": 2.9518858968,
+      "cfo": 0.6072924929,
+      "cfi": -16.788480586400002,
+      "cff": -8.4232149643,
+      "capex": 1.3382162286,
+      "owner_cash": -0.7309237356999999,
+      "sales_cash": 15.1424592887,
+      "cash": null,
+      "trading_fa": null,
+      "short_loan": null,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": null,
+      "inventory": null,
+      "receivables": null,
+      "contract_liab": null,
+      "assets": null,
+      "liabilities": null,
+      "parent_equity": null,
+      "total_equity": null,
+      "other_noncurrent": null,
+      "basic_eps": 0.41,
+      "selling_ratio": 15.318785376874523,
+      "rd_ratio": 15.001687152221626,
+      "rd_total_ratio": null,
+      "parent_margin": 21.746803366661712,
+      "debt_ratio": null,
+      "cfo_to_np": 0.20573034125686807,
+      "sales_cash_ratio": 109.59500393467549,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20210630",
+      "period_end": "2021-06-30",
+      "fy": 2021,
+      "fp": "H1",
+      "revenue": 30.8522393021,
+      "cost": 14.913237878199999,
+      "gross_profit": 15.9390014239,
+      "gross_margin": 51.66238102793106,
+      "selling": 4.3777393169,
+      "admin": 1.3351711004,
+      "rd": 4.5492124219,
+      "rd_total": null,
+      "finance": -0.1396038344,
+      "operating_profit": 7.5309148867,
+      "parent_np": 6.4742777871,
+      "deduct_np": 5.5918121972,
+      "consolidated_np": 6.395711327000001,
+      "cfo": -2.7284089297000005,
+      "cfi": -8.082456627300001,
+      "cff": -9.2973786065,
+      "capex": 1.4992879902,
+      "owner_cash": -4.2276969199000005,
+      "sales_cash": 29.9417670071,
+      "cash": 11.8864311007,
+      "trading_fa": null,
+      "short_loan": 0.2688692328,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.1259351442,
+      "inventory": 22.364576623,
+      "receivables": 8.0055487039,
+      "contract_liab": 19.3923337791,
+      "assets": 89.4583265092,
+      "liabilities": 46.7040915878,
+      "parent_equity": 42.7337267517,
+      "total_equity": 42.7542349214,
+      "other_noncurrent": null,
+      "basic_eps": 0.89,
+      "selling_ratio": 14.189373011255046,
+      "rd_ratio": 14.745161209709506,
+      "rd_total_ratio": null,
+      "parent_margin": 20.984790516192188,
+      "debt_ratio": 52.207651775150175,
+      "cfo_to_np": -0.4265997619657733,
+      "sales_cash_ratio": 97.04892638072458,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20210930",
+      "period_end": "2021-09-30",
+      "fy": 2021,
+      "fp": "Q3",
+      "revenue": 46.6641934581,
+      "cost": 22.9817854819,
+      "gross_profit": 23.682407976200004,
+      "gross_margin": 50.75070674362892,
+      "selling": 7.5296481884,
+      "admin": 2.2574051951,
+      "rd": 7.341160992100001,
+      "rd_total": null,
+      "finance": -0.1875932104,
+      "operating_profit": 9.2914616403,
+      "parent_np": 7.7074068988999995,
+      "deduct_np": null,
+      "consolidated_np": 7.5729954249,
+      "cfo": -2.3183437637,
+      "cfi": -7.3942963574,
+      "cff": -9.3316763012,
+      "capex": 2.6400194699,
+      "owner_cash": -4.9583632336,
+      "sales_cash": 46.6377545249,
+      "cash": null,
+      "trading_fa": null,
+      "short_loan": null,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": null,
+      "inventory": null,
+      "receivables": null,
+      "contract_liab": null,
+      "assets": null,
+      "liabilities": null,
+      "parent_equity": null,
+      "total_equity": null,
+      "other_noncurrent": null,
+      "basic_eps": 1.06,
+      "selling_ratio": 16.135815558798647,
+      "rd_ratio": 15.73189301705528,
+      "rd_total_ratio": null,
+      "parent_margin": 16.516747269660872,
+      "debt_ratio": null,
+      "cfo_to_np": -0.306132994096007,
+      "sales_cash_ratio": 99.94334214042777,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20211231",
+      "period_end": "2021-12-31",
+      "fy": 2021,
+      "fp": "FY",
+      "revenue": 72.53755673399999,
+      "cost": 36.6859912276,
+      "gross_profit": 35.85156550639999,
+      "gross_margin": 49.424831936192795,
+      "selling": 10.2940648411,
+      "admin": 3.191399075,
+      "rd": 9.6835131115,
+      "rd_total": null,
+      "finance": -0.2442961225,
+      "operating_profit": 16.9613172239,
+      "parent_np": 14.171848212899999,
+      "deduct_np": 11.6569491576,
+      "consolidated_np": 14.0350935876,
+      "cfo": 9.4245162705,
+      "cfi": -2.5443686075,
+      "cff": -9.3536308963,
+      "capex": 3.4673658287999998,
+      "owner_cash": 5.9571504417,
+      "sales_cash": 78.6325154342,
+      "cash": 29.2362761358,
+      "trading_fa": null,
+      "short_loan": 0.2972253413,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.1475069011,
+      "inventory": 22.050376643200003,
+      "receivables": 10.4764114973,
+      "contract_liab": 21.7163394204,
+      "assets": 103.6188319335,
+      "liabilities": 53.2833215986,
+      "parent_equity": 50.3731903304,
+      "total_equity": 50.3355103349,
+      "other_noncurrent": null,
+      "basic_eps": 1.96,
+      "selling_ratio": 14.191358662449877,
+      "rd_ratio": 13.349654368715619,
+      "rd_total_ratio": null,
+      "parent_margin": 19.537256079452884,
+      "debt_ratio": 51.42243027097228,
+      "cfo_to_np": 0.6714965035093572,
+      "sales_cash_ratio": 108.40248689730568,
+      "net_cash": null,
+      "receivable_days": 52.71600490401074,
+      "inventory_days": 219.3858528950678
+    },
+    {
+      "id": "20220331",
+      "period_end": "2022-03-31",
+      "fy": 2022,
+      "fp": "Q1",
+      "revenue": 16.5861638394,
+      "cost": 8.3704139371,
+      "gross_profit": 8.2157499023,
+      "gross_margin": 49.533755857298964,
+      "selling": 2.4930024684,
+      "admin": 0.7977206265000001,
+      "rd": 2.2531393537,
+      "rd_total": null,
+      "finance": -0.0986630442,
+      "operating_profit": 3.6057442716000003,
+      "parent_np": 3.0614403402,
+      "deduct_np": 2.6820095304,
+      "consolidated_np": 3.016816481,
+      "cfo": -5.2088063506,
+      "cfi": -14.2770052202,
+      "cff": 0.0995282108,
+      "capex": 2.5855585438,
+      "owner_cash": -7.7943648944,
+      "sales_cash": 13.5847595646,
+      "cash": 9.683653338600001,
+      "trading_fa": null,
+      "short_loan": 0.2680782466,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.13512569289999998,
+      "inventory": 26.2897886251,
+      "receivables": 13.788590031300002,
+      "contract_liab": 20.320616981,
+      "assets": 106.07057864,
+      "liabilities": 52.6756732578,
+      "parent_equity": 53.477209236899995,
+      "total_equity": 53.3949053822,
+      "other_noncurrent": null,
+      "basic_eps": 0.42,
+      "selling_ratio": 15.030615231702567,
+      "rd_ratio": 13.584451326519071,
+      "rd_total_ratio": null,
+      "parent_margin": 18.457796328573746,
+      "debt_ratio": 49.66096530554385,
+      "cfo_to_np": -1.7265903920259045,
+      "sales_cash_ratio": 81.90416841493968,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20220630",
+      "period_end": "2022-06-30",
+      "fy": 2022,
+      "fp": "H1",
+      "revenue": 41.7201908263,
+      "cost": 22.46381962,
+      "gross_profit": 19.256371206300003,
+      "gross_margin": 46.15599982865125,
+      "selling": 5.2857007404,
+      "admin": 1.6590803472,
+      "rd": 5.0584241718000005,
+      "rd_total": null,
+      "finance": -0.2112011225,
+      "operating_profit": 8.832149814,
+      "parent_np": 7.7383224478,
+      "deduct_np": 6.8769437785,
+      "consolidated_np": 7.5821418962000005,
+      "cfo": -7.8044981428,
+      "cfi": -2.9519271326,
+      "cff": 0.0215556692,
+      "capex": 3.4757603372,
+      "owner_cash": -11.28025848,
+      "sales_cash": 34.6453872977,
+      "cash": 18.3374281179,
+      "trading_fa": null,
+      "short_loan": 0.256058911,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.1516941859,
+      "inventory": 26.637809851300002,
+      "receivables": 20.1412106064,
+      "contract_liab": 18.4582202584,
+      "assets": 111.14944636530001,
+      "liabilities": 52.909958770299994,
+      "parent_equity": 58.4333481421,
+      "total_equity": 58.239487595,
+      "other_noncurrent": null,
+      "basic_eps": 1.07,
+      "selling_ratio": 12.669406912367108,
+      "rd_ratio": 12.124642940538086,
+      "rd_total_ratio": null,
+      "parent_margin": 18.548147298793843,
+      "debt_ratio": 47.60253919430954,
+      "cfo_to_np": -1.0293263103809016,
+      "sales_cash_ratio": 83.04225510843034,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20220930",
+      "period_end": "2022-09-30",
+      "fy": 2022,
+      "fp": "Q3",
+      "revenue": 58.5856986611,
+      "cost": 31.753352021199998,
+      "gross_profit": 26.8323466399,
+      "gross_margin": 45.8001649773211,
+      "selling": 8.7316668567,
+      "admin": 2.7215616563,
+      "rd": 8.6797258195,
+      "rd_total": null,
+      "finance": -0.8103238331999999,
+      "operating_profit": 10.198552106900001,
+      "parent_np": 8.9880480685,
+      "deduct_np": 7.1994892722,
+      "consolidated_np": 8.794171347999999,
+      "cfo": -8.644220414500001,
+      "cfi": -15.9664707584,
+      "cff": 107.5530351117,
+      "capex": 5.4024300872,
+      "owner_cash": -14.0466505017,
+      "sales_cash": 54.3040800972,
+      "cash": 112.193263641,
+      "trading_fa": null,
+      "short_loan": 0.1685098074,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.15369101529999998,
+      "inventory": 32.832458832,
+      "receivables": 18.262477381300002,
+      "contract_liab": 19.328556798599998,
+      "assets": 221.7634762549,
+      "liabilities": 54.9612993806,
+      "parent_equity": 167.03373359030002,
+      "total_equity": 166.80217687430002,
+      "other_noncurrent": null,
+      "basic_eps": 1.22,
+      "selling_ratio": 14.904092732955137,
+      "rd_ratio": 14.815434513650692,
+      "rd_total_ratio": null,
+      "parent_margin": 15.341710133889597,
+      "debt_ratio": 24.783747219684738,
+      "cfo_to_np": -0.9829488274032664,
+      "sales_cash_ratio": 92.69170008764796,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20221231",
+      "period_end": "2022-12-31",
+      "fy": 2022,
+      "fp": "FY",
+      "revenue": 92.381227008,
+      "cost": 47.6999827921,
+      "gross_profit": 44.681244215899994,
+      "gross_margin": 48.36615150395296,
+      "selling": 13.276828574300001,
+      "admin": 4.3059558816,
+      "rd": 13.0627876111,
+      "rd_total": null,
+      "finance": -0.9872527202,
+      "operating_profit": 19.282433006199998,
+      "parent_np": 16.5608403472,
+      "deduct_np": 13.278404858800002,
+      "consolidated_np": 16.5008562547,
+      "cfo": 6.8281336260000005,
+      "cfi": -46.888124364,
+      "cff": 107.28504361459999,
+      "capex": 7.4133521703,
+      "owner_cash": -0.5852185442999994,
+      "sales_cash": 99.6834994373,
+      "cash": 100.750802711,
+      "trading_fa": null,
+      "short_loan": 0.156491243,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.1599319393,
+      "inventory": 34.6020908564,
+      "receivables": 20.130520459,
+      "contract_liab": 23.880065477600002,
+      "assets": 242.0451837023,
+      "liabilities": 67.3100946877,
+      "parent_equity": 174.83275310259998,
+      "total_equity": 174.7350890146,
+      "other_noncurrent": null,
+      "basic_eps": 2.19,
+      "selling_ratio": 14.371782021416818,
+      "rd_ratio": 14.140088884042202,
+      "rd_total_ratio": null,
+      "parent_margin": 17.926629558368898,
+      "debt_ratio": 27.808896528380046,
+      "cfo_to_np": 0.4138048062842265,
+      "sales_cash_ratio": 107.90449820358809,
+      "net_cash": null,
+      "receivable_days": 79.53607248471285,
+      "inventory_days": 264.77500458716565
+    },
+    {
+      "id": "20230331",
+      "period_end": "2023-03-31",
+      "fy": 2023,
+      "fp": "Q1",
+      "revenue": 22.1287046339,
+      "cost": 11.007879519200001,
+      "gross_profit": 11.120825114699997,
+      "gross_margin": 50.2552015523922,
+      "selling": 3.3435715319,
+      "admin": 1.1606057883,
+      "rd": 4.1245790329,
+      "rd_total": null,
+      "finance": -0.3440458302,
+      "operating_profit": 3.6320648137,
+      "parent_np": 3.2965918162,
+      "deduct_np": 2.7662142007,
+      "consolidated_np": 3.2552661175999997,
+      "cfo": -3.1356533056,
+      "cfi": -14.7076595423,
+      "cff": -0.1089312825,
+      "capex": 1.8191362547,
+      "owner_cash": -4.9547895603,
+      "sales_cash": 24.0033380783,
+      "cash": 82.5802500399,
+      "trading_fa": null,
+      "short_loan": 0.07208353969999999,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.1614289333,
+      "inventory": 38.470624066599996,
+      "receivables": 20.9722740301,
+      "contract_liab": 24.186728556,
+      "assets": 242.3321466996,
+      "liabilities": 64.2530635789,
+      "parent_equity": 178.17607290729998,
+      "total_equity": 178.0790831207,
+      "other_noncurrent": null,
+      "basic_eps": 0.4,
+      "selling_ratio": 15.109657737388865,
+      "rd_ratio": 18.639044178760305,
+      "rd_total_ratio": null,
+      "parent_margin": 14.897355587411095,
+      "debt_ratio": 26.514461434020735,
+      "cfo_to_np": -0.9632555964155133,
+      "sales_cash_ratio": 108.47150104542568,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20230630",
+      "period_end": "2023-06-30",
+      "fy": 2023,
+      "fp": "H1",
+      "revenue": 52.713458016400004,
+      "cost": 27.034894927399996,
+      "gross_profit": 25.678563089000004,
+      "gross_margin": 48.7134861860343,
+      "selling": 8.2404243732,
+      "admin": 2.4659703031,
+      "rd": 8.8523094023,
+      "rd_total": null,
+      "finance": -1.1752041698,
+      "operating_profit": 10.4642018812,
+      "parent_np": 9.3777694087,
+      "deduct_np": 7.8698105234,
+      "consolidated_np": 9.3969745884,
+      "cfo": -5.114596884,
+      "cfi": -6.523023005,
+      "cff": -1.3801927014,
+      "capex": 4.3437349925,
+      "owner_cash": -9.458331876499999,
+      "sales_cash": 51.8573747642,
+      "cash": 87.35795689129999,
+      "trading_fa": null,
+      "short_loan": 0.060063287699999995,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.25343709649999996,
+      "inventory": 40.7391060994,
+      "receivables": 24.8729975554,
+      "contract_liab": 22.419475473000002,
+      "assets": 245.61604059290002,
+      "liabilities": 62.7815358956,
+      "parent_equity": 182.87096360560002,
+      "total_equity": 182.8345046973,
+      "other_noncurrent": null,
+      "basic_eps": 1.14,
+      "selling_ratio": 15.632486813208631,
+      "rd_ratio": 16.793262547006314,
+      "rd_total_ratio": null,
+      "parent_margin": 17.790085798929045,
+      "debt_ratio": 25.560845189121096,
+      "cfo_to_np": -0.5442812296538145,
+      "sales_cash_ratio": 98.37596833064212,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20230930",
+      "period_end": "2023-09-30",
+      "fy": 2023,
+      "fp": "Q3",
+      "revenue": 74.32439187029999,
+      "cost": 38.1526881105,
+      "gross_profit": 36.171703759799996,
+      "gross_margin": 48.66733901156102,
+      "selling": 12.5313370368,
+      "admin": 3.7997276268999998,
+      "rd": 13.695702943099999,
+      "rd_total": null,
+      "finance": -1.3485285519999999,
+      "operating_profit": 11.638093353199999,
+      "parent_np": 10.642872200900001,
+      "deduct_np": 8.2873920104,
+      "consolidated_np": 10.655646943999999,
+      "cfo": -8.420846413,
+      "cfi": -1.3555631966,
+      "cff": -6.348428020399999,
+      "capex": 6.111342989700001,
+      "owner_cash": -14.5321894027,
+      "sales_cash": 74.7064218058,
+      "cash": 81.0260532204,
+      "trading_fa": null,
+      "short_loan": 0.1298312001,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.23175889670000002,
+      "inventory": 44.211958066499996,
+      "receivables": 26.1464049433,
+      "contract_liab": 23.173576597399997,
+      "assets": 242.4459725791,
+      "liabilities": 62.5561298098,
+      "parent_equity": 179.93261369099997,
+      "total_equity": 179.8898427693,
+      "other_noncurrent": null,
+      "basic_eps": 1.29,
+      "selling_ratio": 16.86032905411167,
+      "rd_ratio": 18.426929031588617,
+      "rd_total_ratio": null,
+      "parent_margin": 14.319487765836522,
+      "debt_ratio": 25.802090727405485,
+      "cfo_to_np": -0.7902707791704402,
+      "sales_cash_ratio": 100.51400344609166,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20231231",
+      "period_end": "2023-12-31",
+      "fy": 2023,
+      "fp": "FY",
+      "revenue": 114.10765602389999,
+      "cost": 60.391587085,
+      "gross_profit": 53.716068938899994,
+      "gross_margin": 47.07490348206706,
+      "selling": 16.0893482267,
+      "admin": 5.6070667214,
+      "rd": 17.2854142881,
+      "rd_total": null,
+      "finance": -1.4888710296,
+      "operating_profit": 21.4151523399,
+      "parent_np": 19.7429231749,
+      "deduct_np": 16.6487644128,
+      "consolidated_np": 19.7775480644,
+      "cfo": 1.3251107976,
+      "cfi": -15.648368561,
+      "cff": -6.6217073978,
+      "capex": 10.7582500784,
+      "owner_cash": -9.433139280799999,
+      "sales_cash": 110.42416411069999,
+      "cash": 75.8422866821,
+      "trading_fa": null,
+      "short_loan": 0.0918008258,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.5151927324000001,
+      "inventory": 38.9342019062,
+      "receivables": 32.2765725054,
+      "contract_liab": 22.803294175,
+      "assets": 253.3614032196,
+      "liabilities": 64.54724356279999,
+      "parent_equity": 188.66353649669998,
+      "total_equity": 188.8141596568,
+      "other_noncurrent": null,
+      "basic_eps": 2.4,
+      "selling_ratio": 14.10014786679175,
+      "rd_ratio": 15.148338762194491,
+      "rd_total_ratio": null,
+      "parent_margin": 17.302014486008563,
+      "debt_ratio": 25.476352255143585,
+      "cfo_to_np": 0.06700076234349935,
+      "sales_cash_ratio": 96.77191518820744,
+      "net_cash": null,
+      "receivable_days": 103.24415884945937,
+      "inventory_days": 235.31396311478477
+    },
+    {
+      "id": "20240331",
+      "period_end": "2024-03-31",
+      "fy": 2024,
+      "fp": "Q1",
+      "revenue": 23.5047836211,
+      "cost": 11.8538304459,
+      "gross_profit": 11.650953175200002,
+      "gross_margin": 49.568434081397214,
+      "selling": 3.5770822025999998,
+      "admin": 1.2117916632999999,
+      "rd": 4.1968185709,
+      "rd_total": null,
+      "finance": -0.40690793140000003,
+      "operating_profit": 4.0040729657,
+      "parent_np": 3.6329772056,
+      "deduct_np": 3.0019493702999998,
+      "consolidated_np": 3.6194237175999997,
+      "cfo": -6.570506569299999,
+      "cfi": -11.237929383900001,
+      "cff": -0.5296558579999999,
+      "capex": 6.3547030728,
+      "owner_cash": -12.9252096421,
+      "sales_cash": 18.480332039500002,
+      "cash": 60.6986555355,
+      "trading_fa": null,
+      "short_loan": 0.07629188769999999,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.5257814452,
+      "inventory": 42.2896472542,
+      "receivables": 36.9387223449,
+      "contract_liab": 20.2032466722,
+      "assets": 253.47749297369998,
+      "liabilities": 60.79087771,
+      "parent_equity": 192.2503017995,
+      "total_equity": 192.6866152637,
+      "other_noncurrent": null,
+      "basic_eps": 0.44,
+      "selling_ratio": 15.218528535565373,
+      "rd_ratio": 17.855167860947926,
+      "rd_total_ratio": null,
+      "parent_margin": 15.45633120544328,
+      "debt_ratio": 23.982751682141444,
+      "cfo_to_np": -1.8153460556026941,
+      "sales_cash_ratio": 78.62370629487692,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20240630",
+      "period_end": "2024-06-30",
+      "fy": 2024,
+      "fp": "H1",
+      "revenue": 53.334862531700004,
+      "cost": 27.088267104699998,
+      "gross_profit": 26.246595427000003,
+      "gross_margin": 49.21095542601264,
+      "selling": 8.2940447235,
+      "admin": 2.387442755,
+      "rd": 8.2602292417,
+      "rd_total": null,
+      "finance": -0.6534587819,
+      "operating_profit": 10.4025901954,
+      "parent_np": 9.5021192188,
+      "deduct_np": 7.979344126,
+      "consolidated_np": 9.4456532624,
+      "cfo": -6.2459241816999995,
+      "cfi": 0.2729864219,
+      "cff": -1.1408167056,
+      "capex": 9.7725893874,
+      "owner_cash": -16.018513569099998,
+      "sales_cash": 43.4123863946,
+      "cash": 75.9333922953,
+      "trading_fa": null,
+      "short_loan": 0.060060821900000005,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.5261969776,
+      "inventory": 45.1258691568,
+      "receivables": 46.147945204799996,
+      "contract_liab": 21.682256275700002,
+      "assets": 267.045212721,
+      "liabilities": 70.8186033918,
+      "parent_equity": 195.8782843584,
+      "total_equity": 196.2266093292,
+      "other_noncurrent": null,
+      "basic_eps": 1.16,
+      "selling_ratio": 15.550887974203306,
+      "rd_ratio": 15.48748576372624,
+      "rd_total_ratio": null,
+      "parent_margin": 17.81596270760488,
+      "debt_ratio": 26.519330816759084,
+      "cfo_to_np": -0.6612485138071862,
+      "sales_cash_ratio": 81.39589066869254,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20240930",
+      "period_end": "2024-09-30",
+      "fy": 2024,
+      "fp": "Q3",
+      "revenue": 69.5428317455,
+      "cost": 36.498102789899995,
+      "gross_profit": 33.04472895560001,
+      "gross_margin": 47.51708857144471,
+      "selling": 12.534910132,
+      "admin": 4.117394905299999,
+      "rd": 13.175988746700002,
+      "rd_total": null,
+      "finance": -0.6090952755,
+      "operating_profit": 7.1718963711,
+      "parent_np": 6.7116308365999995,
+      "deduct_np": 4.6409636895999995,
+      "consolidated_np": 6.583895098999999,
+      "cfo": -15.0481885668,
+      "cfi": -8.861295154,
+      "cff": -3.2997004323000003,
+      "capex": 15.060213147899999,
+      "owner_cash": -30.1084017147,
+      "sales_cash": 66.3576263063,
+      "cash": 62.705534908000004,
+      "trading_fa": null,
+      "short_loan": null,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.4703890397,
+      "inventory": 54.8247783921,
+      "receivables": 41.5867539949,
+      "contract_liab": 22.5052550872,
+      "assets": 260.2967561035,
+      "liabilities": 67.9429880024,
+      "parent_equity": 192.2512639064,
+      "total_equity": 192.353768101,
+      "other_noncurrent": null,
+      "basic_eps": 0.82,
+      "selling_ratio": 18.02473355970454,
+      "rd_ratio": 18.946580712903742,
+      "rd_total_ratio": null,
+      "parent_margin": 9.65107498233892,
+      "debt_ratio": 26.1021262882678,
+      "cfo_to_np": -2.2856057608034503,
+      "sales_cash_ratio": 95.41979329967953,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20241231",
+      "period_end": "2024-12-31",
+      "fy": 2024,
+      "fp": "FY",
+      "revenue": 103.0010438697,
+      "cost": 53.001617244399995,
+      "gross_profit": 49.999426625299996,
+      "gross_margin": 48.54264068289547,
+      "selling": 18.2318705528,
+      "admin": 5.559650991900001,
+      "rd": 17.6146667035,
+      "rd_total": null,
+      "finance": -1.1229017867,
+      "operating_profit": 13.6635590925,
+      "parent_np": 12.6186945127,
+      "deduct_np": 10.1032344882,
+      "consolidated_np": 12.4192400046,
+      "cfo": -6.1902425325,
+      "cfi": -12.443077127,
+      "cff": 1.9897282331000001,
+      "capex": 19.457328173,
+      "owner_cash": -25.6475707055,
+      "sales_cash": 105.3664822507,
+      "cash": 83.9999706338,
+      "trading_fa": 17.0598663659,
+      "short_loan": 5.5748936889,
+      "long_loan": 0.0,
+      "bonds": 0.0,
+      "current_portion": 0.5449916871,
+      "inventory": 55.283824081599995,
+      "receivables": 43.588082211499994,
+      "contract_liab": 21.3930495007,
+      "assets": 280.3568887248,
+      "liabilities": 81.2944779981,
+      "parent_equity": 199.0316541753,
+      "total_equity": 199.0624107267,
+      "other_noncurrent": null,
+      "basic_eps": 1.54,
+      "selling_ratio": 17.700665806711598,
+      "rd_ratio": 17.101444841455375,
+      "rd_total_ratio": null,
+      "parent_margin": 12.251035561021206,
+      "debt_ratio": 28.996782767802486,
+      "cfo_to_np": -0.4984397217709922,
+      "sales_cash_ratio": 102.29651884304431,
+      "net_cash": 94.9399516237,
+      "receivable_days": 154.88423699463098,
+      "inventory_days": 381.7596644374744
+    },
+    {
+      "id": "20250331",
+      "period_end": "2025-03-31",
+      "fy": 2025,
+      "fp": "Q1",
+      "revenue": 24.779489274899998,
+      "cost": 12.4045570769,
+      "gross_profit": 12.374932197999998,
+      "gross_margin": 49.94022298326784,
+      "selling": 3.8410619052999997,
+      "admin": 1.3182063348,
+      "rd": 3.7887205195,
+      "rd_total": null,
+      "finance": -0.1693725448,
+      "operating_profit": 3.9876356424,
+      "parent_np": 3.7008221675999997,
+      "deduct_np": 3.7850231492,
+      "consolidated_np": 3.6552520526,
+      "cfo": -3.5347421965,
+      "cfi": 0.42049490759999997,
+      "cff": -0.0910218239,
+      "capex": 6.7258819268,
+      "owner_cash": -10.2606241233,
+      "sales_cash": 26.5211070519,
+      "cash": 71.8552506964,
+      "trading_fa": null,
+      "short_loan": 5.5909411649,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.3114844905,
+      "inventory": 61.3798639211,
+      "receivables": 49.0713134358,
+      "contract_liab": 26.6869810121,
+      "assets": 288.4601851729,
+      "liabilities": 85.6321096039,
+      "parent_equity": 202.84291823430002,
+      "total_equity": 202.82807556900002,
+      "other_noncurrent": null,
+      "basic_eps": 0.45,
+      "selling_ratio": 15.500972851731632,
+      "rd_ratio": 15.28974418103817,
+      "rd_total_ratio": null,
+      "parent_margin": 14.935021971371665,
+      "debt_ratio": 29.68593726464296,
+      "cfo_to_np": -0.9670310407146121,
+      "sales_cash_ratio": 107.0284651861818,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20250630",
+      "period_end": "2025-06-30",
+      "fy": 2025,
+      "fp": "H1",
+      "revenue": 60.1590140216,
+      "cost": 31.326643017600002,
+      "gross_profit": 28.832371003999995,
+      "gross_margin": 47.926934097769255,
+      "selling": 9.3830487827,
+      "admin": 2.5718248427,
+      "rd": 7.6645892401,
+      "rd_total": null,
+      "finance": -0.49616563049999995,
+      "operating_profit": 10.7693029874,
+      "parent_np": 9.9801806412,
+      "deduct_np": 9.6561248104,
+      "consolidated_np": 9.878957323,
+      "cfo": 0.4875979977,
+      "cfi": 4.8310069114,
+      "cff": -5.2175329702,
+      "capex": 10.7738081806,
+      "owner_cash": -10.2862101829,
+      "sales_cash": 61.7883768041,
+      "cash": 65.6579607482,
+      "trading_fa": null,
+      "short_loan": 0.7628723684000001,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.36950384049999996,
+      "inventory": 59.622813073900005,
+      "receivables": 50.800807311599996,
+      "contract_liab": 24.632445412800003,
+      "assets": 286.7905928945,
+      "liabilities": 78.9226751076,
+      "parent_equity": 207.93840448630002,
+      "total_equity": 207.8679177869,
+      "other_noncurrent": null,
+      "basic_eps": 1.21,
+      "selling_ratio": 15.597078734254238,
+      "rd_ratio": 12.740549965376827,
+      "rd_total_ratio": null,
+      "parent_margin": 16.589667905156542,
+      "debt_ratio": 27.519269133291562,
+      "cfo_to_np": 0.04935723293031985,
+      "sales_cash_ratio": 102.70842667387296,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20250930",
+      "period_end": "2025-09-30",
+      "fy": 2025,
+      "fp": "Q3",
+      "revenue": 88.58916392729999,
+      "cost": 46.937770445,
+      "gross_profit": 41.651393482299994,
+      "gross_margin": 47.016352379711904,
+      "selling": 15.226490848900001,
+      "admin": 4.4726472943,
+      "rd": 12.5029683118,
+      "rd_total": null,
+      "finance": -0.4382334454,
+      "operating_profit": 11.8112623702,
+      "parent_np": 11.2023433,
+      "deduct_np": 10.5322653366,
+      "consolidated_np": 11.0230620342,
+      "cfo": 1.0721326445000001,
+      "cfi": -15.7093498583,
+      "cff": -0.1101791595,
+      "capex": 16.1728912965,
+      "owner_cash": -15.100758652,
+      "sales_cash": 96.4639921409,
+      "cash": 49.738672104799996,
+      "trading_fa": null,
+      "short_loan": 6.4448999338999995,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.4486558266,
+      "inventory": 62.491741466499995,
+      "receivables": 52.1047859303,
+      "contract_liab": 25.7318219082,
+      "assets": 297.57060578889997,
+      "liabilities": 89.51717184450001,
+      "parent_equity": 208.08504583090001,
+      "total_equity": 208.05343394439998,
+      "other_noncurrent": null,
+      "basic_eps": 1.36,
+      "selling_ratio": 17.187757705214942,
+      "rd_ratio": 14.113428502452585,
+      "rd_total_ratio": null,
+      "parent_margin": 12.645274888465046,
+      "debt_ratio": 30.082666131346496,
+      "cfo_to_np": 0.09726268809643057,
+      "sales_cash_ratio": 108.88915513421307,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20251231",
+      "period_end": "2025-12-31",
+      "fy": 2025,
+      "fp": "FY",
+      "revenue": 138.00251663950002,
+      "cost": 73.1258244696,
+      "gross_profit": 64.87669216990001,
+      "gross_margin": 47.01123845398814,
+      "selling": 22.6140762318,
+      "admin": 6.269042638999999,
+      "rd": 18.4194329435,
+      "rd_total": 26.2135698346,
+      "finance": -0.3062603858,
+      "operating_profit": 20.003086276199998,
+      "parent_np": 18.693008056500002,
+      "deduct_np": 17.6984318121,
+      "consolidated_np": 18.4404744371,
+      "cfo": 26.790188494899997,
+      "cfi": -33.574567954,
+      "cff": 1.5291933643,
+      "capex": 20.9318196521,
+      "owner_cash": 5.858368842799997,
+      "sales_cash": 153.6492191728,
+      "cash": 55.0293710896,
+      "trading_fa": 49.2654240975,
+      "short_loan": 9.447212332100001,
+      "long_loan": 0.0,
+      "bonds": 0.0,
+      "current_portion": 0.5875385621,
+      "inventory": 57.2895400061,
+      "receivables": 55.9024867201,
+      "contract_liab": 29.7515405673,
+      "assets": 327.84579366009996,
+      "liabilities": 112.2319876008,
+      "parent_equity": 215.71867029939997,
+      "total_equity": 215.6138060593,
+      "other_noncurrent": 5.5618021223000005,
+      "basic_eps": 2.28,
+      "selling_ratio": 16.38671292558678,
+      "rd_ratio": 13.347171770509483,
+      "rd_total_ratio": 18.994994057301835,
+      "parent_margin": 13.5454109908236,
+      "debt_ratio": 34.23316381394801,
+      "cfo_to_np": 1.4527928002221777,
+      "sales_cash_ratio": 111.33798347618067,
+      "net_cash": 94.26004429289999,
+      "receivable_days": 147.85533010342374,
+      "inventory_days": 285.95482175957585
+    },
+    {
+      "id": "20260331",
+      "period_end": "2026-03-31",
+      "fy": 2026,
+      "fp": "Q1",
+      "revenue": 29.0756649456,
+      "cost": 15.3631652102,
+      "gross_profit": 13.7124997354,
+      "gross_margin": 47.161431255504624,
+      "selling": 4.4817048757,
+      "admin": 1.3842282587,
+      "rd": 3.7795027605000002,
+      "rd_total": null,
+      "finance": 0.41984019729999994,
+      "operating_profit": 4.8597613271,
+      "parent_np": 3.9886928277999996,
+      "deduct_np": 3.718616388,
+      "consolidated_np": 3.9244348372,
+      "cfo": -9.5909948197,
+      "cfi": 22.0467518852,
+      "cff": 3.5468079163999997,
+      "capex": 8.9014712388,
+      "owner_cash": -18.4924660585,
+      "sales_cash": 28.2452940295,
+      "cash": 70.4547594516,
+      "trading_fa": null,
+      "short_loan": 13.1950125251,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.6482813832,
+      "inventory": 66.2377782812,
+      "receivables": 57.247643872299996,
+      "contract_liab": 26.221649482199997,
+      "assets": 332.3236922743,
+      "liabilities": 112.87390987709999,
+      "parent_equity": 219.6189046279,
+      "total_equity": 219.4497823972,
+      "other_noncurrent": null,
+      "basic_eps": 0.48,
+      "selling_ratio": 15.413937683231605,
+      "rd_ratio": 12.998852365273075,
+      "rd_total_ratio": null,
+      "parent_margin": 13.718320235367845,
+      "debt_ratio": 33.965050491775905,
+      "cfo_to_np": -2.443917460110758,
+      "sales_cash_ratio": 97.14410343614287,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20260630",
+      "period_end": "2026-06-30",
+      "fy": 2026,
+      "fp": "H1",
+      "revenue": 70.51579098090001,
+      "cost": 37.246101234,
+      "gross_profit": 33.2696897469,
+      "gross_margin": 47.18048154052682,
+      "selling": 10.453274799299999,
+      "admin": 3.1112222011000004,
+      "rd": 10.106483257899999,
+      "rd_total": null,
+      "finance": 0.9639799840000001,
+      "operating_profit": 10.5215582726,
+      "parent_np": 8.9699595214,
+      "deduct_np": 8.2672999053,
+      "consolidated_np": 8.890290347,
+      "cfo": -2.4202010149,
+      "cfi": 12.5148354399,
+      "cff": 2.5983565459,
+      "capex": 14.448529058,
+      "owner_cash": -16.8687300729,
+      "sales_cash": 72.76949606779999,
+      "cash": 72.32226619149999,
+      "trading_fa": null,
+      "short_loan": 15.2460787456,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.5926268885,
+      "inventory": 72.3810581788,
+      "receivables": 58.6660150912,
+      "contract_liab": 26.5354422292,
+      "assets": 344.35499315370004,
+      "liabilities": 124.1449787228,
+      "parent_equity": 220.27754784540002,
+      "total_equity": 220.2100144309,
+      "other_noncurrent": null,
+      "basic_eps": 1.1,
+      "selling_ratio": 14.824019774707464,
+      "rd_ratio": 14.33222703356962,
+      "rd_total_ratio": null,
+      "parent_margin": 12.720497631274693,
+      "debt_ratio": 36.051453061808495,
+      "cfo_to_np": -0.27222969334367003,
+      "sales_cash_ratio": 103.19602893983055,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null
+    },
+    {
+      "id": "20260930",
+      "period_end": "2026-09-30",
+      "fy": 2026,
+      "fp": "Q3",
+      "revenue": 105.8022653506,
+      "cost": 56.916821400699995,
+      "gross_profit": 48.8854439499,
+      "gross_margin": 46.20453426768029,
+      "selling": 17.397343433099998,
+      "admin": 4.9496144891,
+      "rd": 16.8778365053,
+      "rd_total": 22.3041497535,
+      "finance": 1.1595699528,
+      "operating_profit": 11.4322222441,
+      "parent_np": 10.3510464071,
+      "deduct_np": 9.4278668599,
+      "consolidated_np": 10.1690870136,
+      "cfo": -3.1625505094,
+      "cfi": -35.6260176462,
+      "cff": 16.859371896099997,
+      "capex": 19.206443539200002,
+      "owner_cash": -22.3689940486,
+      "sales_cash": 117.8320924614,
+      "cash": 31.3751117068,
+      "trading_fa": 29.7210590933,
+      "short_loan": 17.2790506577,
+      "long_loan": 13.705514493399999,
+      "bonds": 0.0,
+      "current_portion": 0.5495041158,
+      "inventory": 81.9279584776,
+      "receivables": 59.661760781000005,
+      "contract_liab": 31.9321626304,
+      "assets": 368.451070515,
+      "liabilities": 147.8099586216,
+      "parent_equity": 220.810935527,
+      "total_equity": 220.6411118934,
+      "other_noncurrent": 43.1277710313,
+      "basic_eps": 1.26,
+      "selling_ratio": 16.443261753848013,
+      "rd_ratio": 15.952244925353373,
+      "rd_total_ratio": 21.08097561010636,
+      "parent_margin": 9.783388259976704,
+      "debt_ratio": 40.11657732870734,
+      "cfo_to_np": -0.3109965039310262,
+      "sales_cash_ratio": 111.37010353316768,
+      "net_cash": 29.562101533200003,
+      "receivable_days": null,
+      "inventory_days": null
+    }
+  ],
+  "quarters": [
+    {
+      "id": "2021Q1",
+      "period_end": "2021-03-31",
+      "fy": 2021,
+      "fp": "Q1",
+      "revenue": 13.816742319500001,
+      "cost": 6.7498886198,
+      "gross_profit": 7.0668536997,
+      "gross_margin": 51.147032609317236,
+      "selling": 2.116557102,
+      "admin": 0.6494399820000001,
+      "rd": 2.0727444574000002,
+      "rd_total": null,
+      "finance": -0.0848065221,
+      "operating_profit": 3.4917026515,
+      "parent_np": 3.0046997839,
+      "deduct_np": 2.5289139508000003,
+      "consolidated_np": 2.9518858968,
+      "cfo": 0.6072924929,
+      "cfi": -16.788480586400002,
+      "cff": -8.4232149643,
+      "capex": 1.3382162286,
+      "owner_cash": -0.7309237356999999,
+      "sales_cash": 15.1424592887,
+      "cash": null,
+      "trading_fa": null,
+      "short_loan": null,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": null,
+      "inventory": null,
+      "receivables": null,
+      "contract_liab": null,
+      "assets": null,
+      "liabilities": null,
+      "parent_equity": null,
+      "total_equity": null,
+      "other_noncurrent": null,
+      "basic_eps": 0.41,
+      "selling_ratio": 15.318785376874523,
+      "rd_ratio": 15.001687152221626,
+      "rd_total_ratio": null,
+      "parent_margin": 21.746803366661712,
+      "debt_ratio": null,
+      "cfo_to_np": 0.20573034125686807,
+      "sales_cash_ratio": 109.59500393467549,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null,
+      "single": true
+    },
+    {
+      "id": "2021Q2",
+      "period_end": "2021-06-30",
+      "fy": 2021,
+      "fp": "Q2",
+      "single": true,
+      "revenue": 17.035496982599998,
+      "cost": 8.163349258399998,
+      "selling": 2.2611822149,
+      "admin": 0.6857311183999999,
+      "rd": 2.4764679645,
+      "finance": -0.054797312299999984,
+      "operating_profit": 4.0392122352,
+      "parent_np": 3.4695780032,
+      "deduct_np": 3.0628982464,
+      "consolidated_np": 3.443825430200001,
+      "cfo": -3.3357014226000006,
+      "cfi": 8.706023959100001,
+      "cff": -0.874163642200001,
+      "capex": 0.16107176160000014,
+      "owner_cash": -3.4967731842000007,
+      "sales_cash": 14.799307718400001,
+      "gross_profit": 8.8721477242,
+      "gross_margin": 52.08035746337182,
+      "parent_margin": 20.366755409271686,
+      "rd_ratio": 14.537104300681431,
+      "selling_ratio": 13.27335631716271,
+      "cash": 11.8864311007,
+      "trading_fa": null,
+      "inventory": 22.364576623,
+      "receivables": 8.0055487039,
+      "contract_liab": 19.3923337791,
+      "assets": 89.4583265092,
+      "liabilities": 46.7040915878,
+      "parent_equity": 42.7337267517,
+      "net_cash": null,
+      "short_loan": 0.2688692328,
+      "long_loan": null,
+      "debt_ratio": 52.207651775150175,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2021Q3",
+      "period_end": "2021-09-30",
+      "fy": 2021,
+      "fp": "Q3",
+      "single": true,
+      "revenue": 15.811954156000002,
+      "cost": 8.068547603700003,
+      "selling": 3.1519088715000008,
+      "admin": 0.9222340947000001,
+      "rd": 2.7919485702000006,
+      "finance": -0.047989376,
+      "operating_profit": 1.7605467536,
+      "parent_np": 1.2331291117999994,
+      "deduct_np": null,
+      "consolidated_np": 1.1772840978999994,
+      "cfo": 0.4100651660000003,
+      "cfi": 0.6881602699000009,
+      "cff": -0.034297694699999326,
+      "capex": 1.1407314796999999,
+      "owner_cash": -0.7306663136999996,
+      "sales_cash": 16.695987517799995,
+      "gross_profit": 7.7434065523,
+      "gross_margin": 48.9718505119855,
+      "parent_margin": 7.798714185697763,
+      "rd_ratio": 17.657201270979957,
+      "selling_ratio": 19.933708638435295,
+      "cash": null,
+      "trading_fa": null,
+      "inventory": null,
+      "receivables": null,
+      "contract_liab": null,
+      "assets": null,
+      "liabilities": null,
+      "parent_equity": null,
+      "net_cash": null,
+      "short_loan": null,
+      "long_loan": null,
+      "debt_ratio": null,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2021Q4",
+      "period_end": "2021-12-31",
+      "fy": 2021,
+      "fp": "Q4",
+      "single": true,
+      "revenue": 25.87336327589999,
+      "cost": 13.704205745699998,
+      "selling": 2.7644166527000005,
+      "admin": 0.9339938799,
+      "rd": 2.342352119399999,
+      "finance": -0.0567029121,
+      "operating_profit": 7.6698555836,
+      "parent_np": 6.464441313999999,
+      "deduct_np": null,
+      "consolidated_np": 6.4620981627,
+      "cfo": 11.7428600342,
+      "cfi": 4.8499277499,
+      "cff": -0.021954595100000418,
+      "capex": 0.8273463588999999,
+      "owner_cash": 10.9155136753,
+      "sales_cash": 31.994760909300005,
+      "gross_profit": 12.169157530199993,
+      "gross_margin": 47.03353561125576,
+      "parent_margin": 24.984928496023436,
+      "rd_ratio": 9.053141234181206,
+      "selling_ratio": 10.68441169871002,
+      "cash": 29.2362761358,
+      "trading_fa": null,
+      "inventory": 22.050376643200003,
+      "receivables": 10.4764114973,
+      "contract_liab": 21.7163394204,
+      "assets": 103.6188319335,
+      "liabilities": 53.2833215986,
+      "parent_equity": 50.3731903304,
+      "net_cash": null,
+      "short_loan": 0.2972253413,
+      "long_loan": null,
+      "debt_ratio": 51.42243027097228,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2022Q1",
+      "period_end": "2022-03-31",
+      "fy": 2022,
+      "fp": "Q1",
+      "revenue": 16.5861638394,
+      "cost": 8.3704139371,
+      "gross_profit": 8.2157499023,
+      "gross_margin": 49.533755857298964,
+      "selling": 2.4930024684,
+      "admin": 0.7977206265000001,
+      "rd": 2.2531393537,
+      "rd_total": null,
+      "finance": -0.0986630442,
+      "operating_profit": 3.6057442716000003,
+      "parent_np": 3.0614403402,
+      "deduct_np": 2.6820095304,
+      "consolidated_np": 3.016816481,
+      "cfo": -5.2088063506,
+      "cfi": -14.2770052202,
+      "cff": 0.0995282108,
+      "capex": 2.5855585438,
+      "owner_cash": -7.7943648944,
+      "sales_cash": 13.5847595646,
+      "cash": 9.683653338600001,
+      "trading_fa": null,
+      "short_loan": 0.2680782466,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.13512569289999998,
+      "inventory": 26.2897886251,
+      "receivables": 13.788590031300002,
+      "contract_liab": 20.320616981,
+      "assets": 106.07057864,
+      "liabilities": 52.6756732578,
+      "parent_equity": 53.477209236899995,
+      "total_equity": 53.3949053822,
+      "other_noncurrent": null,
+      "basic_eps": 0.42,
+      "selling_ratio": 15.030615231702567,
+      "rd_ratio": 13.584451326519071,
+      "rd_total_ratio": null,
+      "parent_margin": 18.457796328573746,
+      "debt_ratio": 49.66096530554385,
+      "cfo_to_np": -1.7265903920259045,
+      "sales_cash_ratio": 81.90416841493968,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null,
+      "single": true
+    },
+    {
+      "id": "2022Q2",
+      "period_end": "2022-06-30",
+      "fy": 2022,
+      "fp": "Q2",
+      "single": true,
+      "revenue": 25.134026986899997,
+      "cost": 14.093405682899999,
+      "selling": 2.7926982720000004,
+      "admin": 0.8613597206999999,
+      "rd": 2.8052848181000005,
+      "finance": -0.11253807830000001,
+      "operating_profit": 5.226405542399998,
+      "parent_np": 4.6768821076,
+      "deduct_np": 4.194934248100001,
+      "consolidated_np": 4.5653254152,
+      "cfo": -2.5956917922000002,
+      "cfi": 11.3250780876,
+      "cff": -0.0779725416,
+      "capex": 0.8902017934000002,
+      "owner_cash": -3.4858935856000004,
+      "sales_cash": 21.0606277331,
+      "gross_profit": 11.040621303999998,
+      "gross_margin": 43.926989136099984,
+      "parent_margin": 18.60777069284448,
+      "rd_ratio": 11.16130264188119,
+      "selling_ratio": 11.111224928084829,
+      "cash": 18.3374281179,
+      "trading_fa": null,
+      "inventory": 26.637809851300002,
+      "receivables": 20.1412106064,
+      "contract_liab": 18.4582202584,
+      "assets": 111.14944636530001,
+      "liabilities": 52.909958770299994,
+      "parent_equity": 58.4333481421,
+      "net_cash": null,
+      "short_loan": 0.256058911,
+      "long_loan": null,
+      "debt_ratio": 47.60253919430954,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2022Q3",
+      "period_end": "2022-09-30",
+      "fy": 2022,
+      "fp": "Q3",
+      "single": true,
+      "revenue": 16.8655078348,
+      "cost": 9.289532401199999,
+      "selling": 3.4459661163,
+      "admin": 1.0624813091,
+      "rd": 3.6213016476999993,
+      "finance": -0.5991227106999999,
+      "operating_profit": 1.366402292900002,
+      "parent_np": 1.2497256206999996,
+      "deduct_np": 0.32254549369999985,
+      "consolidated_np": 1.2120294517999985,
+      "cfo": -0.8397222717000012,
+      "cfi": -13.0145436258,
+      "cff": 107.5314794425,
+      "capex": 1.9266697499999998,
+      "owner_cash": -2.7663920216999998,
+      "sales_cash": 19.658692799500002,
+      "gross_profit": 7.5759754336,
+      "gross_margin": 44.919936641147935,
+      "parent_margin": 7.409949542825727,
+      "rd_ratio": 21.471643090567767,
+      "selling_ratio": 20.43203293997263,
+      "cash": 112.193263641,
+      "trading_fa": null,
+      "inventory": 32.832458832,
+      "receivables": 18.262477381300002,
+      "contract_liab": 19.328556798599998,
+      "assets": 221.7634762549,
+      "liabilities": 54.9612993806,
+      "parent_equity": 167.03373359030002,
+      "net_cash": null,
+      "short_loan": 0.1685098074,
+      "long_loan": null,
+      "debt_ratio": 24.783747219684738,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2022Q4",
+      "period_end": "2022-12-31",
+      "fy": 2022,
+      "fp": "Q4",
+      "single": true,
+      "revenue": 33.7955283469,
+      "cost": 15.946630770900004,
+      "selling": 4.545161717600001,
+      "admin": 1.5843942253,
+      "rd": 4.383061791599999,
+      "finance": -0.1769288870000001,
+      "operating_profit": 9.083880899299997,
+      "parent_np": 7.5727922787,
+      "deduct_np": 6.078915586600002,
+      "consolidated_np": 7.706684906700001,
+      "cfo": 15.4723540405,
+      "cfi": -30.9216536056,
+      "cff": -0.267991497100013,
+      "capex": 2.0109220830999996,
+      "owner_cash": 13.4614319574,
+      "sales_cash": 45.3794193401,
+      "gross_profit": 17.848897575999995,
+      "gross_margin": 52.814376484329294,
+      "parent_margin": 22.40767536156788,
+      "rd_ratio": 12.969354248909234,
+      "selling_ratio": 13.449003285125205,
+      "cash": 100.750802711,
+      "trading_fa": null,
+      "inventory": 34.6020908564,
+      "receivables": 20.130520459,
+      "contract_liab": 23.880065477600002,
+      "assets": 242.0451837023,
+      "liabilities": 67.3100946877,
+      "parent_equity": 174.83275310259998,
+      "net_cash": null,
+      "short_loan": 0.156491243,
+      "long_loan": null,
+      "debt_ratio": 27.808896528380046,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2023Q1",
+      "period_end": "2023-03-31",
+      "fy": 2023,
+      "fp": "Q1",
+      "revenue": 22.1287046339,
+      "cost": 11.007879519200001,
+      "gross_profit": 11.120825114699997,
+      "gross_margin": 50.2552015523922,
+      "selling": 3.3435715319,
+      "admin": 1.1606057883,
+      "rd": 4.1245790329,
+      "rd_total": null,
+      "finance": -0.3440458302,
+      "operating_profit": 3.6320648137,
+      "parent_np": 3.2965918162,
+      "deduct_np": 2.7662142007,
+      "consolidated_np": 3.2552661175999997,
+      "cfo": -3.1356533056,
+      "cfi": -14.7076595423,
+      "cff": -0.1089312825,
+      "capex": 1.8191362547,
+      "owner_cash": -4.9547895603,
+      "sales_cash": 24.0033380783,
+      "cash": 82.5802500399,
+      "trading_fa": null,
+      "short_loan": 0.07208353969999999,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.1614289333,
+      "inventory": 38.470624066599996,
+      "receivables": 20.9722740301,
+      "contract_liab": 24.186728556,
+      "assets": 242.3321466996,
+      "liabilities": 64.2530635789,
+      "parent_equity": 178.17607290729998,
+      "total_equity": 178.0790831207,
+      "other_noncurrent": null,
+      "basic_eps": 0.4,
+      "selling_ratio": 15.109657737388865,
+      "rd_ratio": 18.639044178760305,
+      "rd_total_ratio": null,
+      "parent_margin": 14.897355587411095,
+      "debt_ratio": 26.514461434020735,
+      "cfo_to_np": -0.9632555964155133,
+      "sales_cash_ratio": 108.47150104542568,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null,
+      "single": true
+    },
+    {
+      "id": "2023Q2",
+      "period_end": "2023-06-30",
+      "fy": 2023,
+      "fp": "Q2",
+      "single": true,
+      "revenue": 30.584753382500004,
+      "cost": 16.027015408199993,
+      "selling": 4.896852841299999,
+      "admin": 1.3053645148000002,
+      "rd": 4.7277303694,
+      "finance": -0.8311583396,
+      "operating_profit": 6.8321370675,
+      "parent_np": 6.081177592500001,
+      "deduct_np": 5.1035963227,
+      "consolidated_np": 6.141708470800001,
+      "cfo": -1.9789435784,
+      "cfi": 8.184636537300001,
+      "cff": -1.2712614189,
+      "capex": 2.5245987378,
+      "owner_cash": -4.503542316199999,
+      "sales_cash": 27.854036685900002,
+      "gross_profit": 14.55773797430001,
+      "gross_margin": 47.59802308110048,
+      "parent_margin": 19.883036218887845,
+      "rd_ratio": 15.45780118045717,
+      "selling_ratio": 16.01076451413168,
+      "cash": 87.35795689129999,
+      "trading_fa": null,
+      "inventory": 40.7391060994,
+      "receivables": 24.8729975554,
+      "contract_liab": 22.419475473000002,
+      "assets": 245.61604059290002,
+      "liabilities": 62.7815358956,
+      "parent_equity": 182.87096360560002,
+      "net_cash": null,
+      "short_loan": 0.060063287699999995,
+      "long_loan": null,
+      "debt_ratio": 25.560845189121096,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2023Q3",
+      "period_end": "2023-09-30",
+      "fy": 2023,
+      "fp": "Q3",
+      "single": true,
+      "revenue": 21.610933853899986,
+      "cost": 11.117793183100005,
+      "selling": 4.2909126636,
+      "admin": 1.3337573237999996,
+      "rd": 4.843393540799999,
+      "finance": -0.1733243821999999,
+      "operating_profit": 1.1738914719999993,
+      "parent_np": 1.2651027922000004,
+      "deduct_np": 0.41758148699999964,
+      "consolidated_np": 1.2586723555999981,
+      "cfo": -3.3062495289999996,
+      "cfi": 5.1674598084,
+      "cff": -4.968235319,
+      "capex": 1.7676079972000007,
+      "owner_cash": -5.073857526200001,
+      "sales_cash": 22.849047041600002,
+      "gross_profit": 10.493140670799981,
+      "gross_margin": 48.55477667803954,
+      "parent_margin": 5.853994097398505,
+      "rd_ratio": 22.41177347329645,
+      "selling_ratio": 19.85528572068461,
+      "cash": 81.0260532204,
+      "trading_fa": null,
+      "inventory": 44.211958066499996,
+      "receivables": 26.1464049433,
+      "contract_liab": 23.173576597399997,
+      "assets": 242.4459725791,
+      "liabilities": 62.5561298098,
+      "parent_equity": 179.93261369099997,
+      "net_cash": null,
+      "short_loan": 0.1298312001,
+      "long_loan": null,
+      "debt_ratio": 25.802090727405485,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2023Q4",
+      "period_end": "2023-12-31",
+      "fy": 2023,
+      "fp": "Q4",
+      "single": true,
+      "revenue": 39.7832641536,
+      "cost": 22.238898974499996,
+      "selling": 3.5580111899,
+      "admin": 1.8073390945,
+      "rd": 3.5897113450000013,
+      "finance": -0.14034247760000018,
+      "operating_profit": 9.777058986700002,
+      "parent_np": 9.100050973999998,
+      "deduct_np": 8.361372402399999,
+      "consolidated_np": 9.121901120400002,
+      "cfo": 9.7459572106,
+      "cfi": -14.2928053644,
+      "cff": -0.27327937740000063,
+      "capex": 4.646907088699999,
+      "owner_cash": 5.099050121900001,
+      "sales_cash": 35.717742304899986,
+      "gross_profit": 17.544365179100005,
+      "gross_margin": 44.09986347867941,
+      "parent_margin": 22.874068198289184,
+      "rd_ratio": 9.023169469303506,
+      "selling_ratio": 8.943487332167626,
+      "cash": 75.8422866821,
+      "trading_fa": null,
+      "inventory": 38.9342019062,
+      "receivables": 32.2765725054,
+      "contract_liab": 22.803294175,
+      "assets": 253.3614032196,
+      "liabilities": 64.54724356279999,
+      "parent_equity": 188.66353649669998,
+      "net_cash": null,
+      "short_loan": 0.0918008258,
+      "long_loan": null,
+      "debt_ratio": 25.476352255143585,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2024Q1",
+      "period_end": "2024-03-31",
+      "fy": 2024,
+      "fp": "Q1",
+      "revenue": 23.5047836211,
+      "cost": 11.8538304459,
+      "gross_profit": 11.650953175200002,
+      "gross_margin": 49.568434081397214,
+      "selling": 3.5770822025999998,
+      "admin": 1.2117916632999999,
+      "rd": 4.1968185709,
+      "rd_total": null,
+      "finance": -0.40690793140000003,
+      "operating_profit": 4.0040729657,
+      "parent_np": 3.6329772056,
+      "deduct_np": 3.0019493702999998,
+      "consolidated_np": 3.6194237175999997,
+      "cfo": -6.570506569299999,
+      "cfi": -11.237929383900001,
+      "cff": -0.5296558579999999,
+      "capex": 6.3547030728,
+      "owner_cash": -12.9252096421,
+      "sales_cash": 18.480332039500002,
+      "cash": 60.6986555355,
+      "trading_fa": null,
+      "short_loan": 0.07629188769999999,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.5257814452,
+      "inventory": 42.2896472542,
+      "receivables": 36.9387223449,
+      "contract_liab": 20.2032466722,
+      "assets": 253.47749297369998,
+      "liabilities": 60.79087771,
+      "parent_equity": 192.2503017995,
+      "total_equity": 192.6866152637,
+      "other_noncurrent": null,
+      "basic_eps": 0.44,
+      "selling_ratio": 15.218528535565373,
+      "rd_ratio": 17.855167860947926,
+      "rd_total_ratio": null,
+      "parent_margin": 15.45633120544328,
+      "debt_ratio": 23.982751682141444,
+      "cfo_to_np": -1.8153460556026941,
+      "sales_cash_ratio": 78.62370629487692,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null,
+      "single": true
+    },
+    {
+      "id": "2024Q2",
+      "period_end": "2024-06-30",
+      "fy": 2024,
+      "fp": "Q2",
+      "single": true,
+      "revenue": 29.830078910600005,
+      "cost": 15.234436658799998,
+      "selling": 4.716962520900001,
+      "admin": 1.1756510917,
+      "rd": 4.0634106708,
+      "finance": -0.24655085049999992,
+      "operating_profit": 6.3985172297,
+      "parent_np": 5.869142013200001,
+      "deduct_np": 4.977394755700001,
+      "consolidated_np": 5.8262295448,
+      "cfo": 0.3245823875999996,
+      "cfi": 11.510915805800002,
+      "cff": -0.6111608476000001,
+      "capex": 3.4178863146000005,
+      "owner_cash": -3.0933039269999973,
+      "sales_cash": 24.932054355099996,
+      "gross_profit": 14.595642251800006,
+      "gross_margin": 48.929278046976606,
+      "parent_margin": 19.675248029982328,
+      "rd_ratio": 13.621856928296902,
+      "selling_ratio": 15.812772520772134,
+      "cash": 75.9333922953,
+      "trading_fa": null,
+      "inventory": 45.1258691568,
+      "receivables": 46.147945204799996,
+      "contract_liab": 21.682256275700002,
+      "assets": 267.045212721,
+      "liabilities": 70.8186033918,
+      "parent_equity": 195.8782843584,
+      "net_cash": null,
+      "short_loan": 0.060060821900000005,
+      "long_loan": null,
+      "debt_ratio": 26.519330816759084,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2024Q3",
+      "period_end": "2024-09-30",
+      "fy": 2024,
+      "fp": "Q3",
+      "single": true,
+      "revenue": 16.20796921379999,
+      "cost": 9.409835685199997,
+      "selling": 4.2408654084999995,
+      "admin": 1.7299521502999995,
+      "rd": 4.915759505000002,
+      "finance": 0.044363506399999975,
+      "operating_profit": -3.2306938243000003,
+      "parent_np": -2.7904883822000013,
+      "deduct_np": -3.3383804364000005,
+      "consolidated_np": -2.861758163400001,
+      "cfo": -8.8022643851,
+      "cfi": -9.134281575900001,
+      "cff": -2.1588837267,
+      "capex": 5.287623760499999,
+      "owner_cash": -14.089888145600003,
+      "sales_cash": 22.945239911700007,
+      "gross_profit": 6.798133528599994,
+      "gross_margin": 41.94315425285879,
+      "parent_margin": -17.216767538181703,
+      "rd_ratio": 30.329274692936636,
+      "selling_ratio": 26.165310117255093,
+      "cash": 62.705534908000004,
+      "trading_fa": null,
+      "inventory": 54.8247783921,
+      "receivables": 41.5867539949,
+      "contract_liab": 22.5052550872,
+      "assets": 260.2967561035,
+      "liabilities": 67.9429880024,
+      "parent_equity": 192.2512639064,
+      "net_cash": null,
+      "short_loan": null,
+      "long_loan": null,
+      "debt_ratio": 26.1021262882678,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2024Q4",
+      "period_end": "2024-12-31",
+      "fy": 2024,
+      "fp": "Q4",
+      "single": true,
+      "revenue": 33.4582121242,
+      "cost": 16.5035144545,
+      "selling": 5.6969604208,
+      "admin": 1.4422560866000014,
+      "rd": 4.438677956799998,
+      "finance": -0.5138065112,
+      "operating_profit": 6.4916627214,
+      "parent_np": 5.9070636761,
+      "deduct_np": 5.4622707986000005,
+      "consolidated_np": 5.835344905600001,
+      "cfo": 8.8579460343,
+      "cfi": -3.581781973,
+      "cff": 5.289428665400001,
+      "capex": 4.3971150251000015,
+      "owner_cash": 4.4608310092,
+      "sales_cash": 39.0088559444,
+      "gross_profit": 16.954697669700003,
+      "gross_margin": 50.674248841398295,
+      "parent_margin": 17.655048793917704,
+      "rd_ratio": 13.266333360321859,
+      "selling_ratio": 17.027091584129934,
+      "cash": 83.9999706338,
+      "trading_fa": 17.0598663659,
+      "inventory": 55.283824081599995,
+      "receivables": 43.588082211499994,
+      "contract_liab": 21.3930495007,
+      "assets": 280.3568887248,
+      "liabilities": 81.2944779981,
+      "parent_equity": 199.0316541753,
+      "net_cash": 94.9399516237,
+      "short_loan": 5.5748936889,
+      "long_loan": 0.0,
+      "debt_ratio": 28.996782767802486,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2025Q1",
+      "period_end": "2025-03-31",
+      "fy": 2025,
+      "fp": "Q1",
+      "revenue": 24.779489274899998,
+      "cost": 12.4045570769,
+      "gross_profit": 12.374932197999998,
+      "gross_margin": 49.94022298326784,
+      "selling": 3.8410619052999997,
+      "admin": 1.3182063348,
+      "rd": 3.7887205195,
+      "rd_total": null,
+      "finance": -0.1693725448,
+      "operating_profit": 3.9876356424,
+      "parent_np": 3.7008221675999997,
+      "deduct_np": 3.7850231492,
+      "consolidated_np": 3.6552520526,
+      "cfo": -3.5347421965,
+      "cfi": 0.42049490759999997,
+      "cff": -0.0910218239,
+      "capex": 6.7258819268,
+      "owner_cash": -10.2606241233,
+      "sales_cash": 26.5211070519,
+      "cash": 71.8552506964,
+      "trading_fa": null,
+      "short_loan": 5.5909411649,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.3114844905,
+      "inventory": 61.3798639211,
+      "receivables": 49.0713134358,
+      "contract_liab": 26.6869810121,
+      "assets": 288.4601851729,
+      "liabilities": 85.6321096039,
+      "parent_equity": 202.84291823430002,
+      "total_equity": 202.82807556900002,
+      "other_noncurrent": null,
+      "basic_eps": 0.45,
+      "selling_ratio": 15.500972851731632,
+      "rd_ratio": 15.28974418103817,
+      "rd_total_ratio": null,
+      "parent_margin": 14.935021971371665,
+      "debt_ratio": 29.68593726464296,
+      "cfo_to_np": -0.9670310407146121,
+      "sales_cash_ratio": 107.0284651861818,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null,
+      "single": true
+    },
+    {
+      "id": "2025Q2",
+      "period_end": "2025-06-30",
+      "fy": 2025,
+      "fp": "Q2",
+      "single": true,
+      "revenue": 35.3795247467,
+      "cost": 18.9220859407,
+      "selling": 5.541986877399999,
+      "admin": 1.2536185079,
+      "rd": 3.8758687205999998,
+      "finance": -0.3267930857,
+      "operating_profit": 6.781667345,
+      "parent_np": 6.2793584736,
+      "deduct_np": 5.871101661199999,
+      "consolidated_np": 6.2237052704,
+      "cfo": 4.0223401942,
+      "cfi": 4.4105120038,
+      "cff": -5.1265111462999995,
+      "capex": 4.0479262538,
+      "owner_cash": -0.025586059600000155,
+      "sales_cash": 35.267269752199994,
+      "gross_profit": 16.457438806,
+      "gross_margin": 46.5168453330766,
+      "parent_margin": 17.74856649024293,
+      "rd_ratio": 10.955118103901377,
+      "selling_ratio": 15.66439039833887,
+      "cash": 65.6579607482,
+      "trading_fa": null,
+      "inventory": 59.622813073900005,
+      "receivables": 50.800807311599996,
+      "contract_liab": 24.632445412800003,
+      "assets": 286.7905928945,
+      "liabilities": 78.9226751076,
+      "parent_equity": 207.93840448630002,
+      "net_cash": null,
+      "short_loan": 0.7628723684000001,
+      "long_loan": null,
+      "debt_ratio": 27.519269133291562,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2025Q3",
+      "period_end": "2025-09-30",
+      "fy": 2025,
+      "fp": "Q3",
+      "single": true,
+      "revenue": 28.43014990569999,
+      "cost": 15.611127427399996,
+      "selling": 5.8434420662000015,
+      "admin": 1.9008224515999999,
+      "rd": 4.8383790717,
+      "finance": 0.05793218509999998,
+      "operating_profit": 1.0419593828,
+      "parent_np": 1.2221626588000003,
+      "deduct_np": 0.8761405262000004,
+      "consolidated_np": 1.1441047112000007,
+      "cfo": 0.5845346468000001,
+      "cfi": -20.5403567697,
+      "cff": 5.107353810699999,
+      "capex": 5.399083115900002,
+      "owner_cash": -4.8145484691,
+      "sales_cash": 34.67561533680001,
+      "gross_profit": 12.819022478299996,
+      "gross_margin": 45.08953530255532,
+      "parent_margin": 4.298825939552882,
+      "rd_ratio": 17.01847893081263,
+      "selling_ratio": 20.553680109257684,
+      "cash": 49.738672104799996,
+      "trading_fa": null,
+      "inventory": 62.491741466499995,
+      "receivables": 52.1047859303,
+      "contract_liab": 25.7318219082,
+      "assets": 297.57060578889997,
+      "liabilities": 89.51717184450001,
+      "parent_equity": 208.08504583090001,
+      "net_cash": null,
+      "short_loan": 6.4448999338999995,
+      "long_loan": null,
+      "debt_ratio": 30.082666131346496,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2025Q4",
+      "period_end": "2025-12-31",
+      "fy": 2025,
+      "fp": "Q4",
+      "single": true,
+      "revenue": 49.41335271220002,
+      "cost": 26.188054024600007,
+      "selling": 7.3875853828999976,
+      "admin": 1.7963953446999996,
+      "rd": 5.9164646316999985,
+      "finance": 0.1319730596,
+      "operating_profit": 8.191823905999998,
+      "parent_np": 7.490664756500001,
+      "deduct_np": 7.166166475500001,
+      "consolidated_np": 7.4174124029,
+      "cfo": 25.718055850399995,
+      "cfi": -17.8652180957,
+      "cff": 1.6393725237999999,
+      "capex": 4.758928355599998,
+      "owner_cash": 20.959127494799997,
+      "sales_cash": 57.1852270319,
+      "gross_profit": 23.225298687600016,
+      "gross_margin": 47.00207011427045,
+      "parent_margin": 15.159191484391174,
+      "rd_ratio": 11.973412664709228,
+      "selling_ratio": 14.950585170627416,
+      "cash": 55.0293710896,
+      "trading_fa": 49.2654240975,
+      "inventory": 57.2895400061,
+      "receivables": 55.9024867201,
+      "contract_liab": 29.7515405673,
+      "assets": 327.84579366009996,
+      "liabilities": 112.2319876008,
+      "parent_equity": 215.71867029939997,
+      "net_cash": 94.26004429289999,
+      "short_loan": 9.447212332100001,
+      "long_loan": 0.0,
+      "debt_ratio": 34.23316381394801,
+      "other_noncurrent": 5.5618021223000005
+    },
+    {
+      "id": "2026Q1",
+      "period_end": "2026-03-31",
+      "fy": 2026,
+      "fp": "Q1",
+      "revenue": 29.0756649456,
+      "cost": 15.3631652102,
+      "gross_profit": 13.7124997354,
+      "gross_margin": 47.161431255504624,
+      "selling": 4.4817048757,
+      "admin": 1.3842282587,
+      "rd": 3.7795027605000002,
+      "rd_total": null,
+      "finance": 0.41984019729999994,
+      "operating_profit": 4.8597613271,
+      "parent_np": 3.9886928277999996,
+      "deduct_np": 3.718616388,
+      "consolidated_np": 3.9244348372,
+      "cfo": -9.5909948197,
+      "cfi": 22.0467518852,
+      "cff": 3.5468079163999997,
+      "capex": 8.9014712388,
+      "owner_cash": -18.4924660585,
+      "sales_cash": 28.2452940295,
+      "cash": 70.4547594516,
+      "trading_fa": null,
+      "short_loan": 13.1950125251,
+      "long_loan": null,
+      "bonds": null,
+      "current_portion": 0.6482813832,
+      "inventory": 66.2377782812,
+      "receivables": 57.247643872299996,
+      "contract_liab": 26.221649482199997,
+      "assets": 332.3236922743,
+      "liabilities": 112.87390987709999,
+      "parent_equity": 219.6189046279,
+      "total_equity": 219.4497823972,
+      "other_noncurrent": null,
+      "basic_eps": 0.48,
+      "selling_ratio": 15.413937683231605,
+      "rd_ratio": 12.998852365273075,
+      "rd_total_ratio": null,
+      "parent_margin": 13.718320235367845,
+      "debt_ratio": 33.965050491775905,
+      "cfo_to_np": -2.443917460110758,
+      "sales_cash_ratio": 97.14410343614287,
+      "net_cash": null,
+      "receivable_days": null,
+      "inventory_days": null,
+      "single": true
+    },
+    {
+      "id": "2026Q2",
+      "period_end": "2026-06-30",
+      "fy": 2026,
+      "fp": "Q2",
+      "single": true,
+      "revenue": 41.44012603530001,
+      "cost": 21.8829360238,
+      "selling": 5.971569923599999,
+      "admin": 1.7269939424000003,
+      "rd": 6.326980497399999,
+      "finance": 0.5441397867000002,
+      "operating_profit": 5.6617969455,
+      "parent_np": 4.9812666936,
+      "deduct_np": 4.5486835173,
+      "consolidated_np": 4.965855509800001,
+      "cfo": 7.170793804800001,
+      "cfi": -9.531916445299998,
+      "cff": -0.9484513704999995,
+      "capex": 5.547057819200001,
+      "owner_cash": 1.6237359855999998,
+      "sales_cash": 44.52420203829999,
+      "gross_profit": 19.557190011500012,
+      "gross_margin": 47.19384780548345,
+      "parent_margin": 12.020394651688076,
+      "rd_ratio": 15.267763645338523,
+      "selling_ratio": 14.410115255231673,
+      "cash": 72.32226619149999,
+      "trading_fa": null,
+      "inventory": 72.3810581788,
+      "receivables": 58.6660150912,
+      "contract_liab": 26.5354422292,
+      "assets": 344.35499315370004,
+      "liabilities": 124.1449787228,
+      "parent_equity": 220.27754784540002,
+      "net_cash": null,
+      "short_loan": 15.2460787456,
+      "long_loan": null,
+      "debt_ratio": 36.051453061808495,
+      "other_noncurrent": null
+    },
+    {
+      "id": "2026Q3",
+      "period_end": "2026-09-30",
+      "fy": 2026,
+      "fp": "Q3",
+      "single": true,
+      "revenue": 35.28647436969999,
+      "cost": 19.670720166699994,
+      "selling": 6.944068633799999,
+      "admin": 1.8383922879999997,
+      "rd": 6.7713532474,
+      "finance": 0.1955899688,
+      "operating_profit": 0.9106639715,
+      "parent_np": 1.3810868857000003,
+      "deduct_np": 1.1605669546000001,
+      "consolidated_np": 1.2787966666,
+      "cfo": -0.7423494945,
+      "cfi": -48.140853086099995,
+      "cff": 14.261015350199997,
+      "capex": 4.757914481200002,
+      "owner_cash": -5.500263975700001,
+      "sales_cash": 45.0625963936,
+      "gross_profit": 15.615754202999995,
+      "gross_margin": 44.25422058149575,
+      "parent_margin": 3.913927107679312,
+      "rd_ratio": 19.18965657054837,
+      "selling_ratio": 19.679122830595894,
+      "cash": 31.3751117068,
+      "trading_fa": 29.7210590933,
+      "inventory": 81.9279584776,
+      "receivables": 59.661760781000005,
+      "contract_liab": 31.9321626304,
+      "assets": 368.451070515,
+      "liabilities": 147.8099586216,
+      "parent_equity": 220.810935527,
+      "net_cash": 29.562101533200003,
+      "short_loan": 17.2790506577,
+      "long_loan": 13.705514493399999,
+      "debt_ratio": 40.11657732870734,
+      "other_noncurrent": 43.1277710313
+    }
+  ],
+  "segments": {
+    "product": [
+      {
+        "period": "2019",
+        "equipment": 26.1,
+        "service": 1.65,
+        "software": 1.6,
+        "other": 0.45,
+        "equipment_gm": 43.2,
+        "service_gm": 31.7
+      },
+      {
+        "period": "2020",
+        "equipment": 52.51,
+        "service": 2.84,
+        "software": 1.62,
+        "other": 0.65,
+        "equipment_gm": 49.0,
+        "service_gm": 51.4
+      },
+      {
+        "period": "2021",
+        "equipment": 66.24,
+        "service": 4.39,
+        "software": 0.84,
+        "other": 1.06,
+        "equipment_gm": 49.9,
+        "service_gm": 48.2
+      },
+      {
+        "period": "2022",
+        "equipment": 81.97,
+        "service": 7.49,
+        "software": 0.78,
+        "other": 2.14,
+        "equipment_gm": 48.5,
+        "service_gm": 55.8
+      },
+      {
+        "period": "2023",
+        "equipment": 99.27,
+        "service": 10.69,
+        "software": 1.74,
+        "other": 2.4,
+        "equipment_gm": 47.8,
+        "service_gm": 61.7
+      },
+      {
+        "period": "2024",
+        "equipment": 84.45,
+        "service": 13.56,
+        "software": 0.83,
+        "other": 4.16,
+        "equipment_gm": 47.05,
+        "service_gm": 63.43
+      },
+      {
+        "period": "2025",
+        "equipment": 113.8984653958,
+        "service": 17.0798319616,
+        "software": 0.5450148518,
+        "other": 6.48,
+        "equipment_gm": 46.56,
+        "service_gm": 61.86
+      },
+      {
+        "period": "2026H1",
+        "equipment": 58.51,
+        "service": 9.8,
+        "software": 0.13,
+        "other": 2.08,
+        "equipment_gm": null,
+        "service_gm": null
+      }
+    ],
+    "region": [
+      {
+        "period": "2019",
+        "domestic": 28.36,
+        "overseas": 0.99,
+        "domestic_gm": null,
+        "overseas_gm": null
+      },
+      {
+        "period": "2020",
+        "domestic": 54.56,
+        "overseas": 2.4,
+        "domestic_gm": null,
+        "overseas_gm": null
+      },
+      {
+        "period": "2021",
+        "domestic": 66.36,
+        "overseas": 5.11,
+        "domestic_gm": null,
+        "overseas_gm": null
+      },
+      {
+        "period": "2022",
+        "domestic": 79.46,
+        "overseas": 10.78,
+        "domestic_gm": 50.2,
+        "overseas_gm": 39.4
+      },
+      {
+        "period": "2023",
+        "domestic": 95.12,
+        "overseas": 16.59,
+        "domestic_gm": 50.1,
+        "overseas_gm": 42.6
+      },
+      {
+        "period": "2024",
+        "domestic": 76.64,
+        "overseas": 22.2,
+        "domestic_gm": 50.1,
+        "overseas_gm": 47.0
+      },
+      {
+        "period": "2025",
+        "domestic": 97.5981104099,
+        "overseas": 33.9252017993,
+        "domestic_gm": 49.3,
+        "overseas_gm": 46.64
+      },
+      {
+        "period": "2026H1",
+        "domestic": 52.87,
+        "overseas": 17.65,
+        "domestic_gm": null,
+        "overseas_gm": null
+      }
+    ],
+    "modality": [
+      {
+        "year": 2024,
+        "CT": 30.481627,
+        "MR": 31.922751,
+        "MI": 12.990962,
+        "XR": 5.868893,
+        "RT": 3.185179
+      },
+      {
+        "year": 2025,
+        "CT": 35.45309,
+        "MR": 45.47686,
+        "MI": 19.078687,
+        "XR": 7.980733,
+        "RT": 5.909095
+      }
+    ],
+    "early_modality": [
+      {
+        "year": 2019,
+        "CT": 10.17,
+        "MR": 9.1,
+        "MI": 3.1,
+        "XR": 3.63,
+        "RT": 0.09
+      },
+      {
+        "year": 2020,
+        "CT": 25.72,
+        "MR": 12.32,
+        "MI": 5.76,
+        "XR": 8.24,
+        "RT": 0.47
+      },
+      {
+        "year": 2021,
+        "CT": 34.21,
+        "MR": 15.29,
+        "MI": 10.4,
+        "XR": 4.94,
+        "RT": 1.4
+      }
+    ],
+    "channel": {
+      "year": 2025,
+      "direct": 47.465930134,
+      "dealer": 84.0573820752,
+      "direct_gm": 50.81,
+      "dealer_gm": 47.38,
+      "dealer_share_of_main": 63.91,
+      "top5_share": 8.75
+    },
+    "volume": [
+      {
+        "name": "CT",
+        "produced": 1364,
+        "sold": 1501,
+        "stock": 141,
+        "sold_yoy": 7.37
+      },
+      {
+        "name": "MR",
+        "produced": 722,
+        "sold": 664,
+        "stock": 149,
+        "sold_yoy": 13.5
+      },
+      {
+        "name": "XR",
+        "produced": 1124,
+        "sold": 1170,
+        "stock": 153,
+        "sold_yoy": 13.15
+      },
+      {
+        "name": "MI",
+        "produced": 177,
+        "sold": 175,
+        "stock": 65,
+        "sold_yoy": 31.58
+      },
+      {
+        "name": "RT",
+        "produced": 59,
+        "sold": 51,
+        "stock": 10,
+        "sold_yoy": 50.0
+      }
+    ]
+  },
+  "dividends": [
+    {
+      "announce": "2023-06-27",
+      "kind": "2022 年度",
+      "per_10": 2.01,
+      "register": "2023-06-30"
+    },
+    {
+      "announce": "2024-07-12",
+      "kind": "2023 年度",
+      "per_10": 2.5,
+      "register": "2024-07-17"
+    },
+    {
+      "announce": "2024-09-27",
+      "kind": "2024 中期",
+      "per_10": 1.2,
+      "register": "2024-10-09"
+    },
+    {
+      "announce": "2025-07-19",
+      "kind": "2024 年度",
+      "per_10": 0.8,
+      "register": "2025-07-24"
+    },
+    {
+      "announce": "2025-10-10",
+      "kind": "2025 中期",
+      "per_10": 1.3,
+      "register": "2025-10-16"
+    },
+    {
+      "announce": "2026-07-14",
+      "kind": "2025 年度预案",
+      "per_10": 1.8,
+      "register": "2026-07-17",
+      "cash_yuan": 147604296.96,
+      "note": "以 2026-03-31 总股本扣减回购专户 4,134,116 股为基数"
+    },
+    {
+      "announce": "2026-09-03",
+      "kind": "2026 中期",
+      "per_10": 1.3,
+      "register": "2026-09-08"
+    }
+  ],
+  "prices": [
+    {
+      "date": "2025-01-02",
+      "close": 126.1
+    },
+    {
+      "date": "2025-01-03",
+      "close": 126.84
+    },
+    {
+      "date": "2025-01-06",
+      "close": 124.79
+    },
+    {
+      "date": "2025-01-07",
+      "close": 120.53
+    },
+    {
+      "date": "2025-01-08",
+      "close": 119.11
+    },
+    {
+      "date": "2025-01-09",
+      "close": 117.5
+    },
+    {
+      "date": "2025-01-10",
+      "close": 119.06
+    },
+    {
+      "date": "2025-01-13",
+      "close": 123.6
+    },
+    {
+      "date": "2025-01-14",
+      "close": 125.83
+    },
+    {
+      "date": "2025-01-15",
+      "close": 123.0
+    },
+    {
+      "date": "2025-01-16",
+      "close": 124.62
+    },
+    {
+      "date": "2025-01-17",
+      "close": 122.4
+    },
+    {
+      "date": "2025-01-20",
+      "close": 122.2
+    },
+    {
+      "date": "2025-01-21",
+      "close": 121.5
+    },
+    {
+      "date": "2025-01-22",
+      "close": 122.32
+    },
+    {
+      "date": "2025-01-23",
+      "close": 124.02
+    },
+    {
+      "date": "2025-01-24",
+      "close": 121.94
+    },
+    {
+      "date": "2025-01-27",
+      "close": 124.39
+    },
+    {
+      "date": "2025-02-05",
+      "close": 116.78
+    },
+    {
+      "date": "2025-02-06",
+      "close": 119.02
+    },
+    {
+      "date": "2025-02-07",
+      "close": 120.0
+    },
+    {
+      "date": "2025-02-10",
+      "close": 127.9
+    },
+    {
+      "date": "2025-02-11",
+      "close": 130.48
+    },
+    {
+      "date": "2025-02-12",
+      "close": 130.25
+    },
+    {
+      "date": "2025-02-13",
+      "close": 126.93
+    },
+    {
+      "date": "2025-02-14",
+      "close": 135.19
+    },
+    {
+      "date": "2025-02-17",
+      "close": 134.9
+    },
+    {
+      "date": "2025-02-18",
+      "close": 131.6
+    },
+    {
+      "date": "2025-02-19",
+      "close": 130.26
+    },
+    {
+      "date": "2025-02-20",
+      "close": 141.76
+    },
+    {
+      "date": "2025-02-21",
+      "close": 140.52
+    },
+    {
+      "date": "2025-02-24",
+      "close": 139.55
+    },
+    {
+      "date": "2025-02-25",
+      "close": 140.4
+    },
+    {
+      "date": "2025-02-26",
+      "close": 138.0
+    },
+    {
+      "date": "2025-02-27",
+      "close": 139.3
+    },
+    {
+      "date": "2025-02-28",
+      "close": 134.95
+    },
+    {
+      "date": "2025-03-03",
+      "close": 134.79
+    },
+    {
+      "date": "2025-03-04",
+      "close": 136.5
+    },
+    {
+      "date": "2025-03-05",
+      "close": 134.29
+    },
+    {
+      "date": "2025-03-06",
+      "close": 135.12
+    },
+    {
+      "date": "2025-03-07",
+      "close": 131.72
+    },
+    {
+      "date": "2025-03-10",
+      "close": 135.8
+    },
+    {
+      "date": "2025-03-11",
+      "close": 132.66
+    },
+    {
+      "date": "2025-03-12",
+      "close": 130.14
+    },
+    {
+      "date": "2025-03-13",
+      "close": 129.98
+    },
+    {
+      "date": "2025-03-14",
+      "close": 130.85
+    },
+    {
+      "date": "2025-03-17",
+      "close": 126.54
+    },
+    {
+      "date": "2025-03-18",
+      "close": 127.5
+    },
+    {
+      "date": "2025-03-19",
+      "close": 129.07
+    },
+    {
+      "date": "2025-03-20",
+      "close": 127.85
+    },
+    {
+      "date": "2025-03-21",
+      "close": 127.51
+    },
+    {
+      "date": "2025-03-24",
+      "close": 123.0
+    },
+    {
+      "date": "2025-03-25",
+      "close": 124.2
+    },
+    {
+      "date": "2025-03-26",
+      "close": 124.47
+    },
+    {
+      "date": "2025-03-27",
+      "close": 123.3
+    },
+    {
+      "date": "2025-03-28",
+      "close": 122.3
+    },
+    {
+      "date": "2025-03-31",
+      "close": 121.99
+    },
+    {
+      "date": "2025-04-01",
+      "close": 127.18
+    },
+    {
+      "date": "2025-04-02",
+      "close": 124.49
+    },
+    {
+      "date": "2025-04-03",
+      "close": 124.5
+    },
+    {
+      "date": "2025-04-07",
+      "close": 126.0
+    },
+    {
+      "date": "2025-04-08",
+      "close": 131.6
+    },
+    {
+      "date": "2025-04-09",
+      "close": 135.05
+    },
+    {
+      "date": "2025-04-10",
+      "close": 135.07
+    },
+    {
+      "date": "2025-04-11",
+      "close": 132.2
+    },
+    {
+      "date": "2025-04-14",
+      "close": 130.9
+    },
+    {
+      "date": "2025-04-15",
+      "close": 130.9
+    },
+    {
+      "date": "2025-04-16",
+      "close": 132.99
+    },
+    {
+      "date": "2025-04-17",
+      "close": 130.89
+    },
+    {
+      "date": "2025-04-18",
+      "close": 129.92
+    },
+    {
+      "date": "2025-04-21",
+      "close": 128.9
+    },
+    {
+      "date": "2025-04-22",
+      "close": 125.56
+    },
+    {
+      "date": "2025-04-23",
+      "close": 127.1
+    },
+    {
+      "date": "2025-04-24",
+      "close": 126.1
+    },
+    {
+      "date": "2025-04-25",
+      "close": 127.42
+    },
+    {
+      "date": "2025-04-28",
+      "close": 124.69
+    },
+    {
+      "date": "2025-04-29",
+      "close": 129.16
+    },
+    {
+      "date": "2025-04-30",
+      "close": 132.9
+    },
+    {
+      "date": "2025-05-06",
+      "close": 134.25
+    },
+    {
+      "date": "2025-05-07",
+      "close": 135.78
+    },
+    {
+      "date": "2025-05-08",
+      "close": 135.2
+    },
+    {
+      "date": "2025-05-09",
+      "close": 136.68
+    },
+    {
+      "date": "2025-05-12",
+      "close": 139.9
+    },
+    {
+      "date": "2025-05-13",
+      "close": 138.78
+    },
+    {
+      "date": "2025-05-14",
+      "close": 138.35
+    },
+    {
+      "date": "2025-05-15",
+      "close": 137.6
+    },
+    {
+      "date": "2025-05-16",
+      "close": 137.83
+    },
+    {
+      "date": "2025-05-19",
+      "close": 138.23
+    },
+    {
+      "date": "2025-05-20",
+      "close": 138.03
+    },
+    {
+      "date": "2025-05-21",
+      "close": 139.06
+    },
+    {
+      "date": "2025-05-22",
+      "close": 136.99
+    },
+    {
+      "date": "2025-05-23",
+      "close": 138.0
+    },
+    {
+      "date": "2025-05-26",
+      "close": 138.68
+    },
+    {
+      "date": "2025-05-27",
+      "close": 137.65
+    },
+    {
+      "date": "2025-05-28",
+      "close": 137.74
+    },
+    {
+      "date": "2025-05-29",
+      "close": 138.25
+    },
+    {
+      "date": "2025-05-30",
+      "close": 137.43
+    },
+    {
+      "date": "2025-06-03",
+      "close": 142.02
+    },
+    {
+      "date": "2025-06-04",
+      "close": 137.98
+    },
+    {
+      "date": "2025-06-05",
+      "close": 137.45
+    },
+    {
+      "date": "2025-06-06",
+      "close": 134.16
+    },
+    {
+      "date": "2025-06-09",
+      "close": 134.51
+    },
+    {
+      "date": "2025-06-10",
+      "close": 131.77
+    },
+    {
+      "date": "2025-06-11",
+      "close": 132.18
+    },
+    {
+      "date": "2025-06-12",
+      "close": 132.13
+    },
+    {
+      "date": "2025-06-13",
+      "close": 129.5
+    },
+    {
+      "date": "2025-06-16",
+      "close": 126.9
+    },
+    {
+      "date": "2025-06-17",
+      "close": 126.24
+    },
+    {
+      "date": "2025-06-18",
+      "close": 126.93
+    },
+    {
+      "date": "2025-06-19",
+      "close": 127.12
+    },
+    {
+      "date": "2025-06-20",
+      "close": 128.46
+    },
+    {
+      "date": "2025-06-23",
+      "close": 128.1
+    },
+    {
+      "date": "2025-06-24",
+      "close": 127.48
+    },
+    {
+      "date": "2025-06-25",
+      "close": 128.88
+    },
+    {
+      "date": "2025-06-26",
+      "close": 129.08
+    },
+    {
+      "date": "2025-06-27",
+      "close": 128.2
+    },
+    {
+      "date": "2025-06-30",
+      "close": 127.74
+    },
+    {
+      "date": "2025-07-01",
+      "close": 128.05
+    },
+    {
+      "date": "2025-07-02",
+      "close": 126.15
+    },
+    {
+      "date": "2025-07-03",
+      "close": 126.38
+    },
+    {
+      "date": "2025-07-04",
+      "close": 126.42
+    },
+    {
+      "date": "2025-07-07",
+      "close": 129.71
+    },
+    {
+      "date": "2025-07-08",
+      "close": 127.9
+    },
+    {
+      "date": "2025-07-09",
+      "close": 126.8
+    },
+    {
+      "date": "2025-07-10",
+      "close": 125.85
+    },
+    {
+      "date": "2025-07-11",
+      "close": 125.5
+    },
+    {
+      "date": "2025-07-14",
+      "close": 124.84
+    },
+    {
+      "date": "2025-07-15",
+      "close": 124.1
+    },
+    {
+      "date": "2025-07-16",
+      "close": 125.3
+    },
+    {
+      "date": "2025-07-17",
+      "close": 126.64
+    },
+    {
+      "date": "2025-07-18",
+      "close": 127.9
+    },
+    {
+      "date": "2025-07-21",
+      "close": 129.5
+    },
+    {
+      "date": "2025-07-22",
+      "close": 133.6
+    },
+    {
+      "date": "2025-07-23",
+      "close": 133.47
+    },
+    {
+      "date": "2025-07-24",
+      "close": 137.25
+    },
+    {
+      "date": "2025-07-25",
+      "close": 137.09
+    },
+    {
+      "date": "2025-07-28",
+      "close": 137.7
+    },
+    {
+      "date": "2025-07-29",
+      "close": 137.32
+    },
+    {
+      "date": "2025-07-30",
+      "close": 137.01
+    },
+    {
+      "date": "2025-07-31",
+      "close": 133.3
+    },
+    {
+      "date": "2025-08-01",
+      "close": 133.31
+    },
+    {
+      "date": "2025-08-04",
+      "close": 131.29
+    },
+    {
+      "date": "2025-08-05",
+      "close": 128.55
+    },
+    {
+      "date": "2025-08-06",
+      "close": 129.15
+    },
+    {
+      "date": "2025-08-07",
+      "close": 132.16
+    },
+    {
+      "date": "2025-08-08",
+      "close": 130.7
+    },
+    {
+      "date": "2025-08-11",
+      "close": 130.68
+    },
+    {
+      "date": "2025-08-12",
+      "close": 131.17
+    },
+    {
+      "date": "2025-08-13",
+      "close": 131.04
+    },
+    {
+      "date": "2025-08-14",
+      "close": 127.92
+    },
+    {
+      "date": "2025-08-15",
+      "close": 127.96
+    },
+    {
+      "date": "2025-08-18",
+      "close": 129.66
+    },
+    {
+      "date": "2025-08-19",
+      "close": 129.55
+    },
+    {
+      "date": "2025-08-20",
+      "close": 130.03
+    },
+    {
+      "date": "2025-08-21",
+      "close": 133.8
+    },
+    {
+      "date": "2025-08-22",
+      "close": 135.38
+    },
+    {
+      "date": "2025-08-25",
+      "close": 135.85
+    },
+    {
+      "date": "2025-08-26",
+      "close": 136.5
+    },
+    {
+      "date": "2025-08-27",
+      "close": 135.6
+    },
+    {
+      "date": "2025-08-28",
+      "close": 136.26
+    },
+    {
+      "date": "2025-08-29",
+      "close": 141.8
+    },
+    {
+      "date": "2025-09-01",
+      "close": 152.1
+    },
+    {
+      "date": "2025-09-02",
+      "close": 150.56
+    },
+    {
+      "date": "2025-09-03",
+      "close": 148.84
+    },
+    {
+      "date": "2025-09-04",
+      "close": 141.2
+    },
+    {
+      "date": "2025-09-05",
+      "close": 142.64
+    },
+    {
+      "date": "2025-09-08",
+      "close": 158.3
+    },
+    {
+      "date": "2025-09-09",
+      "close": 153.61
+    },
+    {
+      "date": "2025-09-10",
+      "close": 152.29
+    },
+    {
+      "date": "2025-09-11",
+      "close": 154.99
+    },
+    {
+      "date": "2025-09-12",
+      "close": 151.1
+    },
+    {
+      "date": "2025-09-15",
+      "close": 152.0
+    },
+    {
+      "date": "2025-09-16",
+      "close": 152.98
+    },
+    {
+      "date": "2025-09-17",
+      "close": 151.6
+    },
+    {
+      "date": "2025-09-18",
+      "close": 150.0
+    },
+    {
+      "date": "2025-09-19",
+      "close": 147.9
+    },
+    {
+      "date": "2025-09-22",
+      "close": 145.93
+    },
+    {
+      "date": "2025-09-23",
+      "close": 143.89
+    },
+    {
+      "date": "2025-09-24",
+      "close": 147.23
+    },
+    {
+      "date": "2025-09-25",
+      "close": 148.75
+    },
+    {
+      "date": "2025-09-26",
+      "close": 144.32
+    },
+    {
+      "date": "2025-09-29",
+      "close": 147.9
+    },
+    {
+      "date": "2025-09-30",
+      "close": 151.7
+    },
+    {
+      "date": "2025-10-09",
+      "close": 157.55
+    },
+    {
+      "date": "2025-10-10",
+      "close": 156.4
+    },
+    {
+      "date": "2025-10-13",
+      "close": 153.03
+    },
+    {
+      "date": "2025-10-14",
+      "close": 147.8
+    },
+    {
+      "date": "2025-10-15",
+      "close": 148.36
+    },
+    {
+      "date": "2025-10-16",
+      "close": 147.66
+    },
+    {
+      "date": "2025-10-17",
+      "close": 143.89
+    },
+    {
+      "date": "2025-10-20",
+      "close": 141.05
+    },
+    {
+      "date": "2025-10-21",
+      "close": 143.03
+    },
+    {
+      "date": "2025-10-22",
+      "close": 140.0
+    },
+    {
+      "date": "2025-10-23",
+      "close": 140.0
+    },
+    {
+      "date": "2025-10-24",
+      "close": 142.16
+    },
+    {
+      "date": "2025-10-27",
+      "close": 143.83
+    },
+    {
+      "date": "2025-10-28",
+      "close": 144.81
+    },
+    {
+      "date": "2025-10-29",
+      "close": 146.56
+    },
+    {
+      "date": "2025-10-30",
+      "close": 141.03
+    },
+    {
+      "date": "2025-10-31",
+      "close": 139.92
+    },
+    {
+      "date": "2025-11-03",
+      "close": 137.69
+    },
+    {
+      "date": "2025-11-04",
+      "close": 137.0
+    },
+    {
+      "date": "2025-11-05",
+      "close": 138.98
+    },
+    {
+      "date": "2025-11-06",
+      "close": 137.8
+    },
+    {
+      "date": "2025-11-07",
+      "close": 137.66
+    },
+    {
+      "date": "2025-11-10",
+      "close": 141.77
+    },
+    {
+      "date": "2025-11-11",
+      "close": 141.5
+    },
+    {
+      "date": "2025-11-12",
+      "close": 139.88
+    },
+    {
+      "date": "2025-11-13",
+      "close": 138.02
+    },
+    {
+      "date": "2025-11-14",
+      "close": 136.88
+    },
+    {
+      "date": "2025-11-17",
+      "close": 134.0
+    },
+    {
+      "date": "2025-11-18",
+      "close": 134.25
+    },
+    {
+      "date": "2025-11-19",
+      "close": 131.11
+    },
+    {
+      "date": "2025-11-20",
+      "close": 130.69
+    },
+    {
+      "date": "2025-11-21",
+      "close": 133.5
+    },
+    {
+      "date": "2025-11-24",
+      "close": 134.7
+    },
+    {
+      "date": "2025-11-25",
+      "close": 133.69
+    },
+    {
+      "date": "2025-11-26",
+      "close": 131.9
+    },
+    {
+      "date": "2025-11-27",
+      "close": 132.1
+    },
+    {
+      "date": "2025-11-28",
+      "close": 133.1
+    },
+    {
+      "date": "2025-12-01",
+      "close": 131.3
+    },
+    {
+      "date": "2025-12-02",
+      "close": 128.71
+    },
+    {
+      "date": "2025-12-03",
+      "close": 128.88
+    },
+    {
+      "date": "2025-12-04",
+      "close": 128.87
+    },
+    {
+      "date": "2025-12-05",
+      "close": 130.61
+    },
+    {
+      "date": "2025-12-08",
+      "close": 129.72
+    },
+    {
+      "date": "2025-12-09",
+      "close": 128.98
+    },
+    {
+      "date": "2025-12-10",
+      "close": 129.79
+    },
+    {
+      "date": "2025-12-11",
+      "close": 128.7
+    },
+    {
+      "date": "2025-12-12",
+      "close": 128.63
+    },
+    {
+      "date": "2025-12-15",
+      "close": 129.8
+    },
+    {
+      "date": "2025-12-16",
+      "close": 127.19
+    },
+    {
+      "date": "2025-12-17",
+      "close": 127.46
+    },
+    {
+      "date": "2025-12-18",
+      "close": 126.86
+    },
+    {
+      "date": "2025-12-19",
+      "close": 127.34
+    },
+    {
+      "date": "2025-12-22",
+      "close": 128.4
+    },
+    {
+      "date": "2025-12-23",
+      "close": 125.36
+    },
+    {
+      "date": "2025-12-24",
+      "close": 126.35
+    },
+    {
+      "date": "2025-12-25",
+      "close": 129.62
+    },
+    {
+      "date": "2025-12-26",
+      "close": 130.32
+    },
+    {
+      "date": "2025-12-29",
+      "close": 127.67
+    },
+    {
+      "date": "2025-12-30",
+      "close": 127.11
+    },
+    {
+      "date": "2025-12-31",
+      "close": 125.5
+    },
+    {
+      "date": "2026-01-05",
+      "close": 132.79
+    },
+    {
+      "date": "2026-01-06",
+      "close": 133.99
+    },
+    {
+      "date": "2026-01-07",
+      "close": 134.19
+    },
+    {
+      "date": "2026-01-08",
+      "close": 134.02
+    },
+    {
+      "date": "2026-01-09",
+      "close": 137.41
+    },
+    {
+      "date": "2026-01-12",
+      "close": 141.68
+    },
+    {
+      "date": "2026-01-13",
+      "close": 142.27
+    },
+    {
+      "date": "2026-01-14",
+      "close": 144.88
+    },
+    {
+      "date": "2026-01-15",
+      "close": 139.6
+    },
+    {
+      "date": "2026-01-16",
+      "close": 136.83
+    },
+    {
+      "date": "2026-01-19",
+      "close": 134.36
+    },
+    {
+      "date": "2026-01-20",
+      "close": 131.93
+    },
+    {
+      "date": "2026-01-21",
+      "close": 132.44
+    },
+    {
+      "date": "2026-01-22",
+      "close": 132.06
+    },
+    {
+      "date": "2026-01-23",
+      "close": 133.52
+    },
+    {
+      "date": "2026-01-26",
+      "close": 133.95
+    },
+    {
+      "date": "2026-01-27",
+      "close": 132.08
+    },
+    {
+      "date": "2026-01-28",
+      "close": 128.01
+    },
+    {
+      "date": "2026-01-29",
+      "close": 131.1
+    },
+    {
+      "date": "2026-01-30",
+      "close": 129.3
+    },
+    {
+      "date": "2026-02-02",
+      "close": 126.91
+    },
+    {
+      "date": "2026-02-03",
+      "close": 127.63
+    },
+    {
+      "date": "2026-02-04",
+      "close": 129.95
+    },
+    {
+      "date": "2026-02-05",
+      "close": 129.41
+    },
+    {
+      "date": "2026-02-06",
+      "close": 128.5
+    },
+    {
+      "date": "2026-02-09",
+      "close": 128.92
+    },
+    {
+      "date": "2026-02-10",
+      "close": 128.67
+    },
+    {
+      "date": "2026-02-11",
+      "close": 128.51
+    },
+    {
+      "date": "2026-02-12",
+      "close": 127.22
+    },
+    {
+      "date": "2026-02-13",
+      "close": 126.0
+    },
+    {
+      "date": "2026-02-24",
+      "close": 127.08
+    },
+    {
+      "date": "2026-02-25",
+      "close": 127.45
+    },
+    {
+      "date": "2026-02-26",
+      "close": 131.0
+    },
+    {
+      "date": "2026-02-27",
+      "close": 130.7
+    },
+    {
+      "date": "2026-03-02",
+      "close": 127.9
+    },
+    {
+      "date": "2026-03-03",
+      "close": 125.82
+    },
+    {
+      "date": "2026-03-04",
+      "close": 122.8
+    },
+    {
+      "date": "2026-03-05",
+      "close": 120.54
+    },
+    {
+      "date": "2026-03-06",
+      "close": 123.82
+    },
+    {
+      "date": "2026-03-09",
+      "close": 121.8
+    },
+    {
+      "date": "2026-03-10",
+      "close": 123.05
+    },
+    {
+      "date": "2026-03-11",
+      "close": 123.2
+    },
+    {
+      "date": "2026-03-12",
+      "close": 121.02
+    },
+    {
+      "date": "2026-03-13",
+      "close": 119.28
+    },
+    {
+      "date": "2026-03-16",
+      "close": 119.68
+    },
+    {
+      "date": "2026-03-17",
+      "close": 119.12
+    },
+    {
+      "date": "2026-03-18",
+      "close": 117.9
+    },
+    {
+      "date": "2026-03-19",
+      "close": 115.73
+    },
+    {
+      "date": "2026-03-20",
+      "close": 113.96
+    },
+    {
+      "date": "2026-03-23",
+      "close": 111.68
+    },
+    {
+      "date": "2026-03-24",
+      "close": 112.96
+    },
+    {
+      "date": "2026-03-25",
+      "close": 114.12
+    },
+    {
+      "date": "2026-03-26",
+      "close": 111.7
+    },
+    {
+      "date": "2026-03-27",
+      "close": 113.72
+    },
+    {
+      "date": "2026-03-30",
+      "close": 112.85
+    },
+    {
+      "date": "2026-03-31",
+      "close": 112.0
+    },
+    {
+      "date": "2026-04-01",
+      "close": 114.71
+    },
+    {
+      "date": "2026-04-02",
+      "close": 114.71
+    },
+    {
+      "date": "2026-04-03",
+      "close": 111.87
+    },
+    {
+      "date": "2026-04-07",
+      "close": 109.6
+    },
+    {
+      "date": "2026-04-08",
+      "close": 115.38
+    },
+    {
+      "date": "2026-04-09",
+      "close": 112.79
+    },
+    {
+      "date": "2026-04-10",
+      "close": 114.0
+    },
+    {
+      "date": "2026-04-13",
+      "close": 112.97
+    },
+    {
+      "date": "2026-04-14",
+      "close": 114.7
+    },
+    {
+      "date": "2026-04-15",
+      "close": 114.0
+    },
+    {
+      "date": "2026-04-16",
+      "close": 114.51
+    },
+    {
+      "date": "2026-04-17",
+      "close": 112.98
+    },
+    {
+      "date": "2026-04-20",
+      "close": 114.85
+    },
+    {
+      "date": "2026-04-21",
+      "close": 116.88
+    },
+    {
+      "date": "2026-04-22",
+      "close": 116.36
+    },
+    {
+      "date": "2026-04-23",
+      "close": 116.66
+    },
+    {
+      "date": "2026-04-24",
+      "close": 114.98
+    },
+    {
+      "date": "2026-04-27",
+      "close": 115.0
+    },
+    {
+      "date": "2026-04-28",
+      "close": 112.35
+    },
+    {
+      "date": "2026-04-29",
+      "close": 112.47
+    },
+    {
+      "date": "2026-04-30",
+      "close": 109.95
+    },
+    {
+      "date": "2026-05-06",
+      "close": 109.99
+    },
+    {
+      "date": "2026-05-07",
+      "close": 111.25
+    },
+    {
+      "date": "2026-05-08",
+      "close": 115.94
+    },
+    {
+      "date": "2026-05-11",
+      "close": 116.56
+    },
+    {
+      "date": "2026-05-12",
+      "close": 114.52
+    },
+    {
+      "date": "2026-05-13",
+      "close": 114.51
+    },
+    {
+      "date": "2026-05-14",
+      "close": 111.97
+    },
+    {
+      "date": "2026-05-15",
+      "close": 111.95
+    },
+    {
+      "date": "2026-05-18",
+      "close": 109.7
+    },
+    {
+      "date": "2026-05-19",
+      "close": 113.01
+    },
+    {
+      "date": "2026-05-20",
+      "close": 112.0
+    },
+    {
+      "date": "2026-05-21",
+      "close": 123.3
+    },
+    {
+      "date": "2026-05-22",
+      "close": 116.01
+    },
+    {
+      "date": "2026-05-25",
+      "close": 116.88
+    },
+    {
+      "date": "2026-05-26",
+      "close": 117.8
+    },
+    {
+      "date": "2026-05-27",
+      "close": 121.91
+    },
+    {
+      "date": "2026-05-28",
+      "close": 122.16
+    },
+    {
+      "date": "2026-05-29",
+      "close": 120.3
+    },
+    {
+      "date": "2026-06-01",
+      "close": 117.35
+    },
+    {
+      "date": "2026-06-02",
+      "close": 118.22
+    },
+    {
+      "date": "2026-06-03",
+      "close": 114.32
+    },
+    {
+      "date": "2026-06-04",
+      "close": 111.58
+    },
+    {
+      "date": "2026-06-05",
+      "close": 112.98
+    },
+    {
+      "date": "2026-06-08",
+      "close": 114.7
+    },
+    {
+      "date": "2026-06-09",
+      "close": 112.74
+    },
+    {
+      "date": "2026-06-10",
+      "close": 110.6
+    },
+    {
+      "date": "2026-06-11",
+      "close": 112.22
+    },
+    {
+      "date": "2026-06-12",
+      "close": 114.02
+    },
+    {
+      "date": "2026-06-15",
+      "close": 113.26
+    },
+    {
+      "date": "2026-06-16",
+      "close": 111.0
+    },
+    {
+      "date": "2026-06-17",
+      "close": 110.07
+    },
+    {
+      "date": "2026-06-18",
+      "close": 103.48
+    },
+    {
+      "date": "2026-06-22",
+      "close": 104.19
+    },
+    {
+      "date": "2026-06-23",
+      "close": 102.52
+    },
+    {
+      "date": "2026-06-24",
+      "close": 102.33
+    },
+    {
+      "date": "2026-06-25",
+      "close": 101.5
+    },
+    {
+      "date": "2026-06-26",
+      "close": 98.23
+    },
+    {
+      "date": "2026-06-29",
+      "close": 102.03
+    },
+    {
+      "date": "2026-06-30",
+      "close": 101.23
+    },
+    {
+      "date": "2026-07-01",
+      "close": 103.88
+    },
+    {
+      "date": "2026-07-02",
+      "close": 103.88
+    },
+    {
+      "date": "2026-07-03",
+      "close": 104.93
+    },
+    {
+      "date": "2026-07-06",
+      "close": 106.75
+    },
+    {
+      "date": "2026-07-07",
+      "close": 103.8
+    },
+    {
+      "date": "2026-07-08",
+      "close": 104.97
+    },
+    {
+      "date": "2026-07-09",
+      "close": 108.14
+    },
+    {
+      "date": "2026-07-10",
+      "close": 109.0
+    },
+    {
+      "date": "2026-07-13",
+      "close": 108.39
+    },
+    {
+      "date": "2026-07-14",
+      "close": 110.21
+    },
+    {
+      "date": "2026-07-15",
+      "close": 109.0
+    },
+    {
+      "date": "2026-07-16",
+      "close": 111.72
+    },
+    {
+      "date": "2026-07-17",
+      "close": 110.37
+    },
+    {
+      "date": "2026-07-20",
+      "close": 118.0
+    },
+    {
+      "date": "2026-07-21",
+      "close": 114.52
+    },
+    {
+      "date": "2026-07-22",
+      "close": 113.84
+    },
+    {
+      "date": "2026-07-23",
+      "close": 113.85
+    },
+    {
+      "date": "2026-07-24",
+      "close": 109.77
+    },
+    {
+      "date": "2026-07-27",
+      "close": 110.45
+    },
+    {
+      "date": "2026-07-28",
+      "close": 110.98
+    },
+    {
+      "date": "2026-07-29",
+      "close": 113.98
+    },
+    {
+      "date": "2026-07-30",
+      "close": 116.5
+    },
+    {
+      "date": "2026-07-31",
+      "close": 115.52
+    },
+    {
+      "date": "2026-08-03",
+      "close": 116.45
+    },
+    {
+      "date": "2026-08-04",
+      "close": 114.42
+    },
+    {
+      "date": "2026-08-05",
+      "close": 112.93
+    },
+    {
+      "date": "2026-08-06",
+      "close": 111.0
+    },
+    {
+      "date": "2026-08-07",
+      "close": 112.55
+    },
+    {
+      "date": "2026-08-10",
+      "close": 112.7
+    },
+    {
+      "date": "2026-08-11",
+      "close": 111.09
+    },
+    {
+      "date": "2026-08-12",
+      "close": 110.5
+    },
+    {
+      "date": "2026-08-13",
+      "close": 109.29
+    },
+    {
+      "date": "2026-08-14",
+      "close": 108.4
+    },
+    {
+      "date": "2026-08-17",
+      "close": 107.8
+    },
+    {
+      "date": "2026-08-18",
+      "close": 109.17
+    },
+    {
+      "date": "2026-08-19",
+      "close": 108.65
+    },
+    {
+      "date": "2026-08-20",
+      "close": 109.99
+    },
+    {
+      "date": "2026-08-21",
+      "close": 106.0
+    },
+    {
+      "date": "2026-08-24",
+      "close": 105.4
+    },
+    {
+      "date": "2026-08-25",
+      "close": 106.77
+    },
+    {
+      "date": "2026-08-26",
+      "close": 105.8
+    },
+    {
+      "date": "2026-08-27",
+      "close": 105.28
+    },
+    {
+      "date": "2026-08-28",
+      "close": 105.56
+    },
+    {
+      "date": "2026-08-31",
+      "close": 104.5
+    },
+    {
+      "date": "2026-09-01",
+      "close": 105.7
+    },
+    {
+      "date": "2026-09-02",
+      "close": 104.23
+    },
+    {
+      "date": "2026-09-03",
+      "close": 105.08
+    },
+    {
+      "date": "2026-09-04",
+      "close": 108.58
+    },
+    {
+      "date": "2026-09-07",
+      "close": 107.24
+    },
+    {
+      "date": "2026-09-08",
+      "close": 107.0
+    },
+    {
+      "date": "2026-09-09",
+      "close": 103.5
+    },
+    {
+      "date": "2026-09-10",
+      "close": 102.36
+    },
+    {
+      "date": "2026-09-11",
+      "close": 103.11
+    },
+    {
+      "date": "2026-09-14",
+      "close": 102.35
+    },
+    {
+      "date": "2026-09-15",
+      "close": 102.01
+    },
+    {
+      "date": "2026-09-16",
+      "close": 101.51
+    },
+    {
+      "date": "2026-09-17",
+      "close": 100.3
+    },
+    {
+      "date": "2026-09-18",
+      "close": 101.0
+    },
+    {
+      "date": "2026-09-21",
+      "close": 102.58
+    },
+    {
+      "date": "2026-09-22",
+      "close": 102.36
+    },
+    {
+      "date": "2026-09-23",
+      "close": 102.2
+    },
+    {
+      "date": "2026-09-24",
+      "close": 102.41
+    },
+    {
+      "date": "2026-09-28",
+      "close": 105.88
+    },
+    {
+      "date": "2026-09-29",
+      "close": 105.1
+    },
+    {
+      "date": "2026-09-30",
+      "close": 107.37
+    },
+    {
+      "date": "2026-10-08",
+      "close": 106.42
+    },
+    {
+      "date": "2026-10-09",
+      "close": 107.78
+    },
+    {
+      "date": "2026-10-12",
+      "close": 107.41
+    },
+    {
+      "date": "2026-10-13",
+      "close": 106.24
+    },
+    {
+      "date": "2026-10-14",
+      "close": 105.88
+    },
+    {
+      "date": "2026-10-15",
+      "close": 107.41
+    },
+    {
+      "date": "2026-10-16",
+      "close": 108.04
+    },
+    {
+      "date": "2026-10-19",
+      "close": 105.8
+    },
+    {
+      "date": "2026-10-20",
+      "close": 110.0
+    },
+    {
+      "date": "2026-10-21",
+      "close": 109.89
+    },
+    {
+      "date": "2026-10-22",
+      "close": 111.5
+    },
+    {
+      "date": "2026-10-23",
+      "close": 112.18
+    },
+    {
+      "date": "2026-10-26",
+      "close": 116.49
+    },
+    {
+      "date": "2026-10-27",
+      "close": 113.1
+    },
+    {
+      "date": "2026-10-28",
+      "close": 112.94
+    },
+    {
+      "date": "2026-10-29",
+      "close": 115.5
+    },
+    {
+      "date": "2026-10-30",
+      "close": 115.0
+    },
+    {
+      "date": "2026-11-02",
+      "close": 114.5
+    },
+    {
+      "date": "2026-11-03",
+      "close": 117.99
+    },
+    {
+      "date": "2026-11-04",
+      "close": 117.63
+    },
+    {
+      "date": "2026-11-05",
+      "close": 120.3
+    },
+    {
+      "date": "2026-11-06",
+      "close": 119.8
+    },
+    {
+      "date": "2026-11-09",
+      "close": 118.29
+    },
+    {
+      "date": "2026-11-10",
+      "close": 117.55
+    },
+    {
+      "date": "2026-11-11",
+      "close": 116.15
+    },
+    {
+      "date": "2026-11-12",
+      "close": 115.39
+    },
+    {
+      "date": "2026-11-13",
+      "close": 117.38
+    },
+    {
+      "date": "2026-11-16",
+      "close": 118.36
+    },
+    {
+      "date": "2026-11-17",
+      "close": 117.7
+    },
+    {
+      "date": "2026-11-18",
+      "close": 116.39
+    },
+    {
+      "date": "2026-11-19",
+      "close": 118.5
+    },
+    {
+      "date": "2026-11-20",
+      "close": 117.04
+    },
+    {
+      "date": "2026-11-23",
+      "close": 114.0
+    },
+    {
+      "date": "2026-11-24",
+      "close": 114.5
+    },
+    {
+      "date": "2026-11-25",
+      "close": 114.49
+    },
+    {
+      "date": "2026-11-26",
+      "close": 113.8
+    },
+    {
+      "date": "2026-11-27",
+      "close": 115.73
+    },
+    {
+      "date": "2026-11-30",
+      "close": 115.4
+    },
+    {
+      "date": "2026-12-01",
+      "close": 114.81
+    },
+    {
+      "date": "2026-12-02",
+      "close": 113.0
+    },
+    {
+      "date": "2026-12-03",
+      "close": 113.58
+    },
+    {
+      "date": "2026-12-04",
+      "close": 115.44
+    }
+  ],
+  "valuation": {
+    "c0_yuan": 585836884.2799997,
+    "net_cash_yuan": 9426004429.289999,
+    "shares": 824157988,
+    "market_cap_yuan": 95140798134.72,
+    "cagr": -0.004171535513875058,
+    "cagr_span": "2021–2025",
+    "presets": {
+      "bear": {
+        "g": -0.024171535513875058,
+        "g_term": 0.015,
+        "r": 0.09
+      },
+      "base": {
+        "g": 0,
+        "g_term": 0.025,
+        "r": 0.08
+      },
+      "bull": {
+        "g": 0.02,
+        "g_term": 0.03,
+        "r": 0.07
+      }
+    },
+    "scenarios": {
+      "bear": {
+        "g": -0.024171535513875058,
+        "g_term": 0.015,
+        "r": 0.09,
+        "equity_yi": 153.99280074425593,
+        "per_share": 18.684864187017492
+      },
+      "base": {
+        "g": 0,
+        "g_term": 0.025,
+        "r": 0.08,
+        "equity_yi": 184.14103529770568,
+        "per_share": 22.342929144515637
+      },
+      "bull": {
+        "g": 0.02,
+        "g_term": 0.03,
+        "r": 0.07,
+        "equity_yi": 233.1927903479622,
+        "per_share": 28.29467089360568
+      }
+    },
+    "implied_g": null,
+    "implied_status": "区间内无解",
+    "curve": [
+      {
+        "g": -0.04,
+        "equity_yi": 160.31565573107312,
+        "per_share": 19.45205386167696
+      },
+      {
+        "g": -0.03,
+        "equity_yi": 165.56681343394862,
+        "per_share": 20.089208118425546
+      },
+      {
+        "g": -0.02,
+        "equity_yi": 171.26382081012395,
+        "per_share": 20.780459972939553
+      },
+      {
+        "g": -0.01,
+        "equity_yi": 177.44245181211028,
+        "per_share": 21.530150092061024
+      },
+      {
+        "g": 0.0,
+        "equity_yi": 184.14103529770568,
+        "per_share": 22.342929144515637
+      },
+      {
+        "g": 0.01,
+        "equity_yi": 191.4006118491313,
+        "per_share": 23.223776828713007
+      },
+      {
+        "g": 0.02,
+        "equity_yi": 199.26509858794068,
+        "per_share": 24.178021870721793
+      },
+      {
+        "g": 0.03,
+        "equity_yi": 207.78146230991982,
+        "per_share": 25.211363031758882
+      },
+      {
+        "g": 0.04,
+        "equity_yi": 216.9999012739827,
+        "per_share": 26.329891165719392
+      },
+      {
+        "g": 0.05,
+        "equity_yi": 226.97403598905052,
+        "per_share": 27.540112368485655
+      },
+      {
+        "g": 0.06,
+        "equity_yi": 237.76110935308174,
+        "per_share": 28.848972261988408
+      },
+      {
+        "g": 0.07,
+        "equity_yi": 249.4221965088022,
+        "per_share": 30.263881457253095
+      },
+      {
+        "g": 0.08,
+        "equity_yi": 262.0224247912635,
+        "per_share": 31.792742241947856
+      },
+      {
+        "g": 0.09,
+        "equity_yi": 275.63120415314245,
+        "per_share": 33.44397653925821
+      },
+      {
+        "g": 0.1,
+        "equity_yi": 290.3224684646824,
+        "per_share": 35.226555186246934
+      },
+      {
+        "g": 0.11,
+        "equity_yi": 306.17492809637616,
+        "per_share": 37.150028581216176
+      },
+      {
+        "g": 0.12,
+        "equity_yi": 323.2723342038913,
+        "per_share": 39.22455875097231
+      },
+      {
+        "g": 0.13,
+        "equity_yi": 341.70375514635623,
+        "per_share": 41.460952890303865
+      },
+      {
+        "g": 0.14,
+        "equity_yi": 361.5638654809585,
+        "per_share": 43.87069842741832
+      },
+      {
+        "g": 0.15,
+        "equity_yi": 382.95324798883377,
+        "per_share": 46.46599967054299
+      },
+      {
+        "g": 0.16,
+        "equity_yi": 405.97870919951566,
+        "per_share": 49.25981609238685
+      },
+      {
+        "g": 0.17,
+        "equity_yi": 430.75360889365226,
+        "per_share": 52.26590231066865
+      },
+      {
+        "g": 0.18,
+        "equity_yi": 457.39820407643526,
+        "per_share": 55.49884982446293
+      },
+      {
+        "g": 0.19,
+        "equity_yi": 486.0400079270823,
+        "per_share": 58.97413056767974
+      },
+      {
+        "g": 0.2,
+        "equity_yi": 516.8141642428704,
+        "per_share": 62.708142342590556
+      },
+      {
+        "g": 0.21,
+        "equity_yi": 549.8638379095868,
+        "per_share": 66.71825619793505
+      },
+      {
+        "g": 0.22,
+        "equity_yi": 585.3406219438673,
+        "per_share": 71.02286581779359
+      },
+      {
+        "g": 0.23,
+        "equity_yi": 623.4049616667195,
+        "per_share": 75.64143898908853
+      },
+      {
+        "g": 0.24,
+        "equity_yi": 664.226596581593,
+        "per_share": 80.59457121728376
+      },
+      {
+        "g": 0.25,
+        "equity_yi": 707.9850205446543,
+        "per_share": 85.9040415615864
+      }
+    ],
+    "price": 115.44,
+    "price_date": "2026-12-04"
+  },
+  "calibers": {
+    "overseas_narrative_yi": 34.31,
+    "overseas_narrative_share": 24.86,
+    "overseas_narrative_yoy": 51.39,
+    "overseas_main_yi": 33.9252017993,
+    "overseas_main_share_of_main": 25.79,
+    "overseas_main_yoy": 52.81,
+    "service_share": 12.38,
+    "equipment_share": 82.53,
+    "installed_base": "超过 39,000 台/套",
+    "rd_ratio_2025": 18.99,
+    "rd_capitalized_ratio_2025": 29.73,
+    "roe_2025": 9.0
+  },
+  "metrics": [
+    {
+      "id": "profit",
+      "label": "成长与利润",
+      "items": [
+        {
+          "key": "revenue",
+          "label": "营业收入",
+          "unit": "亿元",
+          "formula": "利润表营业收入"
+        },
+        {
+          "key": "parent_np",
+          "label": "归母净利润",
+          "unit": "亿元",
+          "formula": "归属于母公司股东的净利润"
+        },
+        {
+          "key": "deduct_np",
+          "label": "扣非归母净利",
+          "unit": "亿元",
+          "formula": "利润表扣非归母净利润"
+        },
+        {
+          "key": "gross_margin",
+          "label": "毛利率",
+          "unit": "%",
+          "formula": "(营业收入 − 营业成本) / 营业收入"
+        },
+        {
+          "key": "parent_margin",
+          "label": "归母净利率",
+          "unit": "%",
+          "formula": "归母净利润 / 营业收入"
+        },
+        {
+          "key": "operating_profit",
+          "label": "营业利润",
+          "unit": "亿元",
+          "formula": "利润表营业利润"
+        }
+      ]
+    },
+    {
+      "id": "spend",
+      "label": "投入",
+      "items": [
+        {
+          "key": "rd",
+          "label": "费用化研发",
+          "unit": "亿元",
+          "formula": "利润表研发费用，不含资本化"
+        },
+        {
+          "key": "rd_ratio",
+          "label": "费用化研发率",
+          "unit": "%",
+          "formula": "费用化研发 / 营业收入。年报研发投入比率含资本化，见行业读法"
+        },
+        {
+          "key": "selling",
+          "label": "销售费用",
+          "unit": "亿元",
+          "formula": "利润表销售费用"
+        },
+        {
+          "key": "selling_ratio",
+          "label": "销售费用率",
+          "unit": "%",
+          "formula": "销售费用 / 营业收入"
+        },
+        {
+          "key": "admin",
+          "label": "管理费用",
+          "unit": "亿元",
+          "formula": "利润表管理费用"
+        },
+        {
+          "key": "capex",
+          "label": "资本开支",
+          "unit": "亿元",
+          "formula": "购建固定资产、无形资产和其他长期资产支付的现金"
+        }
+      ]
+    },
+    {
+      "id": "cash",
+      "label": "现金",
+      "items": [
+        {
+          "key": "cfo",
+          "label": "经营现金流",
+          "unit": "亿元",
+          "formula": "经营活动现金流量净额，不是自由现金流"
+        },
+        {
+          "key": "owner_cash",
+          "label": "资本开支后现金",
+          "unit": "亿元",
+          "formula": "经营现金流 − 资本开支"
+        },
+        {
+          "key": "cfo_to_np",
+          "label": "净现比",
+          "unit": "倍",
+          "formula": "经营现金流 / 合并净利润。净利润非正不计算"
+        },
+        {
+          "key": "sales_cash_ratio",
+          "label": "销售收现比",
+          "unit": "%",
+          "formula": "销售商品、提供劳务收到的现金 / 营业收入"
+        },
+        {
+          "key": "cash",
+          "label": "货币资金",
+          "unit": "亿元",
+          "formula": "期末货币资金，不含交易性金融资产"
+        },
+        {
+          "key": "net_cash",
+          "label": "净现金",
+          "unit": "亿元",
+          "formula": "货币资金 + 交易性金融资产 − 短期借款 − 一年内到期非流动负债 − 长期借款 − 应付债券。交易性金融资产只在已核对的报告期有数"
+        }
+      ]
+    },
+    {
+      "id": "working",
+      "label": "医院回款与备货",
+      "items": [
+        {
+          "key": "receivables",
+          "label": "应收账款",
+          "unit": "亿元",
+          "formula": "期末应收账款，不含应收票据"
+        },
+        {
+          "key": "receivable_days",
+          "label": "应收占收入天数",
+          "unit": "天",
+          "formula": "只在完整财年计算：期末应收账款 / 营业收入 × 当年天数。不是平均余额周转天数"
+        },
+        {
+          "key": "inventory",
+          "label": "存货",
+          "unit": "亿元",
+          "formula": "期末存货"
+        },
+        {
+          "key": "inventory_days",
+          "label": "存货占成本天数",
+          "unit": "天",
+          "formula": "只在完整财年计算：期末存货 / 营业成本 × 当年天数"
+        },
+        {
+          "key": "contract_liab",
+          "label": "合同负债",
+          "unit": "亿元",
+          "formula": "期末合同负债，含预收设备款"
+        },
+        {
+          "key": "debt_ratio",
+          "label": "资产负债率",
+          "unit": "%",
+          "formula": "总负债 / 总资产"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S2025AR",
+      "title": "2025 年年度报告",
+      "path": "02_原始资料/定期报告/联影医疗2025年年度报告.pdf",
+      "level": "high"
+    },
+    {
+      "id": "S2025SUM",
+      "title": "2025 年年度报告摘要",
+      "path": "02_原始资料/定期报告/联影医疗2025年年度报告摘要.pdf",
+      "level": "high"
+    },
+    {
+      "id": "S2026Q3",
+      "title": "2026 年第三季度报告",
+      "path": "02_原始资料/定期报告/联影医疗2026年第三季度报告.pdf",
+      "level": "high"
+    },
+    {
+      "id": "SEM",
+      "title": "东财三表与主营构成快照 2026-12-06",
+      "path": "02_原始资料/AKShare/20261206/income.csv",
+      "level": "medium"
+    },
+    {
+      "id": "SPRICE",
+      "title": "东财不复权日线",
+      "path": "02_原始资料/AKShare/20261206/price.csv",
+      "level": "medium"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#087f70">
+<title>中国神华 · 研究台</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="research.css">
+<script defer src="vendor/chart.umd.min.js"></script>
+<script defer src="vendor/lucide.min.js"></script>
+<script defer src="vendor/liquor-sankey.js"></script>
+<script defer src="research.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#overview"><span class="brand-symbol">神</span>中国神华<span class="brand-sub">研究台</span></a>
+  <nav aria-label="主导航">
+    <a href="#overview">公司概览</a>
+    <a href="#financials">财务深度</a>
+    <a href="#operations">煤电运</a>
+    <a href="#valuation">估值</a>
+    <a href="#sources">数据与来源</a>
+  </nav>
+  <span class="top-status"><i class="status-dot"></i>本地研究 · 2026-12-06</span>
+</header>
+<div id="app"><main id="workspace" aria-busy="true"><p class="loading" role="status">正在读取中国神华研究数据…</p></main></div>
+<dialog id="chart-dialog" class="chart-dialog">
+  <header><h2 id="dialog-title">图表详情</h2><button id="close-dialog" type="button">关闭</button></header>
+  <div class="chart-box"><canvas id="zoom-chart"></canvas></div>
+</dialog>
+<footer>中国神华研究台 · 金额为亿元人民币，另有标注除外 · 行情 2026-12-04 · <a href="../Home.md">公司 Wiki</a> · <a href="atlas.html">2026-11-03 财务图集</a></footer>
+</body>
+</html>

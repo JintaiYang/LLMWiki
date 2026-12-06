@@ -1,0 +1,70 @@
+{
+  "retrieved_at": "2026-12-06T12:48:39.589681+00:00",
+  "akshare_version": "1.16.99",
+  "task": "price_sina",
+  "params": {
+    "function": "stock_zh_a_daily",
+    "symbol": "sz300760",
+    "start_date": "20261201",
+    "end_date": "20261204",
+    "adjust": ""
+  },
+  "columns": [
+    "date",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "amount",
+    "outstanding_share",
+    "turnover"
+  ],
+  "records": [
+    {
+      "date": "2026-12-01T00:00:00.000",
+      "open": 179.0,
+      "high": 180.6,
+      "low": 175.59,
+      "close": 178.68,
+      "volume": 7770892.0,
+      "amount": 1389228459.0,
+      "outstanding_share": 1210662145.0,
+      "turnover": 0.0064187123
+    },
+    {
+      "date": "2026-12-02T00:00:00.000",
+      "open": 178.0,
+      "high": 178.8,
+      "low": 175.18,
+      "close": 177.92,
+      "volume": 8677339.0,
+      "amount": 1536035737.0,
+      "outstanding_share": 1210662145.0,
+      "turnover": 0.0071674323
+    },
+    {
+      "date": "2026-12-03T00:00:00.000",
+      "open": 177.92,
+      "high": 179.5,
+      "low": 177.11,
+      "close": 177.78,
+      "volume": 4791804.0,
+      "amount": 854311025.0,
+      "outstanding_share": 1210662145.0,
+      "turnover": 0.0039580027
+    },
+    {
+      "date": "2026-12-04T00:00:00.000",
+      "open": 177.48,
+      "high": 184.38,
+      "low": 176.52,
+      "close": 184.0,
+      "volume": 11567443.0,
+      "amount": 2100849655.0,
+      "outstanding_share": 1210662145.0,
+      "turnover": 0.0095546417
+    }
+  ],
+  "note": "用来核对腾讯日线收盘价。东方财富 stock_zh_a_hist 连接失败。"
+}

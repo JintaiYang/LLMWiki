@@ -1,0 +1,15 @@
+{
+  "retrieved_on": "2026-12-05",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"{\\\"code\\\":1,\\\"msg\\\":\\\"success\\\",\\\"subCode\\\":null,\\\"subMsg\\\":null,\\\"data\\\":{\\\"answer\\\":\\\"查询结果为空\\\",\\\"indicators_params\\\":{}}}\", \"type\": \"text\"}]}}"
+      }
+    ],
+    "structuredContent": {
+      "result": "{\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"{\\\"code\\\":1,\\\"msg\\\":\\\"success\\\",\\\"subCode\\\":null,\\\"subMsg\\\":null,\\\"data\\\":{\\\"answer\\\":\\\"查询结果为空\\\",\\\"indicators_params\\\":{}}}\", \"type\": \"text\"}]}}"
+    },
+    "isError": false
+  }
+}

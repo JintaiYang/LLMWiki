@@ -1,0 +1,30 @@
+{
+  "as_of": "2026-12-06",
+  "cutoff": "2026-12-04",
+  "rule": "不晚于 2026-12-04 的最后一条不复权收盘",
+  "a": {
+    "date": "2026-12-04",
+    "open": 151.87,
+    "close": 152.35,
+    "high": 153.62,
+    "low": 148.8,
+    "currency": "CNY",
+    "source": "02_原始资料/AKShare/a_history_tencent.json"
+  },
+  "h": {
+    "date": "2026-12-04",
+    "open": 195.0,
+    "close": 195.0,
+    "high": 199.8,
+    "low": 194.2,
+    "currency": "HKD",
+    "source": "02_原始资料/AKShare/hk_history_tencent.json"
+  },
+  "fx": {
+    "date": "2026-12-04",
+    "raw_hkd_quote": 85.596,
+    "hkd_cny": 0.85596,
+    "quote_unit": "人民币/100港元，已换算为人民币/港元",
+    "source": "02_原始资料/AKShare/fx_hkd_safe.json"
+  }
+}

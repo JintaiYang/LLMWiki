@@ -26,6 +26,7 @@ SUPPLEMENT = ROOT / "02_原始资料" / "05_iFind数据" / "supplement.csv"
 SHARES = ROOT / "02_原始资料" / "verified_shares.csv"
 SHARE_SNAPSHOT = RAW / "shares" / "total_shares.csv"
 QUALITATIVE = ROOT / "02_原始资料" / "verified_qualitative.csv"
+DCF_VERIFIED = ROOT / "02_原始资料" / "verified_dcf_inputs.json"
 OUT = ROOT / "dashboard"
 # 申万三级白酒Ⅲ（851251.SI）2026-10-09 成分。郎酒、剑南春未上市，不在成分内。
 COMPANIES = {
@@ -82,11 +83,13 @@ PARAMETERS = {
         "sensitivity_discount_rate": [0.08, 0.09, 0.10, 0.11, 0.12],
         "sensitivity_terminal_growth": [0.01, 0.02, 0.03],
         "sensitivity_cash_flow_multiplier": [0.9, 1.0, 1.1],
-        "owner_cost_of_equity_adjustment": 0.015,
         "growth_anchor_bounds": [-0.05, 0.06],
         "scenario_growth_bounds": [-0.10, 0.08],
         "scenario_growth_offsets": {"悲观": -0.05, "基准": 0, "乐观": 0.03},
         "base_policy": "latest_annual_only",
+        "cash_flow_policy": "fcff_only_no_fallback",
+        "comparison_policy": "use_baseline_estimate",
+        "net_cash_policy": "verified_cash_less_borrowings_maturities_and_leases",
     },
 }
 
@@ -952,23 +955,21 @@ def dcf_growth_anchor(annual, anchor_year=None):
 
 def dcf_quotes(base, shares, price, net_cash, base_label, growth_anchor=None, anchor_year=2025):
     scenarios = []
-    owner_path = "owner FCF" in base_label
-    rate_adjustment = PARAMETERS["dcf"].get("owner_cost_of_equity_adjustment", 0) if owner_path else 0
-    rate_kind = "成本权益率代理" if owner_path else "WACC"
+    rate_kind = "WACC"
     anchor = growth_anchor if growth_anchor is not None else PARAMETERS["dcf"]["基准"]["growth"]
     lower, upper = PARAMETERS["dcf"]["scenario_growth_bounds"]
     for name in ("悲观", "基准", "乐观"):
         growth = max(lower, min(upper, anchor + PARAMETERS["dcf"]["scenario_growth_offsets"][name]))
         assumptions = {**PARAMETERS["dcf"][name], "growth": growth}
-        rate = assumptions["discount_rate"] + rate_adjustment
+        rate = assumptions["discount_rate"]
         detail = project_equity(base, assumptions["growth"], assumptions["terminal_growth"], rate, shares, net_cash, anchor_year=anchor_year)
         fair = detail["value_per_share"]
         close = price.get("close") if price else None
         scenarios.append({
             "name": name,
             "value_per_share": round(fair, 2),
-            "upside": round(fair / close - 1, 4) if close and fair > 0 and net_cash is not None else None,
-            "margin_of_safety": round(1 - close / fair, 4) if close and fair > 0 and net_cash is not None else None,
+            "upside": round(fair / close - 1, 4) if close and fair > 0 else None,
+            "margin_of_safety": round(1 - close / fair, 4) if close and fair > 0 else None,
             "assumptions": {**assumptions, "discount_rate": rate, "rate_kind": rate_kind, "base_year": anchor_year, "base_label": base_label, "base_cash_flow_CNY": base, "forecast_years": PARAMETERS["dcf"]["years"], "growth_fades_to_terminal": True},
             "breakdown": detail,
         })
@@ -978,13 +979,15 @@ def dcf_quotes(base, shares, price, net_cash, base_label, growth_anchor=None, an
             if discount_rate <= terminal:
                 continue
             for multiplier in PARAMETERS["dcf"]["sensitivity_cash_flow_multiplier"]:
-                rate = discount_rate + rate_adjustment
+                rate = discount_rate
                 detail = project_equity(base, anchor, terminal, rate, shares, net_cash, anchor_year=anchor_year, cash_flow_multiplier=multiplier)
                 sensitivity.append({"discount_rate": discount_rate, "effective_discount_rate": rate, "wacc": discount_rate, "terminal_growth": terminal,
                                     "growth": anchor, "cash_flow_multiplier": multiplier, "rate_kind": rate_kind,
+                                    "base_year": anchor_year, "base_cash_flow_CNY": base,
+                                    "effective_base_cash_flow_CNY": base * multiplier,
                                     "value_per_share": round(detail["value_per_share"], 2),
-                                    "upside": round(detail["value_per_share"] / price["close"] - 1, 4) if price and price.get("close") and net_cash is not None else None,
-                                    "margin_of_safety": round(1 - price["close"] / detail["value_per_share"], 4) if price and price.get("close") and detail["value_per_share"] > 0 and net_cash is not None else None})
+                                    "upside": round(detail["value_per_share"] / price["close"] - 1, 4) if price and price.get("close") else None,
+                                    "margin_of_safety": round(1 - price["close"] / detail["value_per_share"], 4) if price and price.get("close") and detail["value_per_share"] > 0 else None})
     return scenarios, sensitivity
 
 
@@ -999,49 +1002,64 @@ def owner_fcf_bridge(annual, anchor_year=None):
     return bridge
 
 
-def dcf(records, annual, price, shares=None):
+def verified_dcf_inputs(code, asof):
+    if not DCF_VERIFIED.is_file():
+        return None
+    result = json.loads(DCF_VERIFIED.read_text(encoding="utf-8")).get("companies", {}).get(code)
+    if not result or result.get("source_date", "9999") > asof:
+        return None
+    return result
+
+
+def dcf(records, annual, price, shares=None, verified=None):
     rows_by_year = {r["year"]: r for r in annual if r.get("year") is not None and r.get("period") != "quarterly_ytd" and (not r.get("report_date") or r["report_date"].endswith("-12-31"))}
     anchor_year = max(rows_by_year, default=YEARS[-1])
     latest = rows_by_year.get(anchor_year, {})
     bridge = owner_fcf_bridge(list(rows_by_year.values()), anchor_year)
-    assumptions = f"现金流基数直接取最新完整年报 {anchor_year}A 的 FCFF，不使用多年度均值或中位数；该年 FCFF 缺失或非正时，回退到同年 owner FCF = 经营现金流 - 资本开支，并使用成本权益率代理。同年回退现金流仍缺失或非正时，不借用旧年现金流外推。owner FCF 未加入净借款，且未区分维持性与扩张性资本开支，不等同于严格 FCFE 或 Buffett owner earnings。起始增长仍以 {anchor_year - 3}A-{anchor_year}A 营收 CAGR 为趋势假设，限制在 -5% 至 6%，不是现金流平均；悲观下调 5 个百分点、乐观上调 3 个百分点，情景限制在 -10% 至 8%。趋势缺失时回退 3% 并标记默认假设。预测期 5 年，年度增长线性收敛到永续增长率。净现金仅使用同一年报，货币资金、短期借款、长期借款和应付债券均有明确数字时才计入，空单元格不写成 0。"
+    assumptions = f"所有公司统一使用最新完整年报 {anchor_year}A 的企业自由现金流 FCFF = 调整后EBIT × (1 - 税率) + 折旧摊销 - 资本开支 - 经营性营运资金增加额，以WACC折现。现金流基数不使用多年均值或中位数，不使用经营现金流减资本开支替代。最新年FCFF缺失或非正时不外推价值，也不使用旧年度正值。经营现金流及简化FCF仅供报表对照，财务公司同业存款及成员单位存款变动不直接作为FCFF基数。起始增长仍以 {anchor_year - 3}A-{anchor_year}A 营收 CAGR 为趋势假设，限制在 -5% 至 6%，不是现金流平均；悲观下调 5 个百分点、乐观上调 3 个百分点，情景限制在 -10% 至 8%。趋势缺失时回退 3% 并标记默认假设。预测期 5 年，年度增长线性收敛到永续增长率。净现金仅使用同一年报，空债务字段不写成0。"
+    assumptions += "采用原文核验输入时，另外扣除一年内到期的非流动负债与租赁负债。货币资金未另扣受限和经营必需资金，此处为模型简化净现金，不等于可分配超额现金。尚未核验净现金时，按用户指定使用未调整净现金的预估值判断价格。"
     fcff = number(latest.get("fcff"))
-    owner = number(latest.get("owner_fcf"))
-    if owner is None and number(latest.get("cfo")) is not None and number(latest.get("capex")) is not None:
-        owner = latest["cfo"] - latest["capex"]
     base = fcff
     base_method = "latest_annual_fcff"
     base_label = f"{anchor_year}A FCFF"
-    if base is None or base <= 0:
-        base = owner
-        base_method = "latest_annual_owner_fcf"
-        base_label = f"{anchor_year}A owner FCF"
     growth_basis = dcf_growth_anchor(list(rows_by_year.values()), anchor_year)
-    payload = {"bridge": bridge, "base_cash_flow_CNY": base, "base_year": anchor_year, "base_years": [anchor_year], "base_method": base_method, "base_label": base_label, "growth_basis": growth_basis, "net_cash_CNY": None, "net_cash_status": "not_verified", "price_comparable": False, "assumptions": assumptions}
+    payload = {"bridge": bridge, "base_cash_flow_CNY": base, "base_year": anchor_year, "base_years": [anchor_year], "base_method": base_method, "base_label": base_label, "growth_basis": growth_basis, "net_cash_CNY": None, "net_cash_status": "not_verified", "price_comparable": False, "estimate_comparable": False, "assumptions": assumptions}
     missing = []
-    if fcff is None:
-        missing.append(f"{anchor_year}A FCFF 缺失，尝试同年 owner FCF")
     if base is None:
-        missing.append(f"{anchor_year}A owner FCF 缺失")
+        missing.append(f"{anchor_year}A FCFF 无法计算")
+        missing.extend(latest.get("fcff_adjustment", {}).get("missing", []))
+    elif base <= 0:
+        missing.append(f"{anchor_year}A FCFF 非正")
     if not shares or shares <= 0:
         missing.append("核验总股本")
-    if base is None or base <= 0 or not shares or shares <= 0:
-        status = "negative_owner_fcf" if owner is not None and owner <= 0 and (fcff is None or fcff <= 0) else "insufficient_inputs"
-        return {**payload, "scenarios": [], "sensitivity": [], "status": status, "missing": missing or [f"{anchor_year}A owner FCF 非正"]}
     balance = records.get(f"{anchor_year}-12-31", {})
     balance_fields = ("cash", "short_debt", "long_debt", "bonds")
-    net_cash = None
-    net_cash_status = "not_verified"
-    if all(balance.get(field) is not None for field in balance_fields):
-        net_cash = balance["cash"] - balance["short_debt"] - balance["long_debt"] - balance["bonds"]
-        net_cash_status = "verified"
-    payload["net_cash_CNY"] = net_cash
-    payload["net_cash_status"] = net_cash_status
+    if verified and verified.get("report_date") == f"{anchor_year}-12-31":
+        fields = verified.get("fields", {})
+        required = (*balance_fields, "current_debt", "lease_debt", "cfo", "capex")
+        complete = all(number(fields.get(k, {}).get("value")) is not None for k in required)
+        matches = complete and all(number(latest.get(k)) is not None and abs(latest[k] - fields[k]["value"]) < .03 for k in ("cfo", "capex", "cash"))
+        if matches:
+            values = {k: fields[k]["value"] for k in required}
+            net_cash = values["cash"] - sum(values[k] for k in ("short_debt", "long_debt", "bonds", "current_debt", "lease_debt"))
+            payload.update(net_cash_CNY=net_cash, net_cash_status="verified", input_verification=verified,
+                           net_cash_formula="货币资金 - 短期借款 - 长期借款 - 应付债券 - 一年内到期的非流动负债 - 租赁负债")
+    if payload["net_cash_status"] != "verified" and all(number(balance.get(field)) is not None for field in balance_fields):
+        payload["net_cash_CNY"] = balance["cash"] - balance["short_debt"] - balance["long_debt"] - balance["bonds"]
+        payload["net_cash_status"] = "verified"
+        payload["net_cash_formula"] = "货币资金 - 短期借款 - 长期借款 - 应付债券"
+    if base is None or base <= 0 or not shares or shares <= 0:
+        status = "fcff_missing" if base is None else "nonpositive_fcff" if base <= 0 else "insufficient_inputs"
+        return {**payload, "scenarios": [], "sensitivity": [], "status": status, "missing": missing}
+    net_cash = payload["net_cash_CNY"]
+    net_cash_status = payload["net_cash_status"]
     scenarios, sensitivity = dcf_quotes(base, shares, price, net_cash, base_label, growth_basis["anchor"], anchor_year=anchor_year)
     payload["price_comparable"] = net_cash_status == "verified"
+    payload["estimate_comparable"] = bool(price and number(price.get("close")) is not None and price["close"] > 0)
+    payload["comparison_basis"] = "verified_net_cash" if payload["price_comparable"] else "estimate_excluding_unverified_net_cash"
     payload["value_type"] = "equity_value_per_share" if payload["price_comparable"] else "enterprise_value_per_share_before_net_cash"
     if not payload["price_comparable"]:
-        missing.append("净现金未核验；每股值不用于和现价比较")
+        missing.append("净现金未核验，暂不调整；按当前DCF预估值与现价比较")
     return {**payload, "scenarios": scenarios, "sensitivity": sensitivity, "status": "research_hypothesis", "missing": missing}
 
 
@@ -1146,7 +1164,7 @@ def build(asof=None):
         company = {"code": code, "name": name, "annual": annual, "quarterly": quarters,
                    "annual_baseline": {key: records.get(f"{BASELINE_YEAR}-12-31", {}).get(key) for key in ("year", "report_date", *DISPLAY)},
                    "latest": quarters[-1] if quarters else annual[-1],
-                   "dcf": dcf(records, annual, price, shares["shares"] if shares else None), "price": price, "shares": shares,
+                   "dcf": dcf(records, annual, price, shares["shares"] if shares else None, verified=verified_dcf_inputs(code, asof)), "price": price, "shares": shares,
                    "dividend": dividend, "dividends": dividend_observations(code, asof),
                    "provenance": {"fields": sources, "conflicts": conflicts, "qualitative_file": "02_原始资料/verified_qualitative.csv" if evidence else None, "missing": [f"{y}-{field}" for y in YEARS for field in DISPLAY if next((r.get(field) for r in annual if r["year"] == y), None) is None], "unit_convention": "amount CNY; margins/ROE/ROIC percentage points; raw quarter income/cashflow cumulative YTD; 2026 interim not annualized"}}
         prepared.append({"company": company, "annual": annual, "sources": sources, "evidence": evidence})

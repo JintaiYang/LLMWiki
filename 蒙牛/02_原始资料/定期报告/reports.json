@@ -1,0 +1,216 @@
+{
+  "retrieved_at": "2026-12-06T13:08:11.390663+00:00",
+  "stock_id": 7578,
+  "reports": [
+    {
+      "title": "年報2025",
+      "date": "27/04/2026 22:28",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/2026042703201_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042703201_c.pdf",
+      "bytes": 17457904,
+      "sha256": "7560386d02a096a6606731dad737fb2afbde0336b24bac77d180cf2018be51cf",
+      "pages": 323
+    },
+    {
+      "title": "年報2024",
+      "date": "28/04/2025 19:38",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/2025042803458_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042803458_c.pdf",
+      "bytes": 20258731,
+      "sha256": "0241ea5cfa363803d9b74dc4531c841940e8e93b4d3a89c11766b160c7996364",
+      "pages": 319
+    },
+    {
+      "title": "年報2023",
+      "date": "28/04/2024 18:10",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/2024042800026_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0428/2024042800026_c.pdf",
+      "bytes": 12654162,
+      "sha256": "39ce737353fda960c843cbd3f260a5cf5867eafaa91233c0954d7a177f5b1c99",
+      "pages": 335
+    },
+    {
+      "title": "年報2022",
+      "date": "26/04/2023 16:36",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/2023042600662_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0426/2023042600662_c.pdf",
+      "bytes": 9529307,
+      "sha256": "21fa71fb182af11919f06ed5d5928ea50bd935f4ba37c5f9244e21cfed674f88",
+      "pages": 331
+    },
+    {
+      "title": "年報2021",
+      "date": "27/04/2022 16:33",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/2022042700442_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0427/2022042700442_c.pdf",
+      "bytes": 10481498,
+      "sha256": "5a229c57fc7cf9724b1e50eb9535743e41485c37316e778ac789bde6e3f2e6eb",
+      "pages": 355
+    },
+    {
+      "title": "年報2020",
+      "date": "26/04/2021 16:34",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/2021042600433_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0426/2021042600433_c.pdf",
+      "bytes": 14872782,
+      "sha256": "aa1bd62a42bccbc63360b5c767e604b3a36fdb078a20c4f563af5c2a37bdeb07",
+      "pages": 347
+    },
+    {
+      "title": "年報2019",
+      "date": "28/04/2020 16:31",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/2020042800737_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0428/2020042800737_c.pdf",
+      "bytes": 19125732,
+      "sha256": "2b3018a645633ace3d523918519afbe59960fcc42ef0cd0bbfdc9925550fda03",
+      "pages": 363
+    },
+    {
+      "title": "年報2018",
+      "date": "29/04/2019 17:42",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/ltn201904291617_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0429/ltn201904291617_c.pdf",
+      "bytes": 5622496,
+      "sha256": "5d47726fb816bc5c62eb2a01c1dbacae75c3c5de10f1b064be99ea454f1c8105",
+      "pages": 323
+    },
+    {
+      "title": "年報2017",
+      "date": "12/04/2018 16:30",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/ltn20180412242_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0412/ltn20180412242_c.pdf",
+      "bytes": 9989566,
+      "sha256": "513da83b6c44a7310147d6c6b2992a0255751f643437bfe49f0a438268325a57",
+      "pages": 299
+    },
+    {
+      "title": "年報2016",
+      "date": "27/04/2017 17:01",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/ltn20170427881_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0427/ltn20170427881_c.pdf",
+      "bytes": 4928569,
+      "sha256": "01125a5884dba972d3adce40934745d2930dc3e13728ae43aa72ecfaefbd5c7d",
+      "pages": 295
+    },
+    {
+      "title": "年報2015",
+      "date": "29/04/2016 12:03",
+      "kind": "年度报告",
+      "path": "02_原始资料/定期报告/ltn20160429360_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0429/ltn20160429360_c.pdf",
+      "bytes": 5831076,
+      "sha256": "c7045f19bab89a35d8d8093cc9b10dab28c7842a7053f92c7fedd561849d32d9",
+      "pages": 283
+    },
+    {
+      "title": "中期報告 2026",
+      "date": "25/09/2026 16:37",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2026092500456_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0925/2026092500456_c.pdf",
+      "bytes": 4840879,
+      "sha256": "02471dd40230cb2eee2795011a5676174f29d648e96f826f11d0569d1d841fa6",
+      "pages": 119
+    },
+    {
+      "title": "中期報告 2025",
+      "date": "23/09/2025 08:00",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2025092300103_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0923/2025092300103_c.pdf",
+      "bytes": 8822735,
+      "sha256": "5fced581d87e30ed97bb1b9979fcc42c3761cc25cde89735467f92f26a6ad0d4",
+      "pages": 111
+    },
+    {
+      "title": "中期報告 2024",
+      "date": "23/09/2024 16:31",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2024092300439_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0923/2024092300439_c.pdf",
+      "bytes": 3559955,
+      "sha256": "24982c79f139966abb38bd576cecb8ddd569478860fbd847ca84253221e9e051",
+      "pages": 111
+    },
+    {
+      "title": "中期報告 2023",
+      "date": "26/09/2023 16:30",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2023092600286_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0926/2023092600286_c.pdf",
+      "bytes": 5184203,
+      "sha256": "126b9c79615d6767e5aac022f8553b964dcd4abeadbec8f2738d92a0b6962591",
+      "pages": 119
+    },
+    {
+      "title": "中期報告 2022",
+      "date": "26/09/2022 16:44",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2022092600467_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0926/2022092600467_c.pdf",
+      "bytes": 3372643,
+      "sha256": "f58253c527c56217fa51ad75eec0d786840dc41a1455258ac4a04a2c5547852e",
+      "pages": 111
+    },
+    {
+      "title": "中期報告 2021",
+      "date": "28/09/2021 16:31",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2021092800335_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0928/2021092800335_c.pdf",
+      "bytes": 3697462,
+      "sha256": "9345bdbe6dbdf623e41ef1a37fa88dae808760ba90db3de758472fba7ad68ec1",
+      "pages": 123
+    },
+    {
+      "title": "（經修訂）中期報告 2020",
+      "date": "28/09/2020 19:52",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2020092801353_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0928/2020092801353_c.pdf",
+      "bytes": 3180582,
+      "sha256": "164174892a574670983e27c6360cbd6a4547ca6d3adc7589d6b6d81a225465df",
+      "pages": 131
+    },
+    {
+      "title": "中期報告 2020",
+      "date": "28/09/2020 16:42",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2020092800584_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0928/2020092800584_c.pdf",
+      "bytes": 5409081,
+      "sha256": "fdb0892623f08c19343667be686e9c87a92ea216a7babf75a9dfe7be98da3849",
+      "pages": 139
+    },
+    {
+      "title": "中期報告 2019",
+      "date": "27/09/2019 16:37",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/2019092700512_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0927/2019092700512_c.pdf",
+      "bytes": 5409081,
+      "sha256": "fdb0892623f08c19343667be686e9c87a92ea216a7babf75a9dfe7be98da3849",
+      "pages": 139
+    },
+    {
+      "title": "中期報告 2018",
+      "date": "27/09/2018 16:52",
+      "kind": "中期报告",
+      "path": "02_原始资料/定期报告/ltn20180927539_c.pdf",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0927/ltn20180927539_c.pdf",
+      "bytes": 2485081,
+      "sha256": "3f5b58466f2f0248e16fb2fa37734f0e6bd115b37829e8eec87a8520716d499d",
+      "pages": 139
+    }
+  ]
+}

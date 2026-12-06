@@ -1,0 +1,154 @@
+{
+  "passed": 37,
+  "checks": [
+    {
+      "name": "Q4以全年减前三季度计算",
+      "passed": true
+    },
+    {
+      "name": "Q1单季等于Q1累计",
+      "passed": true
+    },
+    {
+      "name": "全部35期存量指标不差分不累加",
+      "passed": true
+    },
+    {
+      "name": "TTM净利匹配既有Decimal模型",
+      "passed": true
+    },
+    {
+      "name": "最新财务读入与头部金额",
+      "passed": true
+    },
+    {
+      "name": "8期年报境内外合计对账及2018同口径纠正",
+      "passed": true
+    },
+    {
+      "name": "部分地区小计不冒充完整地区增长率",
+      "passed": true
+    },
+    {
+      "name": "2023H1正文境外总额与境内补集同口径复算",
+      "passed": true
+    },
+    {
+      "name": "年报地区收入和YoY展示",
+      "passed": true
+    },
+    {
+      "name": "境内外收入与YoY双轴曲线",
+      "passed": true
+    },
+    {
+      "name": "半年报独立序列及未分配地区曲线断点",
+      "passed": true
+    },
+    {
+      "name": "2023H1真实地区×业务交叉金额",
+      "passed": true
+    },
+    {
+      "name": "2022H1交叉金额和原文同比",
+      "passed": true
+    },
+    {
+      "name": "最新未披露交叉项明确缺失不按占比分摊",
+      "passed": true
+    },
+    {
+      "name": "地区CSV覆盖17期并保留缺失及口径",
+      "passed": true
+    },
+    {
+      "name": "单季切换实际金额",
+      "passed": true
+    },
+    {
+      "name": "TTM切换实际金额",
+      "passed": true
+    },
+    {
+      "name": "年报单季为Q4",
+      "passed": true
+    },
+    {
+      "name": "分组、搜索及空态",
+      "passed": true
+    },
+    {
+      "name": "图表放大及关闭",
+      "passed": true
+    },
+    {
+      "name": "独立业务报告期及单位",
+      "passed": true
+    },
+    {
+      "name": "桑基图年度选择",
+      "passed": true
+    },
+    {
+      "name": "基准DCF与既有Decimal模型对照",
+      "passed": true
+    },
+    {
+      "name": "现金转化降低时价值下降",
+      "passed": true
+    },
+    {
+      "name": "历史财报切换保留自定义估值假设",
+      "passed": true
+    },
+    {
+      "name": "终值边界校验与情景恢复",
+      "passed": true
+    },
+    {
+      "name": "CSV下载包含35报告期及72指标",
+      "passed": true
+    },
+    {
+      "name": "全部本地来源链接可读取",
+      "passed": true
+    },
+    {
+      "name": "早期无业务/完整年报时明确缺失",
+      "passed": true
+    },
+    {
+      "name": "1440px布局无页面横溢",
+      "passed": true
+    },
+    {
+      "name": "768px布局无页面横溢",
+      "passed": true
+    },
+    {
+      "name": "390px布局无页面横溢",
+      "passed": true
+    },
+    {
+      "name": "320px布局无页面横溢",
+      "passed": true
+    },
+    {
+      "name": "URL保留财务上下文",
+      "passed": true
+    },
+    {
+      "name": "敏感性百分比格式无浮点尾数",
+      "passed": true
+    },
+    {
+      "name": "浏览器无JavaScript运行错误",
+      "passed": true
+    },
+    {
+      "name": "缺失不补零，负基数不冒充增长率",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

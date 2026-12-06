@@ -2781,17 +2781,81 @@
       "status": "derived_trend_assumption",
       "method": "2022-2025 revenue CAGR clipped to mature-industry bounds; not a cash-flow average"
     },
-    "net_cash_CNY": null,
-    "net_cash_status": "not_verified",
-    "price_comparable": false,
-    "assumptions": "现金流基数直接取最新完整年报 2025A 的 FCFF，不使用多年度均值或中位数；该年 FCFF 缺失或非正时，回退到同年 owner FCF = 经营现金流 - 资本开支，并使用成本权益率代理。同年回退现金流仍缺失或非正时，不借用旧年现金流外推。owner FCF 未加入净借款，且未区分维持性与扩张性资本开支，不等同于严格 FCFE 或 Buffett owner earnings。起始增长仍以 2022A-2025A 营收 CAGR 为趋势假设，限制在 -5% 至 6%，不是现金流平均；悲观下调 5 个百分点、乐观上调 3 个百分点，情景限制在 -10% 至 8%。趋势缺失时回退 3% 并标记默认假设。预测期 5 年，年度增长线性收敛到永续增长率。净现金仅使用同一年报，货币资金、短期借款、长期借款和应付债券均有明确数字时才计入，空单元格不写成 0。",
-    "value_type": "enterprise_value_per_share_before_net_cash",
+    "net_cash_CNY": 9570051624.09,
+    "net_cash_status": "verified",
+    "price_comparable": true,
+    "estimate_comparable": true,
+    "assumptions": "所有公司统一使用最新完整年报 2025A 的企业自由现金流 FCFF = 调整后EBIT × (1 - 税率) + 折旧摊销 - 资本开支 - 经营性营运资金增加额，以WACC折现。现金流基数不使用多年均值或中位数，不使用经营现金流减资本开支替代。最新年FCFF缺失或非正时不外推价值，也不使用旧年度正值。经营现金流及简化FCF仅供报表对照，财务公司同业存款及成员单位存款变动不直接作为FCFF基数。起始增长仍以 2022A-2025A 营收 CAGR 为趋势假设，限制在 -5% 至 6%，不是现金流平均；悲观下调 5 个百分点、乐观上调 3 个百分点，情景限制在 -10% 至 8%。趋势缺失时回退 3% 并标记默认假设。预测期 5 年，年度增长线性收敛到永续增长率。净现金仅使用同一年报，空债务字段不写成0。采用原文核验输入时，另外扣除一年内到期的非流动负债与租赁负债。货币资金未另扣受限和经营必需资金，此处为模型简化净现金，不等于可分配超额现金。尚未核验净现金时，按用户指定使用未调整净现金的预估值判断价格。",
+    "input_verification": {
+      "code": "600809",
+      "name": "山西汾酒",
+      "report_date": "2025-12-31",
+      "source_date": "2026-04-23",
+      "source_file": "02_原始资料/03_公司披露/2025年报/600809.pdf",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202604221821466497_1.pdf",
+      "sha256": "f824fbe77c0bf415d14b55fe951cc9fa27e326d700535d70e03a4ee009d47e6a",
+      "fields": {
+        "cash": {
+          "value": 9766895738.57,
+          "page": 49,
+          "line": "货币资金注释19,766,895,738.576,284,730,706.32",
+          "basis": "reported_amount"
+        },
+        "short_debt": {
+          "value": 0,
+          "page": 50,
+          "line": "短期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "long_debt": {
+          "value": 0,
+          "page": 50,
+          "line": "长期借款",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "bonds": {
+          "value": 0,
+          "page": 50,
+          "line": "应付债券",
+          "basis": "explicit_report_row_empty_current_column"
+        },
+        "current_debt": {
+          "value": 189055887.22,
+          "page": 50,
+          "line": "一年内到期的非流动负债注释43189,055,887.22360,020,121.83",
+          "basis": "reported_amount"
+        },
+        "lease_debt": {
+          "value": 7788227.26,
+          "page": 50,
+          "line": "租赁负债注释477,788,227.26185,964,451.33",
+          "basis": "reported_amount"
+        },
+        "cfo": {
+          "value": 9013519822.15,
+          "page": 57,
+          "line": "经营活动产生的现金流量净额9,013,519,822.1512,172,323,337.21",
+          "basis": "reported_amount_matches_snapshot"
+        },
+        "capex": {
+          "value": 1194271115.52,
+          "page": 57,
+          "line": "购建固定资产、无形资产和其他长期资产支付的现金1,194,271,115.52637,684,605.31",
+          "basis": "reported_amount_matches_snapshot"
+        }
+      },
+      "net_cash_CNY": 9570051624.09,
+      "additional_debt_CNY": 196844114.48
+    },
+    "net_cash_formula": "货币资金 - 短期借款 - 长期借款 - 应付债券 - 一年内到期的非流动负债 - 租赁负债",
+    "comparison_basis": "verified_net_cash",
+    "value_type": "equity_value_per_share",
     "scenarios": [
       {
         "name": "悲观",
-        "value_per_share": 68.78,
-        "upside": null,
-        "margin_of_safety": null,
+        "value_per_share": 76.62,
+        "upside": -0.3379,
+        "margin_of_safety": -0.5104,
         "assumptions": {
           "growth": 0.009999999999999995,
           "terminal_growth": 0.01,
@@ -2844,20 +2908,20 @@
           "projected_fcff_pv_CNY": 31571329035.360043,
           "terminal_value_CNY": 88184532808.1329,
           "terminal_value_pv_CNY": 52333228109.21,
-          "net_cash_CNY": null,
-          "equity_value_CNY": 83904557144.57004,
+          "net_cash_CNY": 9570051624.09,
+          "equity_value_CNY": 93474608768.66003,
           "shares": 1219964222.0,
           "base_cash_flow_CNY": 8307381895.501987,
           "discount_rate": 0.11,
           "terminal_growth": 0.01,
-          "value_per_share": 68.77624411560001
+          "value_per_share": 76.62077877613368
         }
       },
       {
         "name": "基准",
-        "value_per_share": 101.36,
-        "upside": null,
-        "margin_of_safety": null,
+        "value_per_share": 109.21,
+        "upside": -0.0563,
+        "margin_of_safety": -0.0597,
         "assumptions": {
           "growth": 0.06,
           "terminal_growth": 0.02,
@@ -2910,20 +2974,20 @@
           "projected_fcff_pv_CNY": 36383923809.465164,
           "terminal_value_CNY": 137394384916.45541,
           "terminal_value_pv_CNY": 87276714353.31737,
-          "net_cash_CNY": null,
-          "equity_value_CNY": 123660638162.78253,
+          "net_cash_CNY": 9570051624.09,
+          "equity_value_CNY": 133230689786.87253,
           "shares": 1219964222.0,
           "base_cash_flow_CNY": 8307381895.501987,
           "discount_rate": 0.095,
           "terminal_growth": 0.02,
-          "value_per_share": 101.36415145032223
+          "value_per_share": 109.20868611085591
         }
       },
       {
         "name": "乐观",
-        "value_per_share": 131.77,
-        "upside": null,
-        "margin_of_safety": null,
+        "value_per_share": 139.61,
+        "upside": 0.2063,
+        "margin_of_safety": 0.171,
         "assumptions": {
           "growth": 0.08,
           "terminal_growth": 0.025,
@@ -2976,13 +3040,13 @@
           "projected_fcff_pv_CNY": 38954295990.80958,
           "terminal_value_CNY": 183137211443.18698,
           "terminal_value_pv_CNY": 121794564304.09813,
-          "net_cash_CNY": null,
-          "equity_value_CNY": 160748860294.9077,
+          "net_cash_CNY": 9570051624.09,
+          "equity_value_CNY": 170318911918.9977,
           "shares": 1219964222.0,
           "base_cash_flow_CNY": 8307381895.501987,
           "discount_rate": 0.085,
           "terminal_growth": 0.025,
-          "value_per_share": 131.76522507469707
+          "value_per_share": 139.60975973523074
         }
       }
     ],
@@ -2995,9 +3059,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 99.11,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 106.95,
+        "upside": -0.0758,
+        "margin_of_safety": -0.0821
       },
       {
         "discount_rate": 0.08,
@@ -3007,9 +3074,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 110.12,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 117.97,
+        "upside": 0.0193,
+        "margin_of_safety": 0.0189
       },
       {
         "discount_rate": 0.08,
@@ -3019,9 +3089,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 121.13,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 128.98,
+        "upside": 0.1145,
+        "margin_of_safety": 0.1027
       },
       {
         "discount_rate": 0.08,
@@ -3031,9 +3104,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 114.17,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 122.01,
+        "upside": 0.0543,
+        "margin_of_safety": 0.0515
       },
       {
         "discount_rate": 0.08,
@@ -3043,9 +3119,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 126.85,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 134.7,
+        "upside": 0.1639,
+        "margin_of_safety": 0.1408
       },
       {
         "discount_rate": 0.08,
@@ -3055,9 +3134,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 139.54,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 147.38,
+        "upside": 0.2735,
+        "margin_of_safety": 0.2148
       },
       {
         "discount_rate": 0.08,
@@ -3067,9 +3149,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 135.24,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 143.09,
+        "upside": 0.2364,
+        "margin_of_safety": 0.1912
       },
       {
         "discount_rate": 0.08,
@@ -3079,9 +3164,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 150.27,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 158.11,
+        "upside": 0.3662,
+        "margin_of_safety": 0.2681
       },
       {
         "discount_rate": 0.08,
@@ -3091,9 +3179,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 165.3,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 173.14,
+        "upside": 0.4961,
+        "margin_of_safety": 0.3316
       },
       {
         "discount_rate": 0.09,
@@ -3103,9 +3194,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 86.64,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 94.48,
+        "upside": -0.1836,
+        "margin_of_safety": -0.2249
       },
       {
         "discount_rate": 0.09,
@@ -3115,9 +3209,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 96.26,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 104.11,
+        "upside": -0.1004,
+        "margin_of_safety": -0.1116
       },
       {
         "discount_rate": 0.09,
@@ -3127,9 +3224,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 105.89,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 113.73,
+        "upside": -0.0172,
+        "margin_of_safety": -0.0175
       },
       {
         "discount_rate": 0.09,
@@ -3139,9 +3239,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 97.78,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 105.63,
+        "upside": -0.0873,
+        "margin_of_safety": -0.0957
       },
       {
         "discount_rate": 0.09,
@@ -3151,9 +3254,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 108.65,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 116.49,
+        "upside": 0.0066,
+        "margin_of_safety": 0.0065
       },
       {
         "discount_rate": 0.09,
@@ -3163,9 +3269,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 119.51,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 127.35,
+        "upside": 0.1004,
+        "margin_of_safety": 0.0913
       },
       {
         "discount_rate": 0.09,
@@ -3175,9 +3284,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 112.63,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 120.48,
+        "upside": 0.041,
+        "margin_of_safety": 0.0394
       },
       {
         "discount_rate": 0.09,
@@ -3187,9 +3299,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 125.15,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 132.99,
+        "upside": 0.1492,
+        "margin_of_safety": 0.1298
       },
       {
         "discount_rate": 0.09,
@@ -3199,9 +3314,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 137.66,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 145.51,
+        "upside": 0.2573,
+        "margin_of_safety": 0.2047
       },
       {
         "discount_rate": 0.1,
@@ -3211,9 +3329,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 76.94,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 84.78,
+        "upside": -0.2674,
+        "margin_of_safety": -0.365
       },
       {
         "discount_rate": 0.1,
@@ -3223,9 +3344,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 85.49,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 93.33,
+        "upside": -0.1935,
+        "margin_of_safety": -0.24
       },
       {
         "discount_rate": 0.1,
@@ -3235,9 +3359,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 94.04,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 101.88,
+        "upside": -0.1197,
+        "margin_of_safety": -0.1359
       },
       {
         "discount_rate": 0.1,
@@ -3247,9 +3374,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 85.49,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 93.34,
+        "upside": -0.1935,
+        "margin_of_safety": -0.2399
       },
       {
         "discount_rate": 0.1,
@@ -3259,9 +3389,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 94.99,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 102.84,
+        "upside": -0.1114,
+        "margin_of_safety": -0.1254
       },
       {
         "discount_rate": 0.1,
@@ -3271,9 +3404,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 104.49,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 112.34,
+        "upside": -0.0293,
+        "margin_of_safety": -0.0302
       },
       {
         "discount_rate": 0.1,
@@ -3283,9 +3419,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 96.49,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 104.33,
+        "upside": -0.0985,
+        "margin_of_safety": -0.1092
       },
       {
         "discount_rate": 0.1,
@@ -3295,9 +3434,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 107.21,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 115.05,
+        "upside": -0.0058,
+        "margin_of_safety": -0.0059
       },
       {
         "discount_rate": 0.1,
@@ -3307,9 +3449,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 117.93,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 125.77,
+        "upside": 0.0868,
+        "margin_of_safety": 0.0799
       },
       {
         "discount_rate": 0.11,
@@ -3319,9 +3464,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 69.18,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 77.03,
+        "upside": -0.3344,
+        "margin_of_safety": -0.5025
       },
       {
         "discount_rate": 0.11,
@@ -3331,9 +3479,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 76.87,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 84.71,
+        "upside": -0.268,
+        "margin_of_safety": -0.3661
       },
       {
         "discount_rate": 0.11,
@@ -3343,9 +3494,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 84.56,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 92.4,
+        "upside": -0.2016,
+        "margin_of_safety": -0.2525
       },
       {
         "discount_rate": 0.11,
@@ -3355,9 +3509,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 75.94,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 83.78,
+        "upside": -0.276,
+        "margin_of_safety": -0.3813
       },
       {
         "discount_rate": 0.11,
@@ -3367,9 +3524,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 84.38,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 92.22,
+        "upside": -0.2031,
+        "margin_of_safety": -0.2549
       },
       {
         "discount_rate": 0.11,
@@ -3379,9 +3539,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 92.81,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 100.66,
+        "upside": -0.1302,
+        "margin_of_safety": -0.1497
       },
       {
         "discount_rate": 0.11,
@@ -3391,9 +3554,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 84.38,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 92.22,
+        "upside": -0.2031,
+        "margin_of_safety": -0.2549
       },
       {
         "discount_rate": 0.11,
@@ -3403,9 +3569,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 93.76,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 101.6,
+        "upside": -0.1221,
+        "margin_of_safety": -0.1391
       },
       {
         "discount_rate": 0.11,
@@ -3415,9 +3584,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 103.13,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 110.98,
+        "upside": -0.0411,
+        "margin_of_safety": -0.0428
       },
       {
         "discount_rate": 0.12,
@@ -3427,9 +3599,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 62.84,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 70.68,
+        "upside": -0.3893,
+        "margin_of_safety": -0.6373
       },
       {
         "discount_rate": 0.12,
@@ -3439,9 +3614,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 69.82,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 77.66,
+        "upside": -0.3289,
+        "margin_of_safety": -0.4901
       },
       {
         "discount_rate": 0.12,
@@ -3451,9 +3629,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 76.8,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 84.65,
+        "upside": -0.2686,
+        "margin_of_safety": -0.3672
       },
       {
         "discount_rate": 0.12,
@@ -3463,9 +3644,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 68.3,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 76.14,
+        "upside": -0.3421,
+        "margin_of_safety": -0.52
       },
       {
         "discount_rate": 0.12,
@@ -3475,9 +3659,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 75.88,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 83.73,
+        "upside": -0.2765,
+        "margin_of_safety": -0.3822
       },
       {
         "discount_rate": 0.12,
@@ -3487,9 +3674,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 83.47,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 91.32,
+        "upside": -0.2109,
+        "margin_of_safety": -0.2673
       },
       {
         "discount_rate": 0.12,
@@ -3499,9 +3689,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 0.9,
         "rate_kind": "WACC",
-        "value_per_share": 74.96,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 7476643705.951789,
+        "value_per_share": 82.81,
+        "upside": -0.2845,
+        "margin_of_safety": -0.3976
       },
       {
         "discount_rate": 0.12,
@@ -3511,9 +3704,12 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.0,
         "rate_kind": "WACC",
-        "value_per_share": 83.29,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 8307381895.501987,
+        "value_per_share": 91.14,
+        "upside": -0.2125,
+        "margin_of_safety": -0.2698
       },
       {
         "discount_rate": 0.12,
@@ -3523,15 +3719,16 @@
         "growth": 0.06,
         "cash_flow_multiplier": 1.1,
         "rate_kind": "WACC",
-        "value_per_share": 91.62,
-        "upside": null,
-        "margin_of_safety": null
+        "base_year": 2025,
+        "base_cash_flow_CNY": 8307381895.501987,
+        "effective_base_cash_flow_CNY": 9138120085.052187,
+        "value_per_share": 99.47,
+        "upside": -0.1405,
+        "margin_of_safety": -0.1635
       }
     ],
     "status": "research_hypothesis",
-    "missing": [
-      "净现金未核验；每股值不用于和现价比较"
-    ]
+    "missing": []
   },
   "price": {
     "close": 115.73,
@@ -22300,17 +22497,17 @@
     "rank": 3
   },
   "style": {
-    "id": "missing",
-    "label": "DCF估值待核验",
-    "tone": "warn",
-    "order": 8,
+    "id": "quality_rich",
+    "label": "质优不便宜",
+    "tone": "blue",
+    "order": 2,
     "pe": 11.52887984015008,
-    "reason": "2025A 单年现金流DCF；基准101.36元（未核验为可比股权价值）；现价 115.73元；安全边际 不可比；净现金 未核验；V5财务分 91.24；经营韧性得分率 100.0%。仅以可比的基准DCF判断价格，不使用PE或股息率替代。",
-    "basis": "latest_annual_dcf",
+    "reason": "2025A 单年FCFF/WACC估值；基准预估109.21元；现价 115.73元；预估安全边际 -5.97%；净现金 已核验并调整；V5财务分 91.24；经营韧性得分率 100.0%。不以经营现金流减资本开支替代FCFF。",
+    "basis": "latest_annual_fcff_dcf_estimate",
     "base_year": 2025,
-    "value_per_share": null,
-    "margin_of_safety": null,
-    "upside": null,
+    "value_per_share": 109.21,
+    "margin_of_safety": -0.059701492537313605,
+    "upside": -0.05633802816901412,
     "price_date": "2026-10-09"
   }
 }

@@ -1,0 +1,460 @@
+{
+  "retrieved_at": "2026-12-06T09:07:18.595127+00:00",
+  "akshare_version": "1.16.99",
+  "task": "report_index",
+  "params": {
+    "function": "stock_zh_a_disclosure_report_cninfo",
+    "keyword": "年度报告"
+  },
+  "columns": [
+    "代码",
+    "简称",
+    "公告标题",
+    "公告时间",
+    "公告链接"
+  ],
+  "records": [
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年半<em>年度报告</em>",
+      "公告时间": "2026-08-21 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225485220&orgId=9900022995&announcementTime=2026-08-21 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年半<em>年度报告</em>摘要",
+      "公告时间": "2026-08-21 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225485219&orgId=9900022995&announcementTime=2026-08-21 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年<em>年度报告</em>",
+      "公告时间": "2026-03-28 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225042507&orgId=9900022995&announcementTime=2026-03-28 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年<em>年度报告</em>摘要",
+      "公告时间": "2026-03-28 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225042506&orgId=9900022995&announcementTime=2026-03-28 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "独立董事<em>年报</em>工作制度（2025年12月）",
+      "公告时间": "2025-12-10 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224861303&orgId=9900022995&announcementTime=2025-12-10 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "<em>年报</em>信息披露重大差错责任追究制度（2025年12月）",
+      "公告时间": "2025-12-10 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224861301&orgId=9900022995&announcementTime=2025-12-10 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>监事会决议公告",
+      "公告时间": "2025-08-21 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224525616&orgId=9900022995&announcementTime=2025-08-21 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>董事会决议公告",
+      "公告时间": "2025-08-21 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224525615&orgId=9900022995&announcementTime=2025-08-21 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年半<em>年度报告</em>摘要",
+      "公告时间": "2025-08-21 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224525614&orgId=9900022995&announcementTime=2025-08-21 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年半<em>年度报告</em>",
+      "公告时间": "2025-08-21 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224525611&orgId=9900022995&announcementTime=2025-08-21 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年<em>年度报告</em>摘要",
+      "公告时间": "2025-03-20 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1222845045&orgId=9900022995&announcementTime=2025-03-20 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年<em>年度报告</em>摘要（英文版）",
+      "公告时间": "2025-03-20 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1222845029&orgId=9900022995&announcementTime=2025-03-20 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年<em>年度报告</em>",
+      "公告时间": "2025-03-20 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1222845025&orgId=9900022995&announcementTime=2025-03-20 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>监事会决议公告",
+      "公告时间": "2024-08-03 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220788956&orgId=9900022995&announcementTime=2024-08-03 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>董事会决议公告",
+      "公告时间": "2024-08-03 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220788953&orgId=9900022995&announcementTime=2024-08-03 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年半<em>年度报告</em>摘要",
+      "公告时间": "2024-08-03 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220788952&orgId=9900022995&announcementTime=2024-08-03 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年半<em>年度报告</em>",
+      "公告时间": "2024-08-03 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220788951&orgId=9900022995&announcementTime=2024-08-03 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "关于对牧原食品股份有限公司2023年<em>年报</em>的问询函的专项说明",
+      "公告时间": "2024-05-28 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220174077&orgId=9900022995&announcementTime=2024-05-28 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "关于对《深圳证券交易所关于对牧原食品股份有限公司的2023年<em>年报</em>问询函》的回复",
+      "公告时间": "2024-05-28 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1220174076&orgId=9900022995&announcementTime=2024-05-28 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2023年<em>年度报告</em>摘要（英文版）",
+      "公告时间": "2024-04-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1219861318&orgId=9900022995&announcementTime=2024-04-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2023年<em>年度报告</em>摘要",
+      "公告时间": "2024-04-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1219861315&orgId=9900022995&announcementTime=2024-04-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2023年<em>年度报告</em>",
+      "公告时间": "2024-04-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1219861302&orgId=9900022995&announcementTime=2024-04-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "独立董事<em>年报</em>工作制度（2024年4月）",
+      "公告时间": "2024-04-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1219861281&orgId=9900022995&announcementTime=2024-04-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2023年半<em>年度报告</em>摘要",
+      "公告时间": "2023-08-18 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1217563348&orgId=9900022995&announcementTime=2023-08-18 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>监事会决议公告",
+      "公告时间": "2023-08-18 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1217563344&orgId=9900022995&announcementTime=2023-08-18 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2023年半<em>年度报告</em>",
+      "公告时间": "2023-08-18 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1217563343&orgId=9900022995&announcementTime=2023-08-18 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>董事会决议公告",
+      "公告时间": "2023-08-18 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1217563339&orgId=9900022995&announcementTime=2023-08-18 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2022年<em>年度报告</em>",
+      "公告时间": "2023-04-28 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1216647248&orgId=9900022995&announcementTime=2023-04-28 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2022年<em>年度报告</em>摘要",
+      "公告时间": "2023-04-28 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1216647224&orgId=9900022995&announcementTime=2023-04-28 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2022年<em>年度报告</em>摘要（英文版）",
+      "公告时间": "2023-04-28 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1216647221&orgId=9900022995&announcementTime=2023-04-28 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2022年半<em>年度报告</em>",
+      "公告时间": "2022-08-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1214469634&orgId=9900022995&announcementTime=2022-08-31 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2022年半<em>年度报告</em>摘要",
+      "公告时间": "2022-08-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1214469616&orgId=9900022995&announcementTime=2022-08-31 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>监事会决议公告",
+      "公告时间": "2022-08-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1214469570&orgId=9900022995&announcementTime=2022-08-31 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>董事会决议公告",
+      "公告时间": "2022-08-31 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1214469567&orgId=9900022995&announcementTime=2022-08-31 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "中兴华会计师事务所关于对牧原食品股份有限公司2021年<em>年报</em>的问询函专项回复",
+      "公告时间": "2022-06-01 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1213573826&orgId=9900022995&announcementTime=2022-06-01 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "关于《深圳证券交易所关于对牧原食品股份有限公司2021年<em>年报</em>的问询函》的回复",
+      "公告时间": "2022-06-01 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1213573825&orgId=9900022995&announcementTime=2022-06-01 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2021年<em>年度报告</em>",
+      "公告时间": "2022-04-30 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1213254727&orgId=9900022995&announcementTime=2022-04-30 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2021年<em>年度报告</em>摘要",
+      "公告时间": "2022-04-30 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1213254702&orgId=9900022995&announcementTime=2022-04-30 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2021年<em>年度报告</em>摘要（英文版）",
+      "公告时间": "2022-04-30 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1213254701&orgId=9900022995&announcementTime=2022-04-30 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "<em>年报</em>信息披露重大差错责任追究制度（2021年9月）",
+      "公告时间": "2021-09-14 07:46:02",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1211047345&orgId=9900022995&announcementTime=2021-09-14 07:46:02"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "独立董事<em>年报</em>工作制度（2021年9月）",
+      "公告时间": "2021-09-14 07:46:02",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1211047344&orgId=9900022995&announcementTime=2021-09-14 07:46:02"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2021年半<em>年度报告</em>",
+      "公告时间": "2021-08-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1210874453&orgId=9900022995&announcementTime=2021-08-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>监事会决议公告",
+      "公告时间": "2021-08-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1210874449&orgId=9900022995&announcementTime=2021-08-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "半<em>年报</em>董事会决议公告",
+      "公告时间": "2021-08-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1210874448&orgId=9900022995&announcementTime=2021-08-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2021年半<em>年度报告</em>摘要",
+      "公告时间": "2021-08-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1210874445&orgId=9900022995&announcementTime=2021-08-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2020年<em>年度报告</em>",
+      "公告时间": "2021-04-30 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1209868216&orgId=9900022995&announcementTime=2021-04-30 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2020年<em>年度报告</em>摘要",
+      "公告时间": "2021-04-30 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1209868179&orgId=9900022995&announcementTime=2021-04-30 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2020年半<em>年度报告</em>",
+      "公告时间": "2020-07-18 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1208044798&orgId=9900022995&announcementTime=2020-07-18 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2020年半<em>年度报告</em>摘要",
+      "公告时间": "2020-07-18 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1208044797&orgId=9900022995&announcementTime=2020-07-18 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "关于对公司2019年<em>年报</em>的问询函专项回复",
+      "公告时间": "2020-07-10 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1208018804&orgId=9900022995&announcementTime=2020-07-10 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "关于《深圳证券交易所关于对牧原食品股份有限公司2019年<em>年报</em>的问询函》的回复",
+      "公告时间": "2020-07-08 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1208012845&orgId=9900022995&announcementTime=2020-07-08 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2019年<em>年度报告</em>",
+      "公告时间": "2020-02-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1207325910&orgId=9900022995&announcementTime=2020-02-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2019年<em>年度报告</em>摘要",
+      "公告时间": "2020-02-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1207325909&orgId=9900022995&announcementTime=2020-02-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2019年半<em>年度报告</em>",
+      "公告时间": "2019-08-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1206577377&orgId=9900022995&announcementTime=2019-08-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2019年半<em>年度报告</em>摘要",
+      "公告时间": "2019-08-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1206577376&orgId=9900022995&announcementTime=2019-08-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "关于《深圳证券交易所关于对牧原食品股份有限公司2018年<em>年报</em>的问询函》的回复",
+      "公告时间": "2019-05-06 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1206196554&orgId=9900022995&announcementTime=2019-05-06 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2018年<em>年度报告</em>",
+      "公告时间": "2019-03-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1205942697&orgId=9900022995&announcementTime=2019-03-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2018年<em>年度报告</em>摘要",
+      "公告时间": "2019-03-27 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1205942696&orgId=9900022995&announcementTime=2019-03-27 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "关于《深圳证券交易所关于对牧原食品股份有限公司2018年半<em>年报</em>的问询函》的回复",
+      "公告时间": "2018-09-29 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1205478229&orgId=9900022995&announcementTime=2018-09-29 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2018年半<em>年度报告</em>",
+      "公告时间": "2018-08-15 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1205287566&orgId=9900022995&announcementTime=2018-08-15 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2018年半<em>年度报告</em>摘要",
+      "公告时间": "2018-08-15 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1205287565&orgId=9900022995&announcementTime=2018-08-15 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2017年<em>年度报告</em>",
+      "公告时间": "2018-02-10 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1204411631&orgId=9900022995&announcementTime=2018-02-10 00:00:00"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2017年<em>年度报告</em>摘要",
+      "公告时间": "2018-02-10 00:00:00",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1204411576&orgId=9900022995&announcementTime=2018-02-10 00:00:00"
+    }
+  ],
+  "sha256": "be4d84db6d7848842ada350b1d9c42f79c7aea2682b9e7ec6cfbede2c26451a5"
+}

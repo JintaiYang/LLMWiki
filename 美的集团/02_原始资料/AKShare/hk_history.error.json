@@ -1,0 +1,6 @@
+{
+  "retrieved_at": "2026-12-06T05:54:29.223028+00:00",
+  "akshare_version": "1.16.99",
+  "task": "hk_history",
+  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+}

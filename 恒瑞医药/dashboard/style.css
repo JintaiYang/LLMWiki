@@ -1,0 +1,14 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #f3f7f8; color: #172226; font: 16px/1.5 "Songti SC", serif; }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+h1, h2 { font-weight: 600; }
+section { background: #fff; border: 1px solid #d5e3e8; border-radius: 12px; padding: 16px; margin: 16px 0; }
+.controls, label { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+input, select, button { font: inherit; padding: 6px 8px; }
+a { color: #0b5f73; }
+#search-empty, #valuation-status, #pharma-note { color: #8a3b2c; }
+@media (max-width: 800px) {
+  main { padding: 12px; }
+  section { padding: 12px; }
+  canvas { max-width: 100%; }
+}

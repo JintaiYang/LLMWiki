@@ -1,0 +1,75 @@
+{
+  "retrieved_at": "2026-12-06T09:07:19.962638+00:00",
+  "akshare_version": "1.16.99",
+  "task": "quarter_index",
+  "params": {
+    "function": "stock_zh_a_disclosure_report_cninfo",
+    "keyword": "季度报告"
+  },
+  "columns": [
+    "代码",
+    "简称",
+    "公告标题",
+    "公告时间",
+    "公告链接"
+  ],
+  "records": [
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年第三<em>季度</em><em>报告</em>（更正后）",
+      "公告时间": "2026-12-04",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225706704&orgId=9900022995&announcementTime=2026-12-04"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "关于2026年第三<em>季度</em><em>报告</em>的更正公告",
+      "公告时间": "2026-12-04",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225706703&orgId=9900022995&announcementTime=2026-12-04"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年三<em>季度</em><em>报告</em>",
+      "公告时间": "2026-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225639870&orgId=9900022995&announcementTime=2026-10-30"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2026年一<em>季度</em><em>报告</em>",
+      "公告时间": "2026-04-22",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1225136604&orgId=9900022995&announcementTime=2026-04-22"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年三<em>季度</em><em>报告</em>",
+      "公告时间": "2025-10-31",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1224777271&orgId=9900022995&announcementTime=2025-10-31"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2025年一<em>季度</em><em>报告</em>",
+      "公告时间": "2025-04-25",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1223272850&orgId=9900022995&announcementTime=2025-04-25"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年三<em>季度</em><em>报告</em>",
+      "公告时间": "2024-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1221558041&orgId=9900022995&announcementTime=2024-10-30"
+    },
+    {
+      "代码": "002714",
+      "简称": "牧原股份",
+      "公告标题": "2024年一<em>季度</em><em>报告</em>",
+      "公告时间": "2024-04-27",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002714&announcementId=1219861327&orgId=9900022995&announcementTime=2024-04-27"
+    }
+  ],
+  "sha256": "66d7f1271199cb8456f4005f21ef1698241dece4fc3ce9e2b3c1b638e260a05b"
+}

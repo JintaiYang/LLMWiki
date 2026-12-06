@@ -1,0 +1,320 @@
+{
+  "company": "美的集团",
+  "tickers": [
+    "000333.SZ",
+    "0300.HK"
+  ],
+  "fy": 2025,
+  "period_end": "2025-12-31",
+  "c0": 42204041000,
+  "cash_cagr_5y": 0.1054041419359315,
+  "net_cash": 20377923000,
+  "shares_end": 7597145000,
+  "shares_date": "2025-12-31",
+  "scenarios": {
+    "悲观": {
+      "g": 0.04,
+      "g_term": 0.015,
+      "r": 0.09,
+      "result": {
+        "explicit_pv": 328953463596.10846,
+        "terminal_value": 845458331307.6017,
+        "terminal_pv": 357130735924.32666,
+        "equity_value": 706462122520.435,
+        "per_share": 92.99047504298457,
+        "terminal_weight": 0.505520005305021
+      }
+    },
+    "基准": {
+      "g": 0.08,
+      "g_term": 0.025,
+      "r": 0.08,
+      "result": {
+        "explicit_pv": 422040410000.0,
+        "terminal_value": 1698058965060.8413,
+        "terminal_pv": 786529854999.9999,
+        "equity_value": 1228948188000.0,
+        "per_share": 161.76447705026033,
+        "terminal_weight": 0.6400024530570363
+      }
+    },
+    "乐观": {
+      "g": 0.12,
+      "g_term": 0.03,
+      "r": 0.07,
+      "result": {
+        "explicit_pv": 547233149291.1742,
+        "terminal_value": 3375293136961.9434,
+        "terminal_pv": 1715827876921.7742,
+        "equity_value": 2283438949212.948,
+        "per_share": 300.56540308404647,
+        "terminal_weight": 0.7514227071904781
+      }
+    }
+  },
+  "reverse_growth": {
+    "a": 0.008261564173525637,
+    "h": -0.002097693169896331
+  },
+  "price": {
+    "as_of": "2026-12-06",
+    "cutoff": "2026-12-04",
+    "rule": "不晚于 2026-12-04 的最后一条不复权收盘",
+    "akshare_a_error": "02_原始资料/AKShare/a_history.error.json",
+    "akshare_h_error": "02_原始资料/AKShare/hk_history.error.json",
+    "a": {
+      "date": "2026-12-04",
+      "open": 90.76,
+      "close": 93.56,
+      "high": 93.98,
+      "low": 90.08,
+      "currency": "CNY",
+      "source": "02_原始资料/AKShare/a_history_tencent.json"
+    },
+    "h": {
+      "date": "2026-12-04",
+      "open": 98.95,
+      "close": 101.1,
+      "high": 101.1,
+      "low": 98.3,
+      "currency": "HKD",
+      "source": "02_原始资料/AKShare/hk_history_tencent.json"
+    },
+    "fx": {
+      "date": "2026-12-04",
+      "raw_hkd_quote": 85.596,
+      "hkd_cny": 0.85596,
+      "quote_unit": "人民币/100港元，已换算为人民币/港元",
+      "source": "02_原始资料/AKShare/fx_hkd_safe.json"
+    }
+  },
+  "dividends_per_10": [
+    {
+      "announce_date": "2026-11-24",
+      "ex_date": "2026-11-30",
+      "register_date": "2026-11-27",
+      "cash_per_10_shares": 5.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2026-06-23",
+      "ex_date": "2026-06-29",
+      "register_date": "2026-06-26",
+      "cash_per_10_shares": 38.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2025-11-12",
+      "ex_date": "2025-11-18",
+      "register_date": "2025-11-17",
+      "cash_per_10_shares": 5.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2025-06-06",
+      "ex_date": "2025-06-12",
+      "register_date": "2025-06-11",
+      "cash_per_10_shares": 35.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2024-05-09",
+      "ex_date": "2024-05-15",
+      "register_date": "2024-05-14",
+      "cash_per_10_shares": 30.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2023-05-25",
+      "ex_date": "2023-06-01",
+      "register_date": "2023-05-31",
+      "cash_per_10_shares": 25.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2022-05-27",
+      "ex_date": "2022-06-02",
+      "register_date": "2022-06-01",
+      "cash_per_10_shares": 17.0089,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2021-05-26",
+      "ex_date": "2021-06-02",
+      "register_date": "2021-06-01",
+      "cash_per_10_shares": 16.0058,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2020-05-27",
+      "ex_date": "2020-06-02",
+      "register_date": "2020-06-01",
+      "cash_per_10_shares": 16.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2019-05-23",
+      "ex_date": "2019-05-30",
+      "register_date": "2019-05-29",
+      "cash_per_10_shares": 13.0396,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2018-04-26",
+      "ex_date": "2018-05-04",
+      "register_date": "2018-05-03",
+      "cash_per_10_shares": 12.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2017-05-03",
+      "ex_date": "2017-05-10",
+      "register_date": "2017-05-09",
+      "cash_per_10_shares": 10.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2016-04-29",
+      "ex_date": "2016-05-06",
+      "register_date": "2016-05-05",
+      "cash_per_10_shares": 12.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2015-04-24",
+      "ex_date": "2015-04-30",
+      "register_date": "2015-04-29",
+      "cash_per_10_shares": 10.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2014-04-23",
+      "ex_date": "2014-04-30",
+      "register_date": "2014-04-29",
+      "cash_per_10_shares": 20.0,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    }
+  ],
+  "propositions": {
+    "海外收入": {
+      "status": "部分验证",
+      "latest_fy": 2025,
+      "share_latest": 0.429285,
+      "share_five_years_prior": 0.426011,
+      "revenue_yoy": 0.1592179621822858,
+      "latest_label": "海外",
+      "five_year_label": "国外",
+      "series": [
+        {
+          "fy": 2017,
+          "period_end": "2017-12-31",
+          "overseas_name": "国外",
+          "overseas_revenue": 103956032000,
+          "overseas_share": 0.431868,
+          "domestic_name": "国内",
+          "domestic_revenue": 136756269000
+        },
+        {
+          "fy": 2018,
+          "period_end": "2018-12-31",
+          "overseas_name": "国外",
+          "overseas_revenue": 110407509000,
+          "overseas_share": 0.425192,
+          "domestic_name": "国内",
+          "domestic_revenue": 149257311000
+        },
+        {
+          "fy": 2020,
+          "period_end": "2020-12-31",
+          "overseas_name": "国外",
+          "overseas_revenue": 121081408000,
+          "overseas_share": 0.426011,
+          "domestic_name": "国内",
+          "domestic_revenue": 163139841000
+        },
+        {
+          "fy": 2021,
+          "period_end": "2021-12-31",
+          "overseas_name": "国外",
+          "overseas_revenue": 137653828000,
+          "overseas_share": 0.403401,
+          "domestic_name": "国内",
+          "domestic_revenue": 203579380000
+        },
+        {
+          "fy": 2022,
+          "period_end": "2022-12-31",
+          "overseas_name": "国外",
+          "overseas_revenue": 142644942000,
+          "overseas_share": 0.414765,
+          "domestic_name": "国内",
+          "domestic_revenue": 201272589000
+        },
+        {
+          "fy": 2023,
+          "period_end": "2023-12-31",
+          "overseas_name": "国外",
+          "overseas_revenue": 150905684000,
+          "overseas_share": 0.40562,
+          "domestic_name": "国内",
+          "domestic_revenue": 221131596000
+        },
+        {
+          "fy": 2024,
+          "period_end": "2024-12-31",
+          "overseas_name": "海外",
+          "overseas_revenue": 169034383000,
+          "overseas_share": 0.415165,
+          "domestic_name": "国内",
+          "domestic_revenue": 238115217000
+        },
+        {
+          "fy": 2025,
+          "period_end": "2025-12-31",
+          "overseas_name": "海外",
+          "overseas_revenue": 195947693000,
+          "overseas_share": 0.429285,
+          "domestic_name": "国内",
+          "domestic_revenue": 260504038000
+        }
+      ]
+    },
+    "股东现金回报": {
+      "status": "待验证",
+      "cash_dividend_total": null,
+      "reason": "分红明细只有每10股派息，没有登记日股本，现金分红总额未计算",
+      "simplified_cash": {
+        "2025": 42204041000,
+        "2024": 52671936000,
+        "2023": 51588560000
+      },
+      "threshold_pass": 0.4,
+      "threshold_fail": 0.2
+    },
+    "增长中枢": {
+      "status": "部分验证",
+      "latest_fy": 2025,
+      "revenue_cagr_3y": 0.10765420083445099,
+      "parent_net_income_cagr_3y": 0.14159853003073497,
+      "revenue_yoy": {
+        "2025": 0.12109094789728392,
+        "2024": 0.09437849884291172
+      }
+    }
+  }
+}

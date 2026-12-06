@@ -1,0 +1,196 @@
+{
+  "retrieved_at": "2026-12-06T05:55:00.292735+00:00",
+  "akshare_version": "1.16.99",
+  "task": "report_index",
+  "params": {
+    "function": "stock_zh_a_disclosure_report_cninfo",
+    "symbol": "605499",
+    "keyword": "年度报告",
+    "end_date": "20261206"
+  },
+  "columns": [
+    "代码",
+    "简称",
+    "公告标题",
+    "公告时间",
+    "公告链接"
+  ],
+  "records": [
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2026年半<em>年度报告</em>摘要",
+      "公告时间": "2026-07-31",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1225449607&orgId=9900041766&announcementTime=2026-07-31"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2026年半<em>年度报告</em>",
+      "公告时间": "2026-07-31",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1225449594&orgId=9900041766&announcementTime=2026-07-31"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2025年<em>年度报告</em>摘要",
+      "公告时间": "2026-03-31",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1225063528&orgId=9900041766&announcementTime=2026-03-31"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2025年<em>年度报告</em>",
+      "公告时间": "2026-03-31",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1225063447&orgId=9900041766&announcementTime=2026-03-31"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司<em>年度报告</em>重大差错责任追求制度（2025年12月）",
+      "公告时间": "2025-12-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1224905800&orgId=9900041766&announcementTime=2025-12-30"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2025年半<em>年度报告</em>摘要",
+      "公告时间": "2025-07-26",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1224301375&orgId=9900041766&announcementTime=2025-07-26"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2025年半<em>年度报告</em>",
+      "公告时间": "2025-07-26",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1224301365&orgId=9900041766&announcementTime=2025-07-26"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2024年<em>年度报告</em>摘要",
+      "公告时间": "2025-03-08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1222744446&orgId=9900041766&announcementTime=2025-03-08"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2024年<em>年度报告</em>",
+      "公告时间": "2025-03-08",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1222744419&orgId=9900041766&announcementTime=2025-03-08"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2024年半<em>年度报告</em>全文",
+      "公告时间": "2024-08-31",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1221085475&orgId=9900041766&announcementTime=2024-08-31"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2024年半<em>年度报告</em>摘要",
+      "公告时间": "2024-08-31",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1221085470&orgId=9900041766&announcementTime=2024-08-31"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "华泰联合证券有限责任公司关于东鹏饮料(集团)股份有限公司2023年持续督导<em>年度报告</em>书",
+      "公告时间": "2024-04-20",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1219689088&orgId=9900041766&announcementTime=2024-04-20"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2023年<em>年度报告</em>摘要",
+      "公告时间": "2024-04-15",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1219612092&orgId=9900041766&announcementTime=2024-04-15"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2023年<em>年度报告</em>全文",
+      "公告时间": "2024-04-15",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1219612087&orgId=9900041766&announcementTime=2024-04-15"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2023年半<em>年度报告</em>摘要",
+      "公告时间": "2023-08-07",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1217471762&orgId=9900041766&announcementTime=2023-08-07"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2023年半<em>年度报告</em>",
+      "公告时间": "2023-08-07",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1217471757&orgId=9900041766&announcementTime=2023-08-07"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "华泰联合证券有限责任公司关于东鹏饮料(集团)股份有限公司2022年持续督导<em>年度报告</em>书",
+      "公告时间": "2023-04-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1216710967&orgId=9900041766&announcementTime=2023-04-29"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2022年<em>年度报告</em>摘要",
+      "公告时间": "2023-04-22",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1216527855&orgId=9900041766&announcementTime=2023-04-22"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2022年<em>年度报告</em>",
+      "公告时间": "2023-04-22",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1216527837&orgId=9900041766&announcementTime=2023-04-22"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2022年半<em>年度报告</em>",
+      "公告时间": "2022-08-16",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1214296154&orgId=9900041766&announcementTime=2022-08-16"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2022年半<em>年度报告</em>摘要",
+      "公告时间": "2022-08-16",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1214296153&orgId=9900041766&announcementTime=2022-08-16"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2021年<em>年度报告</em>",
+      "公告时间": "2022-02-28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1212462995&orgId=9900041766&announcementTime=2022-02-28"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2021年<em>年度报告</em>摘要",
+      "公告时间": "2022-02-28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1212462994&orgId=9900041766&announcementTime=2022-02-28"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2021年半<em>年度报告</em>",
+      "公告时间": "2021-07-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1210591264&orgId=9900041766&announcementTime=2021-07-29"
+    },
+    {
+      "代码": "605499",
+      "简称": "东鹏饮料",
+      "公告标题": "东鹏饮料（集团）股份有限公司2021年半<em>年度报告</em>摘要",
+      "公告时间": "2021-07-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605499&announcementId=1210591263&orgId=9900041766&announcementTime=2021-07-29"
+    }
+  ],
+  "sha256": "61da693fee47eabd03725225dc14766bff315a8625e3ee11db1de328fba30945"
+}

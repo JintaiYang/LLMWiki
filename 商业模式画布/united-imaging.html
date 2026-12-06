@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>联影医疗商业模式：从设备出海到服务飞轮</title>
+<style>
+    
+:root {
+  --bg-primary: #F2F2F0;
+  --bg-secondary: #FFFFFF;
+  --bg-accent: #E5E5E5;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --accent-primary: #1A1A1A;
+  --accent-secondary: #E8F5E9;
+  --font-serif: 'Playfair Display', 'Times New Roman', Times, serif;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-sc: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+html[lang='zh'] .font-serif,
+.font-serif:lang(zh),
+.font-serif:lang(zh-CN) {
+  font-family: var(--font-serif-sc) !important;
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg { width: 100%; height: 100%; display: block; }
+    .font-serif { font-family: var(--font-serif); }
+    .page { min-height: 100vh; background: var(--bg-primary); }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .article-shell { max-width: 768px; margin: 0 auto; padding: 0 24px; }
+    .lang-en [data-locale="zh"], .lang-zh [data-locale="en"] { display: none !important; }
+
+    .site-header { width: 100%; padding: 32px 0; background: transparent; position: relative; z-index: 50; }
+    .site-header-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand-mark { width: 40px; height: 40px; padding: 6px; background: #000; color: #fff; border-radius: 12px; flex: none; }
+    .brand-title { font-family: var(--font-sans); font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: -0.02em; color: var(--text-primary); }
+    .nav-center { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary); }
+    .nav-right svg { width: 16px; height: 16px; }
+    .lang-link { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .lang-link.active { color: #000; font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .nav-center { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; transform: translateX(-50%); }
+      .nav-pill { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: all .2s ease; }
+      .nav-pill:hover { color: #000; background: rgba(0, 0, 0, 0.05); }
+      .nav-pill-icon { width: 16px; height: 16px; }
+    }
+
+    .breadcrumb { width: 100%; max-width: 1280px; padding: 16px 24px 32px; margin: 0 auto; }
+    .breadcrumb ol { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 14px; color: #6b7280; }
+    .breadcrumb a:hover { color: #000; }
+    .breadcrumb .separator { color: #9ca3af; }
+    .breadcrumb .current { color: #111827; font-weight: 500; }
+
+    .hero { padding: 32px 24px 48px; max-width: 1024px; margin: 0 auto; }
+    .industry-tag { display: inline-block; padding: 4px 12px; margin-bottom: 24px; border-radius: 999px; background: #eef2ff; color: #4f46e5; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5vw, 48px); line-height: 1.1; font-weight: 800; color: #111827; text-align: center; }
+    .hero p { margin: 0; font-size: clamp(18px, 2vw, 20px); line-height: 1.7; color: #6b7280; text-align: left; }
+
+    .canvas-section { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+    .canvas-grid-top { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(200px, auto)); gap: 12px; }
+    .canvas-grid-bottom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .canvas-card { height: 100%; min-height: 100%; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; overflow: hidden; }
+    .canvas-card-header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #f3f4f6; }
+    .canvas-card-header h2 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: #1A1A1A; }
+    .canvas-icon-wrap { position: relative; width: 24px; height: 24px; flex: none; }
+    .canvas-icon-bg { position: absolute; inset: 0; background: rgb(238 242 255); border-radius: 999px; }
+    .canvas-icon { position: absolute; inset: 5px; color: rgb(79 70 229); }
+    .canvas-card-content { flex: 1; padding: 16px; }
+    .canvas-card-content ul { margin: 0; padding-left: 18px; color: #6b7280; font-size: 14px; line-height: 1.8; }
+    .canvas-card-content li { margin-bottom: 4px; }
+
+    .insight-section { width: 100%; background: #fff; border-top: 1px solid #e5e7eb; padding: 80px 0 0; display: flex; justify-content: center; }
+    .insight-inner { width: 100%; max-width: 768px; padding: 0 24px 0; }
+    .insight-title { margin: 0 0 48px; text-align: center; font-size: 36px; font-weight: 800; color: #111827; }
+    .article-body { font-family: var(--font-sans); }
+    .article-body blockquote { margin: 0 0 32px; padding: 0 0 0 18px; border-left: 4px solid #d1d5db; color: #4b5563; }
+    .article-body blockquote p { margin: 0 0 12px; }
+    .article-body h2 { margin: 48px 0 18px; padding-left: 16px; border-left: 8px solid #4f46e5; font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: #111827; }
+    .article-body h3 { margin: 30px 0 12px; padding-left: 16px; border-left: 8px solid #000; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: #111827; }
+    .article-body p { margin: 0 0 18px; color: #4A5563; font-size: 18px; line-height: 1.9; letter-spacing: 0.01em; }
+    .article-body ul { margin: 0 0 18px; padding-left: 24px; color: #4A5563; }
+    .article-body li { margin-bottom: 8px; line-height: 1.9; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .article-body th { background: #f8fafc; color: #374151; }
+    .article-body a { color: #4f46e5; }
+    .article-body code { background: #f3f4f6; border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+
+    .live-link-wrap { padding: 36px 0 20px; text-align: center; }
+    .live-link { display: inline-flex; align-items: center; gap: 8px; color: #6b7280; font-size: 14px; font-weight: 500; border-bottom: 1px solid #d1d5db; padding-bottom: 2px; }
+    .live-link svg { width: 16px; height: 16px; }
+    .live-link:hover { color: #000; border-bottom-color: #000; }
+
+    .site-footer { width: 100%; background: #111111; padding: 96px 0 48px; border-top: 1px solid #111111; overflow: hidden; position: relative; margin-top: 0; }
+    .site-footer::before { content: 'BusinessModelCraft'; position: absolute; left: 24px; top: 24px; font-family: var(--font-serif); font-size: min(12vw, 128px); line-height: 0.8; color: #fff; opacity: 0.06; letter-spacing: -0.04em; white-space: nowrap; }
+    .site-footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin-left: auto; width: fit-content; }
+    .footer-link { display: flex; align-items: center; gap: 12px; color: #6b7280; font-size: 14px; font-weight: 500; }
+    .footer-link:hover { color: #fff; }
+    .footer-link-icon-wrap { width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,0.1); display: inline-flex; align-items: center; justify-content: center; }
+    .footer-link:hover .footer-link-icon-wrap { background: #fff; color: #000; }
+    .footer-link-icon-wrap svg { width: 16px; height: 16px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; display: flex; justify-content: center; color: #6b7280; font-size: 13px; }
+
+    @media (min-width: 768px) {
+      .footer-links { align-items: flex-end; }
+      .footer-bottom { justify-content: flex-end; }
+    }
+
+    @media (max-width: 1023px) {
+      .canvas-grid-top { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+      .canvas-slot[style] { grid-column: auto !important; grid-row: auto !important; }
+      .canvas-grid-bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .site-header-inner { align-items: flex-start; }
+      .brand-title { font-size: 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      .breadcrumb, .canvas-section, .insight-inner, .site-header-inner, .site-footer-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-right { margin-left: auto; }
+      .hero h1 { font-size: 36px; }
+      .insight-title { font-size: 30px; }
+      .article-body p { font-size: 17px; }
+      .canvas-grid-top { grid-template-columns: 1fr; }
+    }
+  
+.case-switch-wrap { display: inline-flex; align-items: center; margin-left: 8px; }
+.case-switch-wrap select { height: 36px; border-radius: 999px; border: 1px solid #e5e7eb; padding: 0 12px; background: #fff; color: #111; font-size: 14px; }
+</style>
+<style id="company-bar-style">
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+</style></head>
+<body class="page lang-zh" id="page-body">
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand external-link" data-href-en="index.html" data-href-zh="index.html" href="index.html">
+<span class="brand-mark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" width="14" x="5" y="5"></rect><path d="M9 5v14" stroke="currentColor" stroke-width="2"></path><path d="M15 5v14" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="brand-title">商业模式画布</span>
+</a>
+
+</div>
+</header><nav aria-label="切换公司" class="company-bar"><a class="company-chip" href="index.html">全部</a><a class="company-chip" href="eastroc.html">东鹏饮料</a><a class="company-chip" href="yili.html">伊利</a><a class="company-chip" href="catl.html">宁德时代</a><a class="company-chip is-current" href="united-imaging.html">联影医疗</a><a class="company-chip" href="apple.html">苹果</a><a class="company-chip" href="wuxi-apptec.html">药明康德</a><a class="company-chip" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<section class="hero">
+<span class="industry-tag">医学影像与放射治疗设备</span>
+<h1 class="font-serif">联影医疗商业模式：从设备出海到服务飞轮</h1>
+<p>联影医疗依靠全栈研发销售高端影像与放疗设备，再用维修与升级延长客户价值。海外与服务持续扩张，2026 年前三季度收入增长但利润下降、经营现金流转负，说明服务潜力尚未消除工业设备周期。</p>
+</section>
+<section class="canvas-section">
+<div class="canvas-grid-top"><div class="canvas-slot" style="grid-column: 1; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>重要合作伙伴</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>临床与科研医院：提供应用验证和标杆客户证据。</li><li>经销商：承担区域获客和投标执行，公司需管理终端透明度与合规。</li><li>核心部件供应商：支持供给稳定，监管机构属于准入约束。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 12h-4l-3 9-6-18-3 9H2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></span>
+</div>
+<h2>关键业务</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>全栈研发：把核心部件、整机、算法和临床应用连成产品链。</li><li>临床共创：把科研合作转化为采购证据和使用习惯。</li><li>全球服务运营：保障装机运行，并把生命周期价值变成收入。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" fill="none" stroke="currentColor" stroke-width="2"></path><path d="m3.3 7 8.7 5 8.7-5" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M12 22V12" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>核心资源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>全栈技术及注册资质：支撑从核心部件到整机交付。</li><li>临床应用积累：扫描协议、科研合作和使用经验难以快速复制。</li><li>装机与服务覆盖：形成长期关系，累计装机不等于续保合同。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 3; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="4" rx="1" stroke="currentColor" stroke-width="2" width="18" x="3" y="8"></rect><path d="M12 8v13" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16.5 8a2.5 2.5 0 1 0 0-5C14 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>价值主张</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>对医院：提升临床能力、保障设备开机率，并用一家供应商覆盖影像与治疗。</li><li>对科研机构：用旗舰设备打开新的研究协议和临床课题。</li><li>对医疗体系：从顶级中心到县域医院的分层产品梯度。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 21-1.45-1.32C5.4 15.36 2 12.28 2 8.5A4.5 4.5 0 0 1 6.5 4 5 5 0 0 1 12 7a5 5 0 0 1 5.5-3A4.5 4.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.18Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户关系</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>采购前以临床方案和高触达销售建立信任。</li><li>装机后用维保、培训和升级延长客户生命周期。</li><li>通过临床共创把设备嵌入日常工作流。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10 17h4V5H2v12h3" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M14 9h4l4 4v4h-2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="7" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle><circle cx="17" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle></svg></span>
+</div>
+<h2>渠道通路</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>对战略医院和科研机构采用直销，控制方案与交付。</li><li>用经销商和本地团队扩大区域覆盖，降低进入成本。</li><li>依靠 KOL、临床研究和标杆装机建立高端市场信任。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 5; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户细分</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>为复杂临床与科研需求采购的顶级公立医院和国家级科研平台。</li><li>升级诊疗能力的区域医院与县域医院。</li><li>需要高端设备的海外医院、大学和私立医疗集团。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div></div><div class="canvas-grid-bottom"><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M2 7h20v10H2z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="16" cy="12" fill="currentColor" r="1"></circle></svg></span>
+</div>
+<h2>成本结构</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>研发投入：费用化与资本化分开评估，后者承担未来摊销和减值。</li><li>制造与交付：硬件成本和存货随订单及备货变化。</li><li>海外渠道与服务：认证、工程师和备件网络需要足够地域密度。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 7h6v6" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>收入来源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>设备销售：获客与规模主引擎，交付及验收决定确认节奏。</li><li>维修服务：延保和维保按履约进度确认，形成后市场收入。</li><li>软件与其他业务：软件项目收入不能直接视为 SaaS 订阅。</li><li>[来源: 年报/季报/投资者交流记录]</li></ul>
+</div>
+</section></div></div>
+</section>
+<section class="insight-section">
+<div class="insight-inner">
+<h2 class="insight-title font-serif">深度解析</h2>
+<blockquote>
+<p>联影医疗卖的是一台台昂贵的设备，经营的却是一张会不断增厚的临床基础设施网络。它已经在中国高端医学影像市场站稳脚跟，正在把技术、装机和服务同时推向全球。公司的核心矛盾也随之改变：如何把一次性设备订单，变成跨区域、跨周期的长期客户价值。</p>
+</blockquote>
+<h2>一、解码商业基因</h2>
+<p>研究截至 2026 年 12 月 6 日，以 2026 年第三季度报告和 10 月投资者关系活动记录更新经营状态，以 2025 年年度报告拆解收入、成本和会计政策。季报未经审计；市场份额沿用公司引述的统计口径，不等同于全球存量装机份额。分析范围为上海联影医疗科技股份有限公司，不将联影集团其他主体的收入并入。来源: 2026 年第三季度报告；2026 年 10 月投资者关系活动记录；2025 年年度报告</p>
+<p>联影医疗成立于 2011 年，产品覆盖分子影像、磁共振、CT、诊断 X 射线、介入影像、放射治疗、超声，以及医学影像软件和云服务。它的产品组合从单台设备延伸到诊疗流程，客户从国家级科研平台、顶级公立医院到县域医疗机构，买单场景覆盖科研、临床和基层普惠。来源: 联影医疗《2025 年年度报告》</p>
+<p>这门生意的入口是设备采购，决策却发生在临床价值上。医院愿意为更高图像质量、更低剂量、更快扫描和更完整的诊疗协同支付溢价，也愿意为设备稳定运行承担多年服务费用。联影把底层部件、整机系统、算法和临床应用放在同一套研发体系里，缩短了从技术突破到产品交付的距离。</p>
+<p>它的客户结构带来两个相互咬合的市场。中国市场提供规模、装机密度和快速迭代，全球市场扩大客户池，也提供科研示范和跨地区服务收入的机会。2025 年中国市场收入 103.69 亿元，同比增长 29.07%；海外收入 34.31 亿元，同比增长 51.39%，占总收入 24.86%。来源: 联影医疗《2025 年年度报告》</p>
+<h2>二、赚钱的逻辑</h2>
+<p>最新数据给出了比全年反弹更严格的检验。2026 年前三季度收入 105.80 亿元，同比增长 19.43%；归母净利润 10.35 亿元，同比下降 7.60%；扣非归母净利润 9.43 亿元，同比下降 10.49%；经营现金流净额为负 3.16 亿元。收入扩大尚未带来同步利润与现金增长。来源: 2026 年第三季度报告，第 1–3 页</p>
+<p>同期海外收入 29.96 亿元，同比增长 50.30%，占比 28.31%；服务收入 15.10 亿元，同比增长 21.50%，占比 14.27%，海外服务收入增长 60.90%。这些经营拆分来自公司投资者交流材料。海外和服务仍在扩张，集团盈利质量却需要另外验证。来源: 2026 年 10 月投资者关系活动记录，第 2–6 页</p>
+<p>2025 年，联影医疗实现营业收入 138.00 亿元，同比增长 33.98%；归属于母公司股东的净利润 18.69 亿元，同比增长 48.14%；扣除非经常性损益后的净利润 17.70 亿元，同比增长 75.18%。经营活动现金流净额为 26.79 亿元，上一年为负 6.19 亿元。来源: 联影医疗《2025 年年度报告》</p>
+<p>收入结构仍以设备为主：设备收入 113.90 亿元，占总收入 82.53%；服务收入 17.08 亿元，同比增长 25.96%，占总收入 12.38%，海外服务收入同比增长超过 50%。来源: 联影医疗《2025 年年度报告》</p>
+<p>这组数字揭示了联影的商业模型。设备销售承担获客、品牌建立和装机扩张，服务业务承担后续变现。设备通常包含一年质保，客户可以购买更长的维保服务；服务团队覆盖售前支持、安装调试、操作培训、预防性维护、远程诊断和备件供应。来源: 联影医疗《2025 年年度报告》</p>
+<blockquote>
+<p><strong>业务快照</strong></p>
+<table>
+<tr>
+<th>指标</th>
+<th>2025 年全年</th>
+</tr>
+<tr>
+<td>营业收入</td>
+<td>138.00 亿元</td>
+</tr>
+<tr>
+<td>归母净利润</td>
+<td>18.69 亿元</td>
+</tr>
+<tr>
+<td>设备收入</td>
+<td>113.90 亿元，占比 82.53%</td>
+</tr>
+<tr>
+<td>服务收入</td>
+<td>17.08 亿元，占比 12.38%</td>
+</tr>
+<tr>
+<td>海外收入</td>
+<td>34.31 亿元，占比 24.86%</td>
+</tr>
+<tr>
+<td>全球累计装机</td>
+<td>超过 39,000 台/套</td>
+</tr>
+</table>
+<p>来源: 联影医疗《2025 年年度报告》</p>
+</blockquote>
+<p>需要看清剩余收入：设备与服务没有覆盖全部营收。2025 年单列软件收入为 0.545 亿元，其余约 6.48 亿元属于其他业务收入，不能默认视为高毛利软件或订阅收入。来源: 2025 年年度报告，第 96–98 页；余项按总收入减主营业务收入计算</p>
+<p>渠道也决定成本。2025 年主营业务中，经销收入 84.06 亿元，直销收入 47.47 亿元，分别占主营业务收入约 63.9% 和 36.1%。经销商提供区域覆盖、意向确认和投标执行，联影保留技术支持和售后能力；代价是渠道激励、终端需求透明度和合规管理。大型标杆医院适合直接经营关系，广泛覆盖仍依赖经销网络。来源: 2025 年年度报告，第 45–46、97–98 页；比例按披露数据计算</p>
+<p>服务收入的价值不在于占比已经很高，而在于它随着装机基数增加逐步变成可预测的第二曲线。设备卖出后，医院需要校准、保养、软件升级、故障响应和应用培训。对于高端影像设备，停机损失会放大服务的支付意愿。联影在 12 个国家和地区建立区域服务中心，海外服务驻点增至 44 个，全球备件仓库扩展至 39 个，全球服务团队超过 1,000 名工程师。来源: 联影医疗《2025 年年度报告》</p>
+<p>高毛利的确有证据，服务模式成熟度却还有限。2025 年维修服务毛利率 61.86%，高于设备的 46.56%；两者同比均有下降。服务增长 25.96%，低于总收入的 33.98%，服务占比从按披露数据计算的约 13.16% 降到 12.38%。2026 年前三季度占比升至 14.27%，应当与上一年同期比较，不能拿它直接对照全年占比判定趋势。来源: 2025 年年度报告，第 96–98 页；2026 年 10 月投资者关系活动记录，第 5–6 页；2024 年服务占比按披露数据计算</p>
+<p>2025 年利润改善伴随规模摊薄，但毛利率下降限制了对产品组合改善的推断。2025 年研发费用 18.42 亿元，研发费用率 13.35%；销售费用 22.61 亿元，销售费用率 16.39%，销售费用率同比下降 1.31 个百分点。公司在增长期继续投入研发、海外营销和服务网络，同时让收入增长消化固定成本。来源: 联影医疗《2025 年年度报告》</p>
+<h2>三、增长飞轮与护城河</h2>
+<p>第一层护城河是全栈研发。联影把核心部件、整机、软件、算法和临床应用放入同一组织，形成了从底层技术到临床验证的连续链条。2025 年研发投入占营业收入 18.99%，研发费用 18.42 亿元；公司年内发布新产品超过 80 款，累计超过 150 款产品获批上市，其中 75 款取得欧盟 CE 认证、58 款取得美国 FDA 510(k) 许可。来源: 联影医疗《2025 年年度报告》</p>
+<p>第二层护城河是临床共创。高端设备的采购名单由临床医生、科室主任、科研团队和医院管理者共同塑造。联影与 33 家顶级临床科研医院建立磁共振合作关系，共享 700 余项扫描方案和科研序列；这类合作把设备变成临床工作流的一部分，也让竞争对手很难只靠一次降价替换。来源: 联影医疗《2025 年年度报告》</p>
+<p>第三层护城河是装机后的服务密度。全球累计装机超过 39,000 台/套，辐射 100 多个国家和地区。在装机地域足够集中、设备仍活跃且客户续保的条件下，工程师路线、备件调度和应用经验才可能降低单位成本。累计装机量包含不同价位与年龄的设备，不能直接当作付费维保合同数量；公司未披露统一的活跃装机数、续保率或单台终身利润。来源: 联影医疗《2025 年年度报告》</p>
+<p>第四层护城河是从高端标杆向规模市场的产品梯度。联影用 5T 磁共振、全身 PET/CT、神经科学专用 PET/CT 等旗舰产品进入全球科研高地，再用 1.5T 磁共振、CT、DR 和基层方案扩大覆盖。2025 年公司在中国新增市场综合占有率排名第一，9 个细分品类市场占有率位列中国第一；磁共振业务收入 45.48 亿元，同比增长 42.46%。来源: 联影医疗《2025 年年度报告》</p>
+<p>海外增长需要本地临床、法规、交付和服务体系。2025 年联影的产品覆盖全球 100 多个国家和地区；在美国，设备已进入超过 90% 的州级行政区，累计装机超过 640 台/套；在印度，进入当地头部私立医院集团 6 年后，渗透率超过 90%。来源: 联影医疗《2025 年年度报告》</p>
+<h2>四、风险与隐忧</h2>
+<p>增长与现金兑现出现分离。2026 年前三季度，收入增长而归母利润下降；期末存货从上年末的 57.29 亿元增至 81.93 亿元，增加约 43.0%，经营现金流转负。公司表示第四季度交付和验收较集中，备货可能服务于后续交付，也可能延长资金占用，季末库存本身无法证明哪一种解释成立。应观察后续验收、回款和存货周转。来源: 2026 年第三季度报告，第 1、5 页；2026 年 10 月投资者关系活动记录，第 6 页；存货增幅据披露数据计算</p>
+<p>收入仍然高度依赖设备交付。服务收入占比 12.38%，设备收入占比 82.53%。设备订单会受医院资本开支、招标节奏、医保支付和公共采购政策影响，收入确认也可能出现季度波动。服务飞轮已经启动，但还没有大到足以平滑设备周期。来源: 联影医疗《2025 年年度报告》</p>
+<p>全球化会抬高组织复杂度。海外收入增长 51.39% 很亮眼，海外服务网络也需要区域中心、驻点工程师、备件库存和本地合规团队共同支撑。跨国交付中的汇率、贸易限制、认证周期和售后响应都会吞噬利润，销售费用绝对额仍在上升。来源: 联影医疗《2025 年年度报告》</p>
+<p>设备市场的竞争会把技术优势转换成价格压力。集中采购强调质量、成本和创新的综合比较，医院也会在国产品牌之间重新议价。联影需要持续推出有临床差异的新产品，否则全线产品覆盖会从规模优势变成库存和销售成本负担。</p>
+<p>研发和服务的长期投入需要更高的利用率。2025 年研发投入占营业收入 18.99%，全球服务团队超过 1,000 人。只要旗舰产品的订单释放慢于预期，研发资产、海外团队和备件网络就会压低短期回报。来源: 联影医疗《2025 年年度报告》</p>
+<p>研发费用和研发投入也需要拆开。2025 年总研发投入 26.21 亿元，其中资本化 7.79 亿元，资本化比例从 22.09% 升至 29.73%。费用化支出增长较慢，不能单独证明研发效率已经提高。资本化项目未来还需销售验证，并承担摊销和减值风险。公司解释增加来自多个项目达到临床备案或检验报告等资本化条件。来源: 2025 年年度报告，第 87 页</p>
+<h2>五、终局</h2>
+<p>联影的理想终局，是成为医院影像与放疗基础设施的长期运营商。设备销售仍然重要，但它会逐步承担三项任务：获取临床入口、安装公司的软件与服务接口、积累真实世界的设备和应用数据。后续收入来自延保、备件、升级、远程运维、工作流软件和综合解决方案。</p>
+<p>这个终局要求服务收入增长快于装机增长，也要求软件在设备之外形成独立的工作流价值。联影已经拥有 UIHCloud 联影云、医学影像软件和智能运维能力，但 2025 年单列软件收入仅 5,450.15 万元，同比减少 34.49%，公司归因于软件项目尚未完成验收。软件及研发定制服务在会计政策中按客户验收确认，不能直接套用标准化 SaaS 的续费逻辑；软件订阅收入及续费率未单独披露。来源: 2025 年年度报告，第 98、260 页 因此，平台化是情景推演，当前已验证的主体仍是制造、交付与维修服务。未来最值得观察的指标是服务收入占比、海外服务毛利、单台设备年均服务收入，以及软件是否能从硬件附属功能变成医院的日常系统。</p>
+<p>在中国，联影可以依靠研发速度、产品矩阵和装机密度扩大规模；在海外，品牌、认证、临床证据和服务半径决定它能否从一次性销售走向长期经营。只要这四件事能在重点国家同时成立，设备销售和服务收入就会形成相互推动的飞轮。</p>
+<h2>六、总结与点评</h2>
+<p>联影医疗已经证明自己能把高端医疗设备卖出去，2025 年收入、利润和经营现金流同时改善，海外收入增速也快于中国市场。来源: 联影医疗《2025 年年度报告》</p>
+<p>2026 年前三季度已经给出提醒：收入同比增长 19.43%，归母净利润下降 7.60%，经营现金流为负 3.16 亿元。增长质量仍受资金占用、汇率和持续投入约束。来源: 2026 年第三季度报告，第 1 页</p>
+<p>我的判断是：联影是一门有技术壁垒、具备后市场潜力的高投入工业生意，服务网络可能改善其周期性；目前还不足以按软件平台或轻资产订阅模式理解它。</p>
+<p>它的商业模式仍处在一个关键过渡点：设备收入提供规模，服务收入决定质量；中国市场提供现金流和迭代场景，海外市场扩大客户池，并检验其全球服务能力。当前的护城河由技术、临床关系和服务网络共同构成，单独看任何一项都不够牢固，组合起来才形成切换成本。</p>
+<p>联影真正要解决的问题，是把“卖出更多设备”升级成“让每台设备持续产生更多价值”。如果服务网络能随着装机扩张保持效率，软件和运维能进入医院日常工作流，公司会从设备制造商长成医疗基础设施平台。若海外组织复杂度上升得快于服务收入，设备业务的周期性仍会主导利润表。这个判断比任何单一产品的发布都更重要。</p>
+</div>
+</section>
+</main>
+</body>
+</html>

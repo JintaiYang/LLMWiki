@@ -1,0 +1,175 @@
+{
+  "retrieved_at": "2026-12-06T12:46:31.212626+00:00",
+  "akshare_version": "1.16.99",
+  "task": "quarter_index",
+  "params": {
+    "function": "stock_zh_a_disclosure_report_cninfo",
+    "symbol": "300760",
+    "keyword": "季度报告",
+    "end_date": "20261206"
+  },
+  "columns": [
+    "代码",
+    "简称",
+    "公告标题",
+    "公告时间",
+    "公告链接"
+  ],
+  "records": [
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年三<em>季度</em><em>报告</em>",
+      "公告时间": "2026-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225641895&orgId=9900035304&announcementTime=2026-10-30"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2026年一<em>季度</em><em>报告</em>",
+      "公告时间": "2026-04-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1225229244&orgId=9900035304&announcementTime=2026-04-29"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年三<em>季度</em><em>报告</em>",
+      "公告时间": "2025-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1224766796&orgId=9900035304&announcementTime=2025-10-30"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2025年一<em>季度</em><em>报告</em>",
+      "公告时间": "2025-04-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1223371145&orgId=9900035304&announcementTime=2025-04-29"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2024年三<em>季度</em><em>报告</em>",
+      "公告时间": "2024-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1221556280&orgId=9900035304&announcementTime=2024-10-30"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2024年一<em>季度</em><em>报告</em>",
+      "公告时间": "2024-04-27",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1219856069&orgId=9900035304&announcementTime=2024-04-27"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2023年三<em>季度</em><em>报告</em>",
+      "公告时间": "2023-10-28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1218180876&orgId=9900035304&announcementTime=2023-10-28"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2023年一<em>季度</em><em>报告</em>",
+      "公告时间": "2023-04-28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1216645576&orgId=9900035304&announcementTime=2023-04-28"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2022年三<em>季度</em><em>报告</em>",
+      "公告时间": "2022-10-28",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1214937024&orgId=9900035304&announcementTime=2022-10-28"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2022年一<em>季度</em><em>报告</em>",
+      "公告时间": "2022-04-20",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1212976082&orgId=9900035304&announcementTime=2022-04-20"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2021年第三<em>季度</em><em>报告</em>",
+      "公告时间": "2021-10-20",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1211321614&orgId=9900035304&announcementTime=2021-10-20"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2021年第一<em>季度</em><em>报告</em>全文",
+      "公告时间": "2021-04-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1209846279&orgId=9900035304&announcementTime=2021-04-29"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2020年第三<em>季度</em><em>报告</em>全文",
+      "公告时间": "2020-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1208647445&orgId=9900035304&announcementTime=2020-10-30"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2020年第三<em>季度</em><em>报告</em>披露提示性公告",
+      "公告时间": "2020-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1208647444&orgId=9900035304&announcementTime=2020-10-30"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2020年第一<em>季度</em><em>报告</em>全文",
+      "公告时间": "2020-04-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1207654170&orgId=9900035304&announcementTime=2020-04-29"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2020年第一<em>季度</em><em>报告</em>披露提示性公告",
+      "公告时间": "2020-04-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1207654169&orgId=9900035304&announcementTime=2020-04-29"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2019年第三<em>季度</em><em>报告</em>全文",
+      "公告时间": "2019-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1207035166&orgId=9900035304&announcementTime=2019-10-30"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2019年第三<em>季度</em><em>报告</em>披露提示性公告",
+      "公告时间": "2019-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1207035153&orgId=9900035304&announcementTime=2019-10-30"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2019年第一<em>季度</em><em>报告</em>全文",
+      "公告时间": "2019-04-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1206118635&orgId=9900035304&announcementTime=2019-04-29"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2019年第一<em>季度</em><em>报告</em>披露提示性公告",
+      "公告时间": "2019-04-29",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1206118633&orgId=9900035304&announcementTime=2019-04-29"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2018年第三<em>季度</em><em>报告</em>全文",
+      "公告时间": "2018-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1205550965&orgId=9900035304&announcementTime=2018-10-30"
+    },
+    {
+      "代码": "300760",
+      "简称": "迈瑞医疗",
+      "公告标题": "2018年第三<em>季度</em><em>报告</em>披露提示性公告",
+      "公告时间": "2018-10-30",
+      "公告链接": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300760&announcementId=1205550962&orgId=9900035304&announcementTime=2018-10-30"
+    }
+  ],
+  "sha256": "4cb68c6aaf529418fd97a836b34cba83d1800a4dbf01b4c257868ebb02be2b95"
+}

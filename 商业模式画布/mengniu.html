@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>蒙牛：原奶便宜了三年，经营利润率还停在 8%</title>
+<style>
+    
+:root {
+  --bg-primary: #F2F2F0;
+  --bg-secondary: #FFFFFF;
+  --bg-accent: #E5E5E5;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --accent-primary: #1A1A1A;
+  --accent-secondary: #E8F5E9;
+  --font-serif: 'Playfair Display', 'Times New Roman', Times, serif;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-sc: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+html[lang='zh'] .font-serif,
+.font-serif:lang(zh),
+.font-serif:lang(zh-CN) {
+  font-family: var(--font-serif-sc) !important;
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg { width: 100%; height: 100%; display: block; }
+    .font-serif { font-family: var(--font-serif); }
+    .page { min-height: 100vh; background: var(--bg-primary); }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .article-shell { max-width: 768px; margin: 0 auto; padding: 0 24px; }
+    .lang-en [data-locale="zh"], .lang-zh [data-locale="en"] { display: none !important; }
+
+    .site-header { width: 100%; padding: 32px 0; background: transparent; position: relative; z-index: 50; }
+    .site-header-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand-mark { width: 40px; height: 40px; padding: 6px; background: #000; color: #fff; border-radius: 12px; flex: none; }
+    .brand-title { font-family: var(--font-sans); font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: -0.02em; color: var(--text-primary); }
+    .nav-center { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary); }
+    .nav-right svg { width: 16px; height: 16px; }
+    .lang-link { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .lang-link.active { color: #000; font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .nav-center { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; transform: translateX(-50%); }
+      .nav-pill { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: all .2s ease; }
+      .nav-pill:hover { color: #000; background: rgba(0, 0, 0, 0.05); }
+      .nav-pill-icon { width: 16px; height: 16px; }
+    }
+
+    .breadcrumb { width: 100%; max-width: 1280px; padding: 16px 24px 32px; margin: 0 auto; }
+    .breadcrumb ol { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 14px; color: #6b7280; }
+    .breadcrumb a:hover { color: #000; }
+    .breadcrumb .separator { color: #9ca3af; }
+    .breadcrumb .current { color: #111827; font-weight: 500; }
+
+    .hero { padding: 32px 24px 48px; max-width: 1024px; margin: 0 auto; }
+    .industry-tag { display: inline-block; padding: 4px 12px; margin-bottom: 24px; border-radius: 999px; background: #eef2ff; color: #4f46e5; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5vw, 48px); line-height: 1.1; font-weight: 800; color: #111827; text-align: center; }
+    .hero p { margin: 0; font-size: clamp(18px, 2vw, 20px); line-height: 1.7; color: #6b7280; text-align: left; }
+
+    .canvas-section { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+    .canvas-grid-top { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(200px, auto)); gap: 12px; }
+    .canvas-grid-bottom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .canvas-card { height: 100%; min-height: 100%; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; overflow: hidden; }
+    .canvas-card-header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #f3f4f6; }
+    .canvas-card-header h2 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: #1A1A1A; }
+    .canvas-icon-wrap { position: relative; width: 24px; height: 24px; flex: none; }
+    .canvas-icon-bg { position: absolute; inset: 0; background: rgb(238 242 255); border-radius: 999px; }
+    .canvas-icon { position: absolute; inset: 5px; color: rgb(79 70 229); }
+    .canvas-card-content { flex: 1; padding: 16px; }
+    .canvas-card-content ul { margin: 0; padding-left: 18px; color: #6b7280; font-size: 14px; line-height: 1.8; }
+    .canvas-card-content li { margin-bottom: 4px; }
+
+    .insight-section { width: 100%; background: #fff; border-top: 1px solid #e5e7eb; padding: 80px 0 0; display: flex; justify-content: center; }
+    .insight-inner { width: 100%; max-width: 768px; padding: 0 24px 0; }
+    .insight-title { margin: 0 0 48px; text-align: center; font-size: 36px; font-weight: 800; color: #111827; }
+    .article-body { font-family: var(--font-sans); }
+    .article-body blockquote { margin: 0 0 32px; padding: 0 0 0 18px; border-left: 4px solid #d1d5db; color: #4b5563; }
+    .article-body blockquote p { margin: 0 0 12px; }
+    .article-body h2 { margin: 48px 0 18px; padding-left: 16px; border-left: 8px solid #4f46e5; font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: #111827; }
+    .article-body h3 { margin: 30px 0 12px; padding-left: 16px; border-left: 8px solid #000; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: #111827; }
+    .article-body p { margin: 0 0 18px; color: #4A5563; font-size: 18px; line-height: 1.9; letter-spacing: 0.01em; }
+    .article-body ul { margin: 0 0 18px; padding-left: 24px; color: #4A5563; }
+    .article-body li { margin-bottom: 8px; line-height: 1.9; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .article-body th { background: #f8fafc; color: #374151; }
+    .article-body a { color: #4f46e5; }
+    .article-body code { background: #f3f4f6; border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+
+    .live-link-wrap { padding: 36px 0 20px; text-align: center; }
+    .live-link { display: inline-flex; align-items: center; gap: 8px; color: #6b7280; font-size: 14px; font-weight: 500; border-bottom: 1px solid #d1d5db; padding-bottom: 2px; }
+    .live-link svg { width: 16px; height: 16px; }
+    .live-link:hover { color: #000; border-bottom-color: #000; }
+
+    .site-footer { width: 100%; background: #111111; padding: 96px 0 48px; border-top: 1px solid #111111; overflow: hidden; position: relative; margin-top: 0; }
+    .site-footer::before { content: 'BusinessModelCraft'; position: absolute; left: 24px; top: 24px; font-family: var(--font-serif); font-size: min(12vw, 128px); line-height: 0.8; color: #fff; opacity: 0.06; letter-spacing: -0.04em; white-space: nowrap; }
+    .site-footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin-left: auto; width: fit-content; }
+    .footer-link { display: flex; align-items: center; gap: 12px; color: #6b7280; font-size: 14px; font-weight: 500; }
+    .footer-link:hover { color: #fff; }
+    .footer-link-icon-wrap { width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,0.1); display: inline-flex; align-items: center; justify-content: center; }
+    .footer-link:hover .footer-link-icon-wrap { background: #fff; color: #000; }
+    .footer-link-icon-wrap svg { width: 16px; height: 16px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; display: flex; justify-content: center; color: #6b7280; font-size: 13px; }
+
+    @media (min-width: 768px) {
+      .footer-links { align-items: flex-end; }
+      .footer-bottom { justify-content: flex-end; }
+    }
+
+    @media (max-width: 1023px) {
+      .canvas-grid-top { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+      .canvas-slot[style] { grid-column: auto !important; grid-row: auto !important; }
+      .canvas-grid-bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .site-header-inner { align-items: flex-start; }
+      .brand-title { font-size: 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      .breadcrumb, .canvas-section, .insight-inner, .site-header-inner, .site-footer-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-right { margin-left: auto; }
+      .hero h1 { font-size: 36px; }
+      .insight-title { font-size: 30px; }
+      .article-body p { font-size: 17px; }
+      .canvas-grid-top { grid-template-columns: 1fr; }
+    }
+  
+.case-switch-wrap { display: inline-flex; align-items: center; margin-left: 8px; }
+.case-switch-wrap select { height: 36px; border-radius: 999px; border: 1px solid #e5e7eb; padding: 0 12px; background: #fff; color: #111; font-size: 14px; }
+</style>
+<style id="company-bar-style">
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+</style></head>
+<body class="page lang-zh" id="page-body">
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand external-link" data-href-en="index.html" data-href-zh="index.html" href="index.html">
+<span class="brand-mark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" width="14" x="5" y="5"></rect><path d="M9 5v14" stroke="currentColor" stroke-width="2"></path><path d="M15 5v14" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="brand-title">商业模式画布</span>
+</a>
+
+</div>
+</header><nav aria-label="切换公司" class="company-bar"><a class="company-chip" href="index.html">全部</a><a class="company-chip" href="eastroc.html">东鹏饮料</a><a class="company-chip" href="yili.html">伊利</a><a class="company-chip" href="catl.html">宁德时代</a><a class="company-chip" href="united-imaging.html">联影医疗</a><a class="company-chip" href="apple.html">苹果</a><a class="company-chip" href="wuxi-apptec.html">药明康德</a><a class="company-chip is-current" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<section class="hero">
+<span class="industry-tag">乳制品 / 包装食品</span>
+<h1 class="font-serif">蒙牛：原奶便宜了三年，经营利润率还停在 8%</h1>
+<p>蒙牛把原奶做成可以天天重复的品牌习惯。2025 年毛利率升到 39.9%，经营利润率仍停在 8.0%，因为销售费用的绝对额几乎和伊利一样，收入却少了将近三成。液态奶仍在支付账单。奶酪和鲜奶在增长，体量还改不了这张损益表。</p>
+</section>
+<section class="canvas-section">
+<div class="canvas-grid-top"><div class="canvas-slot" style="grid-column: 1; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>重要合作伙伴</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>联营牧场，包括现代牧业和中国圣牧：稳住原奶。2025 年奶价低于养殖成本，蒙牛应占联营亏损 8.04 亿元。</li><li>经销商和共赢平台上的百万级终端：没有单一客户占收入 10% 以上，但 2025 年的拨备打在应收和委托贷款上。</li><li>会员店和零食量贩：给山姆、胖东来、沃尔玛做的定制款，是增量货架，也是最会压价的货架。</li><li>购买马苏里拉和稀奶油的餐饮客户：餐厅决定多余的奶能不能离开纸盒、写进菜单。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 12h-4l-3 9-6-18-3 9H2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></span>
+</div>
+<h2>关键业务</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>把常温白奶留在货架上，同时别把原奶降价全部让出去。这个价差就是利润。</li><li>运转低温酸奶和鲜奶的冷链。新品牌一年内抄不走的是这一段。</li><li>把奶酪、稀奶油和乳成分送进家庭和餐厅配方，让结构离开纯常温奶。</li><li>向经销渠道收现。2025 年的应收拨备，就是动销跟不上发货时的账单。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" fill="none" stroke="currentColor" stroke-width="2"></path><path d="m3.3 7 8.7 5 8.7-5" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M12 22V12" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>核心资源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>重复购买攒下的品牌梯度：特仑苏占高端白奶，每日鲜语占鲜奶，妙可蓝多占奶酪棒。丢掉这个习惯，比买一年广告更贵。</li><li>截至 2025 年连续 21 年的低温领先，加上工厂、冷库和冰柜。</li><li>百万级终端的路线密度。软件只是把靠腿铺出来的网记成账。</li><li>乳铁蛋白、酪蛋白、脱盐乳清的早期国产量产。技术是真的，收入尚未单独披露。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 3; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="4" rx="1" stroke="currentColor" stroke-width="2" width="18" x="3" y="8"></rect><path d="M12 8v13" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16.5 8a2.5 2.5 0 1 0 0-5C14 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>价值主张</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>对家庭：打开纸盒就能喝，牌子为这盒奶担保。特仑苏卖的是更好的一杯，软牛奶卖的是更多人喝得完的一杯。</li><li>对父母：奶酪棒和婴配粉是付款人做的重复营养决定，吃的人是孩子。</li><li>对餐厅和茶饮连锁：马苏里拉、稀奶油和黄油留在配方里，牛奶以另一道菜的形式出现。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 21-1.45-1.32C5.4 15.36 2 12.28 2 8.5A4.5 4.5 0 0 1 6.5 4 5 5 0 0 1 12 7a5 5 0 0 1 5.5-3A4.5 4.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.18Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户关系</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>常温奶是低价、高频的习惯。生命周期价值就是下一盒，再下一盒，前提是伸手就拿得到。</li><li>低温和鲜奶按天重置关系。配送断一次，关系就断一次。</li><li>餐饮关系写在配方里。替换成本高于家庭换一盒纯牛奶。</li><li>会员店定制款会把购物者训练成相信渠道的价格带。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10 17h4V5H2v12h3" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M14 9h4l4 4v4h-2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="7" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle><circle cx="17" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle></svg></span>
+</div>
+<h2>渠道通路</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>经销商加现代渠道仍搬走大部分常温奶。县域覆盖是旧机器。</li><li>公司正在为会员仓、零食量贩、内容电商和即时零售加费用。2026 年上半年营销增量就在这里。</li><li>鲜奶和酸奶靠冷链和冰柜，靠不了一条常温的全国货车线。</li><li>海外占 2025 年收入 5.5%，而且同比下降。艾雪在东南亚的冰淇淋名次还没有改变集团体量。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 5; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户细分</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>购买常温奶、用来每天随手喝一杯的家庭。付钱的人和喝的人是同一个。</li><li>购买奶酪棒和奶粉的父母。孩子吃，父母付钱。</li><li>把马苏里拉和稀奶油当配料的披萨店、烘焙房和茶饮连锁。</li><li>购买中老年奶粉的年长消费者。蒙牛称这个窄品类第一，伊利则在更宽的成人奶粉上称第一。</li></ul>
+</div>
+</section></div></div><div class="canvas-grid-bottom"><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M2 7h20v10H2z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="16" cy="12" fill="currentColor" r="1"></circle></svg></span>
+</div>
+<h2>成本结构</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>2025 年销售成本约占收入 60%。毛利率 39.9%，靠更便宜的原奶上升 0.3 个百分点。</li><li>销售及经销费用占 26.3%，金额 216.1 亿元，和伊利用来销售大得多的收入基数的钱几乎一样。</li><li>经营利润率停在 8.0%。再往下，闲置工厂和渠道信用大约计提了 23.2 亿元。</li><li>毛利以上它像品牌公司。毛利以下，成本堆叠更像一家渠道公司。</li></ul>
+</div>
+</section></div><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 7h6v6" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>收入来源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>液态奶 2025 年 649.4 亿元，占收入 79%，占分部利润九成以上。这仍是公司本身。</li><li>奶酪 52.7 亿元，增长 21.9%，分部利润只有 2.1 亿元。在长，还没有变成新的利润中心。</li><li>冰淇淋、奶粉和其他乳原料补上其余部分。海外收入 45.5 亿元。</li><li>客户付费买的是可重复的结果：每天一杯放心的奶、孩子的零食，或一道不会断供的菜。</li></ul>
+</div>
+</section></div></div>
+</section>
+<section class="insight-section">
+<div class="insight-inner">
+<h2 class="insight-title font-serif">深度解析</h2>
+<blockquote>
+<p>2025 年蒙牛收入 822.4 亿元，同比下降 7.3%，经营现金流创出 87.5 亿元的新高，归母净利润只剩 15.5 亿元。缺口主要来自闲置工厂，以及收不回来的渠道款项。2026 年上半年收入恢复增长 7.8%，液态奶仍占 75.6%。钱还在从这门生意里流出来，利润表却在消化上一轮多建的工厂和多铺的货。</p>
+</blockquote>
+<h2>一、解码商业基因</h2>
+<p>中国家庭把蒙牛放进购物车，是为了把不稳定的原奶变成一件可以天天重复的事：打开纸盒就能喝，牌子替你担保这盒奶没出问题。常温超高温灭菌奶把新鲜牛奶变成能铺到县城的标品。特仑苏把同一盒奶做成“喝好一点”，沙漠有机和每 100 毫升 4.0 克蛋白是溢价的理由。2025 年的软牛奶对准乳糖不耐受的人，定位是“更多人能喝的牛奶”。基本盘的任务很具体，让本来会放下牛奶的人继续喝。[来源: 蒙牛 2025 年业绩公告]</p>
+<p>液态奶里，付钱的人和喝的人大多是同一个人。换到儿童奶酪棒和婴幼儿配方奶粉，付钱的是父母，吃的是孩子。再换到马苏里拉和稀奶油，付钱的是披萨店、烘焙房和茶饮连锁，牛奶在后厨里消失，食客看到的是另一道菜。三条线完成的任务不同。公司把需求写成“喝上奶、喝好奶、喝对奶”，产品对应基础营养、功能营养和医学营养。常温事业部列过五个推进方向：性价比、营养、街饮、清爽、功能。白奶的胃容量见顶之后，增量来自把牛奶做成饮料、零食和配料。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告]</p>
+<p>低温是另一张网。酸奶和鲜奶要冷链，保质期以天计，工厂得离城市近。蒙牛称低温业务截至 2025 年已连续 21 年市场份额第一，2026 年上半年仍保持行业第一。鲜奶品牌每日鲜语走高端，并给盒马、山姆做定制款。公司披露，2026 年上半年鲜奶、奶酪、奶粉（可比口径）增速都超过 30%，而包含常温奶、乳饮料、酸奶和鲜奶的液态奶分部只增长 5.2%。鲜奶把平均数拉高了，常温大盘慢于这个平均数。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告]</p>
+<p>奶酪是把奶吃掉。妙可蓝多同时做家庭和个人消费者，以及餐饮工业客户。奶酪棒仍是儿童零食，奶酪片、小三角和常温奶酪片往家庭餐桌延伸。餐饮端用原制马苏里拉、稀奶油和黄油供给西式快餐、烘焙和茶咖。2026 年上半年，纽锐拓消费者指数显示，妙可蓝多包装奶酪整体份额居首，奶酪棒保持领先，奶酪片超过外资品牌。奶粉被出生人口切成两截：婴配粉品牌瑞哺恩在缩量的池子里拼配方，成人线悠瑞押中老年。截至 2025 年 12 月，蒙牛称中老年奶粉登顶全渠道份额第一。这是一个窄品类的名次。伊利披露的是更宽的成人奶粉零售额，2025 年份额 25.0%，同样称第一。两个名次的统计边界不同。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告；伊利 2025 年年度报告]</p>
+<h2>二、赚钱的逻辑</h2>
+<blockquote>
+<p><strong>业务快照</strong></p>
+<table>
+<tr>
+<th>指标</th>
+<th>数值</th>
+</tr>
+<tr>
+<td>股价</td>
+<td>22.26 港元（2026-12-04 收盘）</td>
+</tr>
+<tr>
+<td>市值</td>
+<td>约 862 亿港元（2026-12-04）</td>
+</tr>
+<tr>
+<td>收入（2025 年全年）</td>
+<td>822.4 亿元，同比 -7.3%</td>
+</tr>
+<tr>
+<td>毛利率（2025 年全年）</td>
+<td>39.9%</td>
+</tr>
+<tr>
+<td>经营利润率（2025 年全年）</td>
+<td>8.0%</td>
+</tr>
+<tr>
+<td>销售及经销费用率（2025 年全年）</td>
+<td>26.3%</td>
+</tr>
+<tr>
+<td>收入（2026 年上半年）</td>
+<td>447.9 亿元，同比 +7.8%</td>
+</tr>
+<tr>
+<td>液态奶占比（2026 年上半年）</td>
+<td>75.6%</td>
+</tr>
+</table>
+<p>[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告；港交所行情，2026-12-04]</p>
+</blockquote>
+<p>2025 年每 100 元收入里，大约 60 元是销售成本，毛利 39.9 元，比上年高 0.3 元。公司把毛利率上升归因为原奶降价和品类结构。销售及经销费用拿走 26.3 元。其中产品和品牌宣传及营销占收入 9.0%，这项费用的金额上升 4.2%，费率从 8.0% 升到 9.0%。行政费用约占 5.0 元。经营利润剩下 8.0 元，对应 65.6 亿元，同比下降 9.5%。收入少了，规模效益变弱，费率不降反升。[来源: 蒙牛 2025 年业绩公告]</p>
+<p>经营利润再往下，账就难看了。年内对已停用且短期不打算重启的生产设施，以及对还款能力不确定的应收和委托贷款，合计计提约 23.2 亿元。应占联营公司亏损 8.04 亿元，联营对象包括现代牧业、中国圣牧这类牧场。归母净利润因此只有 15.45 亿元。业绩演示材料给出经调整归母净利润 39.60 亿元，同比仍降 10.7%，调整项主要是上述减值和圣牧土地减值对联营亏损的影响。经营现金流 87.5 亿元，同比增加 5.0%，公司称为历史新高。董事会建议末期股息每股 0.520 元，合计 20.2 亿元，高于当年归母净利润，低于经营现金流。利润表在出清，现金没有跟着塌。[来源: 蒙牛 2025 年业绩公告；蒙牛 2025 年业绩演示材料]</p>
+<p>收入结构解释了这 8% 为什么难搬家。2025 年液态奶 649.4 亿元，下降 11.1%，仍占收入 79.0%，分部利润 46.9 亿元。冰淇淋 53.9 亿元，增长 4.2%，分部利润 1.7 亿元。奶酪 52.7 亿元，增长 21.9%，分部利润 2.1 亿元。奶粉 36.4 亿元，分部利润 1.1 亿元。五个分部盈亏相抵后约 50.6 亿元，液态奶占了九成以上。奶酪是增长最快的大品类之一，利润贡献仍是零头。没有单一客户占收入 10% 以上。海外收入 45.5 亿元，占 5.5%，低于 2024 年的 47.2 亿元。[来源: 蒙牛 2025 年业绩公告]</p>
+<p>2026 年上半年收入 447.9 亿元，增长 7.8%。毛利率 40.8%，比上年同期的 41.7% 下降 0.9 个百分点。公司给出两个原因：2025 年下半年部分基础产品降价，降价留在了 2026 年上半年的售价里；包材、椰子油、蛋白粉涨价。原奶在这半年被描述为供需趋衡、价格企稳，毛利率下滑另有原因。经营利润 36.8 亿元，增长 3.9%，经营利润率 8.2%，低于上年同期的 8.5%。销售费用率从 27.9% 降到 27.6%，金额仍增加 6.4%。宣传和营销费用增加 11.1%。公司称产品和品牌宣传费用同比稳定，增加的是内容电商和即时零售等新渠道费用。归母净利润 23.7 亿元，增长 15.9%，其中按税法补缴所得税减少利润 3.2 亿元。联营公司从上年同期亏损 5.85 亿元转为盈利 0.40 亿元。经营现金流 24.9 亿元，下降 11.1%，公司归因于所得税增加。[来源: 蒙牛 2026 年中期业绩公告]</p>
+<p>上半年的结构比全年好看一点，也好看得有限。液态奶 338.7 亿元，增长 5.2%，占比 75.6%。冰淇淋 42.1 亿元，按分部收入计算增长约 8.5%。国内冰淇淋是双位数增长，整体被海外拖着。奶粉 20.6 亿元，增长 22.8%，公司另称可比口径超过 30%。奶酪 31.5 亿元，增长 32.6%，其中妙可蓝多收入增长 28.7%。冰淇淋上半年分部利润 7.3 亿元，这是旺季，不能当成全年利润率。奶酪分部利润 2.3 亿元，分部利润率约 7%，接近液态奶的约 7.6%，高于 2025 年全年奶酪约 4% 的分部利润率。增长品类开始挣钱，还没有挣到能替代液态奶的程度。[来源: 蒙牛 2026 年中期业绩公告]</p>
+<p>对照伊利，差距主要在利润转化。2025 年伊利营业收入 1156.4 亿元，增长 0.21%，归母净利润 115.7 亿元。液体乳收入 704.2 亿元，下降 6.11%，和蒙牛的 649.4 亿元已经离得不远。奶粉及奶制品 327.7 亿元，增长 10.4%；冷饮 98.2 亿元，增长 12.6%。液体乳相对伊利营业收入约占六成，蒙牛液态奶占 79%。更硬的对照是销售费用的绝对额。伊利 2025 年销售费用 215.4 亿元，费率 18.6%。蒙牛销售及经销费用 216.1 亿元，费率 26.3%。两家花在销售上的钱几乎一样多，蒙牛的收入少了将近三成。口径不完全相同，量级足够说明问题：蒙牛的品牌和渠道，是按一个更大的销售额铺开的，2025 年的销售额没有接住它。[来源: 伊利 2025 年年度报告；蒙牛 2025 年业绩公告]</p>
+<h2>三、增长飞轮与护城河</h2>
+<p>更多终端曾经带来更低的单箱物流成本，广告被更大的销量摊薄，特仑苏的溢价让牧场愿意签长期供奶合同，奶质稳定再支撑下一次铺货。液态奶每年还在增长的时候，这套循环成立。2022 到 2024 年，欧睿口径的中国液态奶市场规模复合增长率为 -4.2%，在此之前的 2011 到 2021 年是 7.2%。尼尔森 IQ 口径的 2025 年乳品全渠道增速为 -8.6%。品类停止增长之后，多铺一家店，常常是在伊利已经覆盖的店里抢同一盒白奶。蒙牛自己写了：收入下降，规模经济效益被削弱。毛利率升了 0.3 个百分点，经营利润率降了 0.2 个百分点。多出来的一圈周转，主要变成了费用。[来源: 蒙牛 2025 年业绩公告；21世纪经济报道 2026-03-27，引欧睿与尼尔森 IQ]</p>
+<p>品牌梯度是多年重复购买攒下来的。特仑苏占着高端白奶的心智，纯甄做常温酸奶，优益C 做活性乳酸菌饮料，每日鲜语做鲜奶，妙可蓝多做奶酪棒。新进入者买得起一年的广告和货架。父母下一次拿起哪根奶酪棒，是过去十年一次次购买写成的。伊利 2025 年液体乳收入已经和蒙牛接近，并称液态类乳品零售额份额第一，婴配粉零售额份额 18.3%，成人奶粉 25.0%，冷饮连续 31 年第一。蒙牛守住低温 21 年和若干窄品类。牌桌上坐着的是两个都有完整品牌梯度的公司，利润厚的那一家销售额更大。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告；伊利 2025 年年度报告]</p>
+<p>冷链比广告难抄。常温奶可以靠经销商把纸盒运到远处。鲜奶和低温酸奶要工厂、冷库、冰柜和每天的配送。公司称“共赢”平台已把百万级终端放在线上管理。这是腿和冰柜堆出来的网络，软件是账本。2026 年上半年鲜奶增速超过 30%，公司称线上鲜奶份额第一，会员店和零食渠道的定制款在放量。冷链的复制周期以年计。它护住的是低温和鲜奶。占收入四分之三的常温奶，对手的货架明天就能再摆一排。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告]</p>
+<p>加工深度是更新的一层壁垒，目前还薄。奶酪片超过外资，原制马苏里拉替代进口，稀奶油卖进茶饮连锁。餐厅改配方，比家庭换一盒纯牛奶慢，因为供应断一天，门店就断一道产品。2026 年上半年中期报告写明，奶立方的乳铁蛋白、膜分离酪蛋白、脱盐乳清粉 D90 已实现国产量产。虹摹生物是公司披露的、同时持有 2’-岩藻糖基乳糖和乳糖-N-新四糖两张国内许可的本土企业，这两种母乳低聚糖已经用在瑞哺恩、未来星和每日鲜语上。第一财经对业绩会的记录里，高飞提到乳铁蛋白大约 14 公斤牛奶提取 1 克。技术是真的。这部分收入没有单独披露。2025 年海外收入还在下降。艾雪在印尼冰淇淋份额第一，菲律宾即食冰淇淋第二，越南第二，体量仍只是集团的一翼。贝拉米在 2024 年商誉和无形资产减值合计 46.4 亿元，考虑递延税项后对利润的综合影响 39.8 亿元。2025 年这个品牌收入恢复双位数增长，澳洲有机和中国跨境有机的销量名次还在。货可以继续卖。当初支付的价格没有变成护城河。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告；第一财经对 2026 年中期业绩会的报道]</p>
+<p>这些壁垒够让蒙牛留在中国乳业的牌桌上，够让低温、奶酪棒和若干乳成分原料不容易在三年内被一个新牌子抄走。它们留不住常温白奶在价格战里的每箱利润。伊利已经有一张更赚钱的同类网络。</p>
+<h2>四、风险与隐忧</h2>
+<p>最需要盯住的变量，是牧场收购价和货架售价之间的价差，再扣掉收入里那 26% 的销售费用。</p>
+<p>2025 年毛利率上升，是因为原奶便宜的速度快于售价下跌。2026 年上半年毛利率已经回落，主因是基础产品降价，以及包材和油脂、蛋白粉，原奶当时还在企稳。中报之后，收购价开始回升。第一创业证券引农业农村部和荷斯坦的数据：2026 年 8 月散奶均价 3.31 元/公斤，环比上涨 0.30 元，合同奶价 3.06 元/公斤；9 月前两周散奶均价 3.63 元/公斤。该报告称，监测口径奶牛存栏到 2026 年 8 月末为 575.9 万头，较 2024 年 2 月高点减少 72.6 万头，后备牛补进产奶群通常要两年。供给收得慢，奶价就有条件从 2021 年下半年以来大约三成的跌幅里往上修。蒙牛在这张表上，品牌端受益于便宜原奶，牧场端承担亏损。2025 年应占联营亏损 8.04 亿元就是这个方向。奶价回升时，牧场的权益法损益会好看，品牌的销售成本上升。2026 年上半年联营已经转盈 0.40 亿元，毛利率同时掉了 0.9 个百分点。两条线开始对调。货架价如果抬不上去，39.9% 的毛利率就是这轮便宜原奶的高点。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告；第一创业证券《奶价回升、销售改善，奶业景气进入修复阶段》，2026-09-24]</p>
+<p>渠道正在改写谁说了算。会员仓、零食量贩、即时零售是公司主动去抢的增长。常温奶给定制款进胖东来、沃尔玛，鲜奶进盒马和山姆，奶酪棒进零食系统。2026 年上半年营销费用的增量，公司写在这些新渠道上，产品和品牌宣传费用本身保持稳定。新渠道带来动销，也训练购物者按渠道的价格带买奶。广告可以继续占到收入的 9% 到 11%。定价权若留在会员店和折扣店，这笔广告买到的是进店资格，买到的溢价会变少。[来源: 蒙牛 2026 年中期业绩公告]</p>
+<p>结构上的算术更慢。2026 年上半年奶酪只占收入 7.0%，奶粉 4.6%，液态奶 75.6%。奶酪增速 32.6%，液态奶 5.2%。这个差距要维持很多年，奶酪才大到改得动集团费用率。2025 年全年奶酪分部利润只有 2.1 亿元。上半年利润率向液态奶靠拢，这条线开始像一门正经生意，离改写公司还远。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告]</p>
+<p>渠道信用和多余的工厂是上一轮扩张留下的账单。2025 年那 23.2 亿元拨备，一块是工厂停了、短期不打算重启，一块是客户应收和委托贷款。经销模式在动销差的时候，会把风险留在应收里。2024 年的贝拉米减值是另一类错误：为海外婴配粉的成长故事付了过高的价格。两笔都已经进了历史报表。2026 年上半年应收减值转为小额拨回，资本开支降到 4.9 亿元，上年同期是 10.1 亿元。出清还在继续。需要防的是下一轮增长重新靠压货和垫资完成。6 月末流动负债超过流动资产 50.9 亿元，计息借款升到 307 亿元，现金也升到 172 亿元。公司解释为短期融资，用来储备偿还以后到期的外币债务。债务权益比从 2025 年末的 53.8% 升到 64.9%。账上有 172 亿元现金，短期偿债排得开。借款期限变短之后，容错空间比 2025 年末小了一圈。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告]</p>
+<p>食品安全是单点风险。一盒出问题的奶，可以在一个季度里打掉多年的品牌梯度。这是乳业的共同约束。2025 到 2026 年的报表里，它没有表现为一条单独的特殊亏损。</p>
+<h2>五、终局</h2>
+<p>蒙牛处在规模期的后半段。液态奶的国土覆盖已经完成，再增加一箱，成本不再自动下降。2025 年的动作符合这个阶段：资本开支从 35.8 亿元降到 24.9 亿元，雇员成本从 81.3 亿元降到 77.3 亿元，年末雇员超过 3.8 万人，计息借款从 346 亿元降到 254 亿元。公司在给一张过大的运营网减重。2026 年上半年收入恢复后，新渠道营销又加了回去。这个阶段的矛盾就在这里：把销量做回来，同时避免把 2023 到 2025 年的价格战再打一遍。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告]</p>
+<p>常温液奶更接近规模报酬递减。每多一箱，冰柜、经销商和广告几乎跟着增加。2025 年已经演示过：销售费用的绝对额没有随收入降够，费率上升，经营利润率停在 8% 附近。多一倍饮户，不会让下一盒奶更好喝。网络效应在这里不成立。低温、奶酪和乳成分原料有更好的局部经济。冷链密度上来之后，单店配送会便宜一些。餐厅一旦把马苏里拉写进配方，替换成本高于换一盒纯牛奶。乳铁蛋白有技术门槛。这些局部在 2025 年还太小。液态奶分部利润占全部分部利润的九成以上。公司的利润形状，仍是一盒常温奶的形状。[来源: 蒙牛 2025 年业绩公告]</p>
+<p>天花板看得到。喝奶受胃和人口限制，婴配粉还受出生人数限制。欧睿那个从正增长掉到连续收缩的液态奶市场，就是天花板的实测。剩下的空间在结构：鲜奶、奶酪、餐饮用乳脂、功能粉、可单列的乳成分。蒙牛把这叫“一体两翼”。一体是常温、低温、鲜奶、冰淇淋、奶粉、奶酪。两翼是营养创新和海外。2026 年上半年，一体里的鲜奶、奶酪、可比口径奶粉确实在高速增长。两翼里的海外收入，2025 年仍只有 5.5%，而且在下降。集团的收入体感仍来自国内液态奶。[来源: 蒙牛 2025 年业绩公告；蒙牛 2026 年中期业绩公告；21世纪经济报道 2026-03-27，引欧睿]</p>
+<p>这是一门真实的品牌生意，利润转化平庸。品牌、冷链和奶酪配方让一个新牌子很难把它挤出去。8% 的经营利润率和 26% 的销售费用率，是市场份额没有自动变成厚利润的证据。伊利用一份几乎相同的销售费用撑起高得多的利润，靠的是更低的费率、更大的奶粉和冷饮，以及没有在 2024 年吞下贝拉米那种规模的减值。蒙牛要靠近那种利润结构，得让液态奶以外的利润真正变大，并且让销售费用的绝对额不要再跟着新渠道一起涨。2026 年上半年只让人看到前一件事的开头。[来源: 蒙牛 2025 年业绩公告；伊利 2025 年年度报告]</p>
+<h2>六、总结与点评</h2>
+<p>整张画布里最关键的一个数，是扣掉销售费用之后，一公斤原奶和一盒品牌奶之间还剩多少钱。</p>
+<p>原奶便宜的三年，这个价差几乎没有变宽。毛利率只多了 0.3 个百分点，因为货架价一起往下走了。经营利润率停在 8%。便宜的奶被让利和费用吃掉，留下创纪录的经营现金流，以及一张被减值压瘦的利润表。品牌和渠道还在收现。上一轮按更高销量建的工厂，和垫出去的货款，有一部分收不回来，于是记成了减值。[来源: 蒙牛 2025 年业绩公告]</p>
+<p>2026 年的方向换了。收入回到增长，奶酪和鲜奶的增速够高，联营牧场转盈，散奶价格在中报之后明显回升。对品牌商，这是成本端摆回来。会员店、零食渠道和伊利如果允许蒙牛把售价抬上去，价差还能维持，8% 有机会随着销量恢复稍稍变厚。售价如果抬不上去，2025 年那种奶越便宜、利润率越不动的局面，会变成奶越贵、利润率越薄。[来源: 蒙牛 2026 年中期业绩公告；第一创业证券，2026-09-24]</p>
+<p>奶酪、乳铁蛋白和艾雪值得做。喝奶的增量有限，吃奶和把奶拆成成分还有空间。它们现在改变不了公司。能改变公司的，仍是常温奶的售价能不能在原奶上涨时站住，以及那 216 亿元销售费用会不会随着收入恢复被摊薄。摊薄了，这是一门成熟、能产现金的品牌生意。摊不薄，它就停在现在这个位置：中国乳业里很难被挤掉的第二名，利润率长期停在渠道公司的厚度上。[来源: 蒙牛 2025 年业绩公告]</p>
+</div>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-06",
+  "note": "全球出货用 EVTank。中国产量 2024 用同文种工信部公报。2018–2023 沿用原分析表对工信部和 EVTank 的转引，本次没有逐条回查这两家的历史原文。2025 年工信部尚未发布同文种全年公报，中国动力加储能用中国汽车动力电池产业创新联盟，不含消费电池，不能和工信部总产量连成一条线。宁德产量不在本文件，由年报产销表另计。",
+  "rows": [
+    {"year": 2018, "global_shipment_gwh": 196, "china_production_gwh": 102, "china_consumer_gwh": null, "china_power_gwh": null, "china_storage_gwh": null, "grade": "article", "source": "原分析表转引 EVTank / 工信部，未回查机构原文"},
+    {"year": 2019, "global_shipment_gwh": 239, "china_production_gwh": 117, "china_consumer_gwh": null, "china_power_gwh": null, "china_storage_gwh": null, "grade": "article", "source": "原分析表转引 EVTank / 工信部，未回查机构原文"},
+    {"year": 2020, "global_shipment_gwh": 294, "china_production_gwh": 148, "china_consumer_gwh": null, "china_power_gwh": null, "china_storage_gwh": null, "grade": "article", "source": "原分析表转引 EVTank / 工信部，未回查机构原文"},
+    {"year": 2021, "global_shipment_gwh": 562, "china_production_gwh": 324, "china_consumer_gwh": 72, "china_power_gwh": 220, "china_storage_gwh": 32, "grade": "article", "source": "原分析表转引 EVTank / 工信部，未回查机构原文"},
+    {"year": 2022, "global_shipment_gwh": 958, "china_production_gwh": 750, "china_consumer_gwh": 74, "china_power_gwh": 546, "china_storage_gwh": 130, "grade": "article", "source": "原分析表转引 EVTank / 工信部，未回查机构原文"},
+    {"year": 2023, "global_shipment_gwh": 1203, "china_production_gwh": 940, "china_consumer_gwh": 80, "china_power_gwh": 675, "china_storage_gwh": 185, "grade": "article", "source": "原分析表转引 EVTank / 工信部。2024 年全球 1545.1、同比 28.5% 倒推约 1202，与 1203 可衔接"},
+    {"year": 2024, "global_shipment_gwh": 1545.1, "global_power_gwh": 1051.2, "global_storage_gwh": 369.8, "global_small_gwh": 124.1, "china_shipment_gwh": 1214.6, "china_shipment_share": 78.6, "china_production_gwh": 1170, "china_consumer_gwh": 84, "china_power_gwh": 826, "china_storage_gwh": 260, "grade": "primary", "source": "EVTank《中国锂离子电池行业发展白皮书（2025年）》出货量；工信部 2025-02-27《2024年全国锂离子电池行业运行情况》产量"},
+    {"year": 2025, "global_shipment_gwh": 2280.5, "global_power_gwh": 1495.2, "global_storage_gwh": 651.5, "global_small_gwh": 133.9, "china_shipment_gwh": 1888.6, "china_shipment_share": 82.8, "china_power_storage_production_gwh": 1755.6, "china_power_storage_sales_gwh": 1700.5, "china_power_sales_gwh": 1200.9, "china_storage_sales_gwh": 499.6, "grade": "primary", "source": "EVTank《中国锂离子电池行业发展白皮书（2026年）》出货量；中国汽车动力电池产业创新联盟 2025 年动力和储能电池产量、销量。不含消费电池，不是工信部总产量"}
+  ],
+  "latest_progress": {
+    "period": "2026年1–10月",
+    "scope": "中国动力和储能电池，不含消费电池",
+    "production_gwh": 2078.1,
+    "production_yoy": 60.8,
+    "sales_gwh": 1912.1,
+    "sales_yoy": 55.1,
+    "source": "中国汽车动力电池产业创新联盟 2026 年 10 月月度信息，2026-11-19"
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b6e8a">
+<title>联影医疗 · 研究台</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#overview"><span class="brand-mark">影</span>联影医疗<span class="brand-sub">研究台</span></a>
+  <nav aria-label="主导航">
+    <a href="#overview">概览</a>
+    <a href="#industry">行业读法</a>
+    <a href="#mix">产品与地区</a>
+    <a href="#financials">财务</a>
+    <a href="#valuation">估值</a>
+    <a href="#sources">来源</a>
+  </nav>
+  <span class="top-status"><i class="status-dot"></i>本地研究 · 2026-12-06</span>
+</header>
+<main id="app"><p class="loading">正在读取联影医疗研究数据…</p></main>
+<dialog id="chart-dialog">
+  <header><h2 id="dialog-title">图表</h2><button id="close-dialog" type="button">关闭</button></header>
+  <div class="chart-box tall"><canvas id="zoom-chart"></canvas></div>
+</dialog>
+<footer>联影医疗研究台 · 金额为亿元人民币，另有标注除外 · 只供研究，不构成投资建议 · <a href="/Home.md">公司研究库</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

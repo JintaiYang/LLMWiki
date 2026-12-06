@@ -1,0 +1,82 @@
+{
+  "as_of": "2026-12-06",
+  "count": 15,
+  "passed": 15,
+  "checks": [
+    {
+      "name": "2026Q3对照三季报 / revenue",
+      "passed": true,
+      "detail": "2960.31"
+    },
+    {
+      "name": "2026Q3对照三季报 / net_profit",
+      "passed": true,
+      "detail": "444.03"
+    },
+    {
+      "name": "2026Q3对照三季报 / cfo",
+      "passed": true,
+      "detail": "927.0"
+    },
+    {
+      "name": "2026Q3对照三季报 / capex",
+      "passed": true,
+      "detail": "471.81"
+    },
+    {
+      "name": "2026Q3对照三季报 / assets",
+      "passed": true,
+      "detail": "9151.4"
+    },
+    {
+      "name": "2026Q3对照三季报 / cash",
+      "passed": true,
+      "detail": "1331.74"
+    },
+    {
+      "name": "资产=负债+权益 / 20260930",
+      "passed": true,
+      "detail": "9151.4"
+    },
+    {
+      "name": "债务观察口径 / 20260930",
+      "passed": true,
+      "detail": "1628.53"
+    },
+    {
+      "name": "2025原年报利润",
+      "passed": true,
+      "detail": "渠道与原年报同为528.49亿"
+    },
+    {
+      "name": "2024渠道已重述",
+      "passed": true,
+      "detail": "原年报586.71，渠道558.05，页面分开"
+    },
+    {
+      "name": "A股收盘",
+      "passed": true,
+      "detail": "2026-12-04T00:00:00.000"
+    },
+    {
+      "name": "H股收盘",
+      "passed": true,
+      "detail": "AKShare stock_hk_daily"
+    },
+    {
+      "name": "单季差分",
+      "passed": true,
+      "detail": "2025Q4来自同一快照"
+    },
+    {
+      "name": "资产负债表不差分",
+      "passed": true,
+      "detail": "期末余额"
+    },
+    {
+      "name": "估值情景保留",
+      "passed": true,
+      "detail": "不在页面重算30年现金流"
+    }
+  ]
+}

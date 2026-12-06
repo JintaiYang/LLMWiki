@@ -1,0 +1,116 @@
+{
+  "retrieved_at": "2026-12-06T12:47:58.169869+00:00",
+  "reports": [
+    {
+      "id": "annual_2018_1206071588",
+      "title": "2018年年度报告",
+      "date": "2019-04-23",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-04-23/1206071588.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2018_1206071588.pdf",
+      "sha256": "55ef2e038ef27dc0581b3c4cd48b1fe89a5b03477f1d385acee2df9980c44be9",
+      "txt": "02_原始资料/定期报告/annual_2018_1206071588.txt",
+      "pages": 267
+    },
+    {
+      "id": "annual_2019_1207447279",
+      "title": "2019年年度报告",
+      "date": "2020-04-02",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-04-02/1207447279.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2019_1207447279.pdf",
+      "sha256": "4d55c7a6c7f2e6d3e09d923ad26ef1bcf6bb6e9b965c105df8fbefe012f47ec4",
+      "txt": "02_原始资料/定期报告/annual_2019_1207447279.txt",
+      "pages": 253
+    },
+    {
+      "id": "annual_2020_1209846282",
+      "title": "2020年年度报告",
+      "date": "2021-04-29",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-04-29/1209846282.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2020_1209846282.pdf",
+      "sha256": "4e24cbf69075bfe1b534436ca815802957c2a1ac8a094f67b4fc316cc2167e80",
+      "txt": "02_原始资料/定期报告/annual_2020_1209846282.txt",
+      "pages": 285
+    },
+    {
+      "id": "annual_2021_1212976151",
+      "title": "2021年年度报告",
+      "date": "2022-04-20",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-20/1212976151.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2021_1212976151.pdf",
+      "sha256": "4713e195d75eb35e171eebc5c10508f23c9ac4c3cc8a7407f686c618e4cb8a43",
+      "txt": "02_原始资料/定期报告/annual_2021_1212976151.txt",
+      "pages": 328
+    },
+    {
+      "id": "annual_2022_1216645583",
+      "title": "2022年年度报告",
+      "date": "2023-04-28",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-28/1216645583.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2022_1216645583.pdf",
+      "sha256": "71f358f99b963479727886a996f4dc138ab2fc69d48fe753c8e5e4d02df2a71a",
+      "txt": "02_原始资料/定期报告/annual_2022_1216645583.txt",
+      "pages": 326
+    },
+    {
+      "id": "annual_2023_1219856065",
+      "title": "2023年年度报告",
+      "date": "2024-04-27",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219856065.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2023_1219856065.pdf",
+      "sha256": "9659c94de7c62249e711711daf13ebf8ec978476fa42edfb8178ea9ccf2afa88",
+      "txt": "02_原始资料/定期报告/annual_2023_1219856065.txt",
+      "pages": 339
+    },
+    {
+      "id": "annual_2024_1223371173",
+      "title": "2024年年度报告",
+      "date": "2025-04-29",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-29/1223371173.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2024_1223371173.pdf",
+      "sha256": "4bb8bfaa68fbbe2c9a07198a32e3228ecfcf067e1ddd42fa44fa52fdca63622b",
+      "txt": "02_原始资料/定期报告/annual_2024_1223371173.txt",
+      "pages": 400
+    },
+    {
+      "id": "annual_2025_1225059012",
+      "title": "2025年年度报告",
+      "date": "2026-03-31",
+      "kind": "annual",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059012.PDF",
+      "pdf": "02_原始资料/定期报告/annual_2025_1225059012.pdf",
+      "sha256": "b740bc7c4c8839639cf1f86ad0ebac0405924c9b2b595958509e6d8659ba41c3",
+      "txt": "02_原始资料/定期报告/annual_2025_1225059012.txt",
+      "pages": 376
+    },
+    {
+      "id": "semi_2026_1225529856",
+      "title": "2026年半年度报告",
+      "date": "2026-08-29",
+      "kind": "semi",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225529856.PDF",
+      "pdf": "02_原始资料/定期报告/semi_2026_1225529856.pdf",
+      "sha256": "d81d42e877ceaef651b020ed75bbf46ac49124c8bc5b57f85292bfb7eef41ad4",
+      "txt": "02_原始资料/定期报告/semi_2026_1225529856.txt",
+      "pages": 297
+    },
+    {
+      "id": "quarter_2026_1225641895",
+      "title": "2026年三季度报告",
+      "date": "2026-10-30",
+      "kind": "quarter",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641895.PDF",
+      "pdf": "02_原始资料/定期报告/quarter_2026_1225641895.pdf",
+      "sha256": "48335c9216d77309a0bf93913eef1ddd73ac81ad1f191f0a102e4e1debd1944e",
+      "txt": "02_原始资料/定期报告/quarter_2026_1225641895.txt",
+      "pages": 12
+    }
+  ],
+  "sha256": "27c88463875a8a82aec3116530036ffd0113e9121fd5171ab2f49e1e3204c0e4"
+}

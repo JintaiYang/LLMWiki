@@ -1,0 +1,14 @@
+{
+  "large_chart_pointer_hover": "2025毛利率35.08%，即时提示并高亮",
+  "small_chart_event_hover": "2016毛利率39.51%，表格小曲线支持",
+  "missing_value_hover": "2016研发费用率未披露，未显示0或虚构点",
+  "keyboard": "净利率图左键显示2024年17.34%",
+  "leave_and_period_change": "隐藏提示，季度卡片同步更新",
+  "ratio_cards": 8,
+  "ratio_charts": 4,
+  "ratio_filter_metrics": 35,
+  "percentage_change_unit": "百分点，余额比率较期初，收益率季度不年化",
+  "mobile_width": 390,
+  "mobile_overflow": false,
+  "javascript_errors": []
+}

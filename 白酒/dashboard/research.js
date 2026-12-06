@@ -42,7 +42,7 @@
     basic_eps: "EPS = 基本每股收益。采用财报披露的加权平均股数口径，不是简单用净利润除以年末股数。",
     current_pe: "静态PE = 当前快照收盘价 × 同日总股本 / 最新完整年归母净利润。表示以过去一年利润计算的价格倍数，非TTM；亏损时不适用。",
     cfo_conversion: "五年累计经营现金转化：五年CFO合计 / 同期合并净利润合计，观察账面利润有多少现金支撑。不是单年度净现比。",
-    style_tag: "估值×基本面结合V5财务分与最新完整年报现金流计算的基准DCF。现价低于已核验可比的DCF每股价值时判为低估；净现金、股本或估值输入未核验时标记DCF估值待核验，不用PE或股息率替代。完整规则见评分方法。",
+    style_tag: "估值×基本面结合V5财务分与最新完整年报现金流计算的基准DCF预估值。现价低于基准预估值时判为低估；净现金核验后计入调整，尚未核验时使用未调整的预估值。缺少实际估值、股本或财务分时才标记资料不足。完整规则见评分方法。",
     pp: "pp = percentage points，百分点。利润率从20%升到22%，变化为+2 pp；相对增幅则是10%，两者不同。",
   };
   const explainedMetrics = new Set(["cfi", "cff", "fcff", "roic", "owner_fcf", "capex_intensity", "current_ratio", "quick_ratio_multiple", "contract_liabilities", "cfo_conversion", "fcf_conversion", "liquidity_constraint", "other_receivables_constraint", "receivables_constraint", "style_tag", "pp"]);
@@ -404,7 +404,7 @@
     }) })).filter((group) => group.columns.length);
   }
   function comparisonColumns() {
-    return [comparisonColumn("score", "财务质量", "score", "V5 最终财务分；缺关键项时总分留空", "分 / 100"), comparisonColumn("style_tag", "估值×基本面", "style", "最新年报基准DCF结合V5财务分；净现金未核验时暂不判断低估，按分类序号排序", ""), ...selectedComparisonGroups().flatMap((group) => group.columns)];
+    return [comparisonColumn("score", "财务质量", "score", "V5 最终财务分；缺关键项时总分留空", "分 / 100"), comparisonColumn("style_tag", "估值×基本面", "style", "最新一年现金流的基准DCF预估值结合V5财务分；按分类序号排序", ""), ...selectedComparisonGroups().flatMap((group) => group.columns)];
   }
   function comparisonTagFilters() {
     const tags = Object.entries(window.LiquorCompanyStyle.tags).sort((a, b) => a[1][2] - b[1][2]);
@@ -875,17 +875,25 @@
   }
   function valuation(c) {
     const d = c.dcf || {}, scenarios = d.scenarios || [];
-    const label = d.price_comparable ? "情景每股价值" : "未计净现金的每股价值代理";
-    const rows = scenarios.map((s) => `<tr><td>${esc(s.name)}</td><td>${pct(s.assumptions.growth * 100)}</td><td>${pct(s.assumptions.terminal_growth * 100)}</td><td>${pct(s.assumptions.discount_rate * 100)}</td><td>${fmt(s.value_per_share, 2)}</td><td>${d.price_comparable ? pct(num(s.margin_of_safety) === null ? null : s.margin_of_safety * 100) : "不可比"}</td></tr>`).join("");
-    const bridge = (d.bridge || []).map((r) => `<tr><td>${r.year}</td><td>${fmt(yi(r.cfo))}</td><td>${fmt(yi(r.capex))}</td><td>${fmt(yi(r.owner_fcf))}</td><td>${fmt(yi(r.fcff))}</td></tr>`).join("");
+    const label = d.net_cash_status === "verified" ? "情景每股预估值" : "未调整净现金的每股预估值";
+    const rows = scenarios.map((s) => `<tr><td>${esc(s.name)}</td><td>${pct(s.assumptions.growth * 100)}</td><td>${pct(s.assumptions.terminal_growth * 100)}</td><td>${pct(s.assumptions.discount_rate * 100)}</td><td>${fmt(s.value_per_share, 2)}</td><td>${pct(num(s.margin_of_safety) === null ? null : s.margin_of_safety * 100)}</td></tr>`).join("");
+    const bridge = (d.bridge || []).map((r) => `<tr><td>${r.year}</td><td>${fmt(yi(r.cfo))}</td><td>${fmt(yi(r.capex))}</td><td>${fmt(yi(r.fcff))}</td></tr>`).join("");
+    const unavailable = d.status === "fcff_missing" ? "最新年报FCFF缺失，未使用简化现金流替代。" : d.status === "nonpositive_fcff" ? "最新年报FCFF非正，不以简化现金流替代或外推正的永续价值。" : "最新年报FCFF或股本不足，暂不外推价值。";
     const sens = (d.sensitivity || []).filter((r) => r.cash_flow_multiplier === 1);
     const rates = [...new Set(sens.map((r) => r.effective_discount_rate ?? r.discount_rate))].sort((a,b) => a-b);
     const terms = [...new Set(sens.map((r) => r.terminal_growth))].sort((a,b) => a-b);
     const heatmap = rates.length ? `<div class="table-wrap"><table class="heatmap"><thead><tr><th>永续增长 / 折现率</th>${rates.map((r) => `<th>${pct(r * 100)}</th>`).join("")}</tr></thead><tbody>${terms.map((t) => `<tr><td>${pct(t * 100)}</td>${rates.map((r) => { const hit = sens.find((s) => s.terminal_growth === t && (s.effective_discount_rate ?? s.discount_rate) === r); return `<td style="background:rgba(8,127,112,${.03 + Math.max(0, Math.min(.14, (.13 - r) * 2 + t * 2))})">${fmt(hit?.value_per_share)}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : "";
-    return `<div class="banner warning">${!scenarios.length ? "最新年报现金流缺失、非正或股本不足，暂不外推价值。" : d.price_comparable ? "净现金已核验；估值仍为研究情景。" : "债务组成未核验，当前价值代理不能直接与股价比较，不显示低估或安全边际结论。"} 基数：${esc(d.base_label || "数据不足").replace("owner FCF", "简化自由现金流").replace("FCFF", "企业自由现金流")}，${fmt(yi(d.base_cash_flow_CNY))} 亿元。直接取最新完整年报，不作多年平均或中位数平滑。</div>`
-      + `<div class="table-wrap"><table><thead><tr><th>情景</th><th>起始增长</th><th>永续增长</th><th>折现率</th><th>${label} / 元</th><th>安全边际</th></tr></thead><tbody>${rows || '<tr><td colspan="6" class="table-empty">最新年报现金流缺失、非正或缺少股本，不外推价值</td></tr>'}</tbody></table></div>`
-      + (heatmap ? `<details class="disclosure"><summary>估值敏感性 · ${label} / 元</summary>${heatmap}<p class="score-caption">现金流基数固定为 100%；仅改变折现率与永续增长，其他假设不变。</p></details>` : "")
-      + `<details class="disclosure"><summary>估值输入与边界</summary><p class="score-caption">下表历史年度仅供对照；基数只采用 ${d.base_year || "最新"} 年报。${esc(d.assumptions || "")}</p><div class="table-wrap"><table><thead><tr><th>年度</th><th>CFO / 亿元</th><th>资本开支 / 亿元</th><th>简化 FCF / 亿元</th><th>FCFF / 亿元</th></tr></thead><tbody>${bridge}</tbody></table></div><p class="score-caption">预测五年、增长逐步收敛。FCFF 按资本成本折现；简化 FCF 路径使用股权成本代理。全部资本开支尚未分成维持与扩张，营收增速仅作增长代理；永续增长与再投资尚未构建完整经营驱动联动，因此本模型属于简化外推。</p><p class="score-caption">严格成熟企业估值需约束：再投资率 = 永续增长率 / 稳态资本回报率。财报债务、超额现金及维持性投资未核验时，不应把外推值视为目标价。</p></details>`;
+    const verification = d.input_verification;
+    const verificationLabels = { cash: "货币资金", short_debt: "短期借款", long_debt: "长期借款", bonds: "应付债券", current_debt: "一年内到期的非流动负债", lease_debt: "租赁负债", cfo: "经营现金流", capex: "资本开支" };
+    const verifiedTable = verification ? `<details class="disclosure" id="dcf-verification"><summary>年报数据核验 · ${d.base_year}年报</summary><div class="table-wrap"><table><thead><tr><th>核验项目</th><th>金额 / 亿元</th><th>PDF页码</th><th>核验依据</th></tr></thead><tbody>${Object.entries(verificationLabels).map(([key, title]) => {
+      const field = verification.fields[key];
+      return `<tr><td>${title}</td><td>${fmt(yi(field?.value), 4)}</td><td>${field?.page || "—"}</td><td>${field?.basis === "explicit_report_row_empty_current_column" ? "年报该项目本期未列余额" : field?.basis === "not_listed_and_subtotal_reconciled" ? "未单列，分项与负债合计核对一致" : "与年报本期金额核对一致"}</td></tr>`;
+    }).join("")}<tr><th>简化净现金</th><td>${fmt(yi(d.net_cash_CNY), 4)}</td><td>—</td><td>货币资金减上述五类债务</td></tr></tbody></table></div><p class="score-caption"><a href="${esc(verification.source_url)}" target="_blank" rel="noreferrer">${esc(c.name)} ${d.base_year}年报全文</a> · 公告日期 ${esc(verification.source_date)}。原文空余额按本期单元格确认，未将接口空值直接补零。简化净现金未另扣受限及经营必需资金。</p></details>` : "";
+    return `<div class="banner warning">${!scenarios.length ? unavailable : d.net_cash_status === "verified" ? "净现金已核验并计入；标签采用基准DCF预估值。" : "净现金尚未核验，暂不调整；标签直接采用当前基准DCF预估值。"} 基数：${esc(d.base_label || "数据不足").replace("FCFF", "企业自由现金流")}，${fmt(yi(d.base_cash_flow_CNY))} 亿元。所有公司仅采用最新完整年报FCFF，以WACC折现，不作多年平均或中位数平滑。</div>`
+      + `<div class="table-wrap"><table><thead><tr><th>情景</th><th>起始增长</th><th>永续增长</th><th>WACC</th><th>${label} / 元</th><th>安全边际</th></tr></thead><tbody>${rows || `<tr><td colspan="6" class="table-empty">${unavailable}</td></tr>`}</tbody></table></div>`
+      + (heatmap ? `<details class="disclosure" id="dcf-sensitivity"><summary>估值敏感性 · ${d.base_year}年单年现金流 · ${label} / 元</summary><p class="score-caption" data-dcf-sensitivity-basis="${d.base_year}">基数：${esc(d.base_label || "").replace("owner FCF", "简化自由现金流").replace("FCFF", "企业自由现金流")} ${fmt(yi(d.base_cash_flow_CNY), 2)} 亿元，仅使用这一年。下表现金流基数固定为100%，改变折现率与永续增长率。</p>${heatmap}</details>` : "")
+      + verifiedTable
+      + `<details class="disclosure"><summary>估值输入与边界</summary><p class="score-caption">下表历史年度仅供对照；基数只采用 ${d.base_year || "最新"} 年报FCFF。${esc(d.assumptions || "")}</p><div class="table-wrap"><table><thead><tr><th>年度</th><th>CFO / 亿元</th><th>资本开支 / 亿元</th><th>FCFF / 亿元</th></tr></thead><tbody>${bridge}</tbody></table></div><p class="score-caption">FCFF = 调整后EBIT ×（1 − 税率）+ 折旧摊销 − 资本开支 − 经营性营运资金增加额。预测五年、增长逐步收敛，全部按WACC折现。CFO仅供报表对照，不直接作为估值基数。全部资本开支尚未分成维持与扩张，营收增速仅作增长代理。</p><p class="score-caption">FCFF仍是模型估算，尤其财务子公司需另行分析，不能仅因切换公式便认为所有金融业务影响已消除。永续增长与再投资尚未构建完整经营驱动联动；预估值不等于确定的目标价。</p></details>`;
   }
 
   function renderFormula() {
@@ -897,7 +905,7 @@
       + section("formula-example", c.name + " · 得分拆解", `${s.window_years.join(" / ")} · 年报与已实施分红`, `<div class="formula-steps"><div class="formula-step"><span>01 · 原始财务分</span><strong>${fmt(s.raw_total)}</strong></div><div class="formula-step"><span>02 · 风险上限</span><strong>${s.risk_cap}</strong></div><div class="formula-step"><span>03 · 最终财务分</span><strong class="positive">${scoreText(c)}</strong></div></div>${s.total == null ? `<div class="banner warning">缺项不补零、不提高其他指标权重。已知贡献 ${fmt(s.known_points)}，可能区间 ${s.score_range?.map((v) => fmt(v)).join("–") || "—"}，暂不排名。</div>` : ""}${s.risk_gates.length ? `<div class="banner warning">${s.risk_gates.map((r) => `${esc(r.label)}：上限 ${r.cap}`).join("；")}</div>` : ""}${scoreDetail(c)}`)
       + section("formula-liquidity", c.name + " · 流动性复合约束", "C1 · 满分 10 · 最新年与五年中位系数取较小值", `<p class="score-caption">每年先取现金覆盖得分系数与速动比率得分系数的较小值。现金比率从 20% 至 100% 线性计分，速动比率从 50% 至 150% 线性计分，均截断至 0–1。两项不叠加奖励。</p>${liquidityDetail(c)}`)
       + section("formula-rules", "缺项、已知零值与风险闸门", "五个完整年度 · 固定绝对锚点", `<div class="method-grid"><div><h3>口径与最新年约束</h3><p>CFO 与合并净利匹配，分红与归母净利匹配。五年 CAGR 另取窗口首年前一年。非经常收益及两类应收取最新年与历史中较差者；流动性也约束最新年。</p></div><div><h3>零、亏损、缺失分开</h3><p>已核验零分红计零；累计净利非正的现金转化或派现率计零并标经济无效。缺项保留区间，不补零、不归一化。净值零也要核对账面余额和坏账准备。</p></div><div><h3>风险上限</h3><p>${state.data.model.risk_rules.map((r) => `${esc(r.label)} ≤ ${r.cap} 分`).join("；")}。多个闸门取最低上限。三年简化 FCF 合计非正保留复核提示，不自动压至 59 分。</p></div><div><h3>财务代理的边界</h3><p>ROIC 缺项 ${missingRoc} / ${state.companies.length * 5}，不使用 ROE 替代。货币资金未扣受限、流动负债含合同负债，流动性分不等于严格偿债安全。存货与合同负债不直接计分。</p></div></div>`)
-      + section("formula-style", "估值×基本面", "最新年报基准DCF · 独立于100分财务评分", `<div class="method-grid"><div><h3>最新年报基数</h3><p>直接取最新完整年报的FCFF；缺失或非正时回退同年简化FCF，不取多年平均或中位数。同年回退值仍不可用时，不使用旧年度正现金流替代。</p></div><div><h3>低估与不便宜</h3><p>只使用已核验可比的基准DCF每股价值。安全边际 = 1 − 现价 / 基准每股价值；大于0时进入低估观察，否则归为不便宜。PE和股息率继续作为独立参考，不参与标签判断。DCF参数为研究假设，未经收益回测。</p></div><div><h3>五类交叉标签</h3><p>V5 ≥ 80分视作财务较强，结合DCF价格判断分为“质优低估”或“质优不便宜”；低于80分时分为“低估质弱”或“质弱价格一般”。DCF低估且经营韧性得分不足该维满分50%时，提示“价值陷阱风险”。</p></div><div><h3>缺项与边界</h3><p>亏损或零利润显示“亏损估值不适用”；最新年现金流非正且无可用回退值显示“现金流非正，DCF不适用”。净现金、同日股价/股本、最新年报DCF或财务分未核验时，显示“DCF估值待核验”。未加净现金的每股价值代理不与现价比较，不将空债务字段当作零。</p></div></div>`)
+      + section("formula-style", "估值×基本面", "最新年报FCFF基准DCF · 独立于100分财务评分", `<div class="method-grid"><div><h3>统一FCFF口径</h3><p>所有公司直接取最新完整年报的企业自由现金流FCFF，按WACC折现。缺失或非正时不回退简化FCF，不取多年平均、中位数或旧年度正值。情景与敏感性分析使用同一年的FCFF。</p></div><div><h3>低估与不便宜</h3><p>直接使用基准DCF每股预估值。预估安全边际 = 1 − 现价 / 基准每股预估值；大于0时进入低估观察，否则归为不便宜。PE和股息率继续作为独立参考，不参与标签判断。</p></div><div><h3>五类交叉标签</h3><p>V5 ≥ 80分视作财务较强，结合DCF价格判断分为“质优低估”或“质优不便宜”；低于80分时分为“低估质弱”或“质弱价格一般”。DCF低估且经营韧性得分不足该维满分50%时，提示“价值陷阱风险”。</p></div><div><h3>核验与缺项</h3><p>净现金核验后计入估值调整；尚未核验时使用未调整净现金的预估值。FCFF非正、FCFF缺失与亏损分别记录原因，不用简化现金流生成替代估值。财务分缺失但DCF可用时单独标记预估低估或不便宜。DCF参数为研究假设。</p></div></div>`)
       + section("formula-safety", "独立安全核验", "财务观察分完整，不等于风险已核验通过", safetyDetail(c))
       + section("formula-changes", "从 V4 到 V5", "依据《手把手教你读财报》的三表交叉验证", `<div class="table-wrap"><table class="wrap-table"><thead><tr><th>V4 项目</th><th>V5 处理</th><th>依据</th></tr></thead><tbody>${[
         ["盈利 25：利润率低谷保持率", "ROA 8、营业利润率 10、非经常收益依赖 7", "补充收益来源验证，防止把报表营业利润当作纯主业盈利"],

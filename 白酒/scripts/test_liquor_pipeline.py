@@ -31,7 +31,7 @@ class PipelineTests(unittest.TestCase):
         self.assertIsNone(data["companies"][0]["annual"][0]["revenue"])
         self.assertIsNone(data["companies"][0]["score"]["total"])
         self.assertFalse(data["companies"][0]["score"]["rankable"])
-        self.assertEqual(data["companies"][0]["dcf"]["status"], "insufficient_inputs")
+        self.assertEqual(data["companies"][0]["dcf"]["status"], "fcff_missing")
         self.assertEqual(industry["series"], [])
         self.assertFalse(industry["sample"]["representative"])
         self.assertEqual(len(industry["sample_series"]), 3)
@@ -119,16 +119,21 @@ class PipelineTests(unittest.TestCase):
     def test_dcf_never_reuses_old_positive_cashflow_for_latest_missing_or_negative(self):
         old = [{"year": y, "fcff": 100, "owner_fcf": 80} for y in (2023, 2024)]
         missing = p.dcf({}, old + [{"year": 2025, "fcff": None}], {"close": 5}, 100)
-        self.assertEqual(missing["status"], "insufficient_inputs")
+        self.assertEqual(missing["status"], "fcff_missing")
         self.assertIsNone(missing["base_cash_flow_CNY"])
         self.assertEqual(missing["scenarios"], [])
         negative = p.dcf({}, old + [{"year": 2025, "fcff": -20, "owner_fcf": -10}], {"close": 5}, 100)
-        self.assertEqual(negative["status"], "negative_owner_fcf")
-        self.assertEqual(negative["base_cash_flow_CNY"], -10)
+        self.assertEqual(negative["status"], "nonpositive_fcff")
+        self.assertEqual(negative["base_cash_flow_CNY"], -20)
         self.assertEqual(negative["sensitivity"], [])
         fallback = p.dcf({}, old + [{"year": 2025, "fcff": -20, "owner_fcf": 10}], {"close": 5}, 100)
-        self.assertEqual(fallback["base_method"], "latest_annual_owner_fcf")
-        self.assertEqual(fallback["base_cash_flow_CNY"], 10)
+        self.assertEqual(fallback["base_method"], "latest_annual_fcff")
+        self.assertEqual(fallback["base_cash_flow_CNY"], -20)
+        self.assertEqual(fallback["status"], "nonpositive_fcff")
+        self.assertEqual(fallback["scenarios"], [])
+        positive_owner_only = p.dcf({}, [{"year": 2025, "owner_fcf": 100}], {"close": 5}, 100)
+        self.assertEqual(positive_owner_only["status"], "fcff_missing")
+        self.assertEqual(positive_owner_only["sensitivity"], [])
 
     def test_dcf_uses_newest_complete_year_for_base_balance_and_forecast(self):
         annual = [{"year": 2025, "fcff": 100}, {"year": 2026, "fcff": 50},
@@ -321,27 +326,47 @@ class PipelineTests(unittest.TestCase):
         self.assertAlmostEqual(dps / 1263 * 100, 4.1157, places=3)
         self.assertEqual(p.select_cash_dividends(events, 2026, "2026-10-09"), [])
 
-    def test_owner_fcf_dcf_does_not_treat_blank_debt_as_zero(self):
+    def test_fcff_dcf_does_not_treat_blank_debt_as_zero(self):
         annual = [
-            {"year": 2023, "cfo": 30, "capex": 10},
-            {"year": 2024, "cfo": 40, "capex": 10},
-            {"year": 2025, "cfo": 50, "capex": 10},
+            {"year": 2023, "cfo": 30, "capex": 10, "fcff": 10},
+            {"year": 2024, "cfo": 40, "capex": 10, "fcff": 20},
+            {"year": 2025, "cfo": 50, "capex": 10, "fcff": 35},
         ]
         records = {"2025-12-31": {"cash": 100, "short_debt": None, "long_debt": None, "bonds": None}}
         result = p.dcf(records, annual, {"close": 10}, 10)
         self.assertEqual(result["status"], "research_hypothesis")
-        self.assertEqual(result["base_method"], "latest_annual_owner_fcf")
-        self.assertAlmostEqual(result["base_cash_flow_CNY"], 40)
-        self.assertTrue(all(s["assumptions"]["rate_kind"] == "成本权益率代理" for s in result["scenarios"]))
-        self.assertTrue(all(s["rate_kind"] == "成本权益率代理" for s in result["sensitivity"]))
+        self.assertEqual(result["base_method"], "latest_annual_fcff")
+        self.assertAlmostEqual(result["base_cash_flow_CNY"], 35)
+        self.assertTrue(all(s["assumptions"]["rate_kind"] == "WACC" for s in result["scenarios"]))
+        self.assertTrue(all(s["rate_kind"] == "WACC" for s in result["sensitivity"]))
         detail = result["scenarios"][1]["breakdown"]
         self.assertIsNone(detail["net_cash_CNY"])
+        self.assertTrue(result["estimate_comparable"])
+        self.assertIsNotNone(result["scenarios"][1]["margin_of_safety"])
         self.assertAlmostEqual(detail["equity_value_CNY"], detail["projected_fcff_pv_CNY"] + detail["terminal_value_pv_CNY"])
         self.assertEqual(sorted({r["cash_flow_multiplier"] for r in result["sensitivity"]}), [0.9, 1.0, 1.1])
         self.assertNotIn("2025 short_debt", result["missing"])
-        negative = p.dcf(records, [{"year": y, "cfo": -1, "capex": 5} for y in (2023, 2024, 2025)], {"close": 10}, 10)
-        self.assertEqual(negative["status"], "negative_owner_fcf")
+        negative = p.dcf(records, [{"year": y, "cfo": 100, "capex": 5, "fcff": -1} for y in (2023, 2024, 2025)], {"close": 10}, 10)
+        self.assertEqual(negative["status"], "nonpositive_fcff")
         self.assertEqual(negative["scenarios"], [])
+
+    def test_verified_report_inputs_include_maturing_and_lease_debt(self):
+        latest = {"year": 2025, "report_date": "2025-12-31", "fcff": 100, "cfo": 90, "capex": 10, "cash": 100}
+        values = {"cash": 100, "short_debt": 2, "long_debt": 3, "bonds": 5, "current_debt": 7, "lease_debt": 11, "cfo": 90, "capex": 10}
+        verified = {"report_date": "2025-12-31", "fields": {k: {"value": v, "page": 1} for k, v in values.items()}}
+        result = p.dcf({}, [latest], {"close": 10}, 10, verified=verified)
+        self.assertEqual(result["net_cash_CNY"], 72)
+        self.assertEqual(result["net_cash_status"], "verified")
+        self.assertTrue(result["price_comparable"])
+        for item in result["sensitivity"]:
+            self.assertEqual(item["base_year"], 2025)
+            self.assertEqual(item["base_cash_flow_CNY"], 100)
+            self.assertEqual(item["effective_base_cash_flow_CNY"], 100 * item["cash_flow_multiplier"])
+        wrong_period = p.dcf({}, [latest], {"close": 10}, 10, verified={**verified, "report_date": "2024-12-31"})
+        self.assertIsNone(wrong_period["net_cash_CNY"])
+        changed = {**latest, "cfo": 91}
+        mismatch = p.dcf({}, [changed], {"close": 10}, 10, verified=verified)
+        self.assertIsNone(mismatch["net_cash_CNY"])
 
     def test_json_strict(self):
         with tempfile.TemporaryDirectory() as tmp:

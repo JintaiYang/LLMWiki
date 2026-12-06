@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>苹果：确定感卖出了年金，增长仍靠一部手机</title>
+<style>
+    
+:root {
+  --bg-primary: #F2F2F0;
+  --bg-secondary: #FFFFFF;
+  --bg-accent: #E5E5E5;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --accent-primary: #1A1A1A;
+  --accent-secondary: #E8F5E9;
+  --font-serif: 'Playfair Display', 'Times New Roman', Times, serif;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-sc: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+html[lang='zh'] .font-serif,
+.font-serif:lang(zh),
+.font-serif:lang(zh-CN) {
+  font-family: var(--font-serif-sc) !important;
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg { width: 100%; height: 100%; display: block; }
+    .font-serif { font-family: var(--font-serif); }
+    .page { min-height: 100vh; background: var(--bg-primary); }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .article-shell { max-width: 768px; margin: 0 auto; padding: 0 24px; }
+    .lang-en [data-locale="zh"], .lang-zh [data-locale="en"] { display: none !important; }
+
+    .site-header { width: 100%; padding: 32px 0; background: transparent; position: relative; z-index: 50; }
+    .site-header-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand-mark { width: 40px; height: 40px; padding: 6px; background: #000; color: #fff; border-radius: 12px; flex: none; }
+    .brand-title { font-family: var(--font-sans); font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: -0.02em; color: var(--text-primary); }
+    .nav-center { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary); }
+    .nav-right svg { width: 16px; height: 16px; }
+    .lang-link { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .lang-link.active { color: #000; font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .nav-center { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; transform: translateX(-50%); }
+      .nav-pill { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: all .2s ease; }
+      .nav-pill:hover { color: #000; background: rgba(0, 0, 0, 0.05); }
+      .nav-pill-icon { width: 16px; height: 16px; }
+    }
+
+    .breadcrumb { width: 100%; max-width: 1280px; padding: 16px 24px 32px; margin: 0 auto; }
+    .breadcrumb ol { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 14px; color: #6b7280; }
+    .breadcrumb a:hover { color: #000; }
+    .breadcrumb .separator { color: #9ca3af; }
+    .breadcrumb .current { color: #111827; font-weight: 500; }
+
+    .hero { padding: 32px 24px 48px; max-width: 1024px; margin: 0 auto; }
+    .industry-tag { display: inline-block; padding: 4px 12px; margin-bottom: 24px; border-radius: 999px; background: #eef2ff; color: #4f46e5; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5vw, 48px); line-height: 1.1; font-weight: 800; color: #111827; text-align: center; }
+    .hero p { margin: 0; font-size: clamp(18px, 2vw, 20px); line-height: 1.7; color: #6b7280; text-align: left; }
+
+    .canvas-section { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+    .canvas-grid-top { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(200px, auto)); gap: 12px; }
+    .canvas-grid-bottom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .canvas-card { height: 100%; min-height: 100%; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; overflow: hidden; }
+    .canvas-card-header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #f3f4f6; }
+    .canvas-card-header h2 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: #1A1A1A; }
+    .canvas-icon-wrap { position: relative; width: 24px; height: 24px; flex: none; }
+    .canvas-icon-bg { position: absolute; inset: 0; background: rgb(238 242 255); border-radius: 999px; }
+    .canvas-icon { position: absolute; inset: 5px; color: rgb(79 70 229); }
+    .canvas-card-content { flex: 1; padding: 16px; }
+    .canvas-card-content ul { margin: 0; padding-left: 18px; color: #6b7280; font-size: 14px; line-height: 1.8; }
+    .canvas-card-content li { margin-bottom: 4px; }
+
+    .insight-section { width: 100%; background: #fff; border-top: 1px solid #e5e7eb; padding: 80px 0 0; display: flex; justify-content: center; }
+    .insight-inner { width: 100%; max-width: 768px; padding: 0 24px 0; }
+    .insight-title { margin: 0 0 48px; text-align: center; font-size: 36px; font-weight: 800; color: #111827; }
+    .article-body { font-family: var(--font-sans); }
+    .article-body blockquote { margin: 0 0 32px; padding: 0 0 0 18px; border-left: 4px solid #d1d5db; color: #4b5563; }
+    .article-body blockquote p { margin: 0 0 12px; }
+    .article-body h2 { margin: 48px 0 18px; padding-left: 16px; border-left: 8px solid #4f46e5; font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: #111827; }
+    .article-body h3 { margin: 30px 0 12px; padding-left: 16px; border-left: 8px solid #000; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: #111827; }
+    .article-body p { margin: 0 0 18px; color: #4A5563; font-size: 18px; line-height: 1.9; letter-spacing: 0.01em; }
+    .article-body ul { margin: 0 0 18px; padding-left: 24px; color: #4A5563; }
+    .article-body li { margin-bottom: 8px; line-height: 1.9; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .article-body th { background: #f8fafc; color: #374151; }
+    .article-body a { color: #4f46e5; }
+    .article-body code { background: #f3f4f6; border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+
+    .live-link-wrap { padding: 36px 0 20px; text-align: center; }
+    .live-link { display: inline-flex; align-items: center; gap: 8px; color: #6b7280; font-size: 14px; font-weight: 500; border-bottom: 1px solid #d1d5db; padding-bottom: 2px; }
+    .live-link svg { width: 16px; height: 16px; }
+    .live-link:hover { color: #000; border-bottom-color: #000; }
+
+    .site-footer { width: 100%; background: #111111; padding: 96px 0 48px; border-top: 1px solid #111111; overflow: hidden; position: relative; margin-top: 0; }
+    .site-footer::before { content: 'BusinessModelCraft'; position: absolute; left: 24px; top: 24px; font-family: var(--font-serif); font-size: min(12vw, 128px); line-height: 0.8; color: #fff; opacity: 0.06; letter-spacing: -0.04em; white-space: nowrap; }
+    .site-footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin-left: auto; width: fit-content; }
+    .footer-link { display: flex; align-items: center; gap: 12px; color: #6b7280; font-size: 14px; font-weight: 500; }
+    .footer-link:hover { color: #fff; }
+    .footer-link-icon-wrap { width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,0.1); display: inline-flex; align-items: center; justify-content: center; }
+    .footer-link:hover .footer-link-icon-wrap { background: #fff; color: #000; }
+    .footer-link-icon-wrap svg { width: 16px; height: 16px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; display: flex; justify-content: center; color: #6b7280; font-size: 13px; }
+
+    @media (min-width: 768px) {
+      .footer-links { align-items: flex-end; }
+      .footer-bottom { justify-content: flex-end; }
+    }
+
+    @media (max-width: 1023px) {
+      .canvas-grid-top { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+      .canvas-slot[style] { grid-column: auto !important; grid-row: auto !important; }
+      .canvas-grid-bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .site-header-inner { align-items: flex-start; }
+      .brand-title { font-size: 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      .breadcrumb, .canvas-section, .insight-inner, .site-header-inner, .site-footer-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-right { margin-left: auto; }
+      .hero h1 { font-size: 36px; }
+      .insight-title { font-size: 30px; }
+      .article-body p { font-size: 17px; }
+      .canvas-grid-top { grid-template-columns: 1fr; }
+    }
+  </style>
+<style id="company-bar-style">
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+</style></head>
+<body class="page lang-zh" id="page-body">
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand external-link" href="index.html" rel="noopener noreferrer">
+<span class="brand-mark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" width="14" x="5" y="5"></rect><path d="M9 5v14" stroke="currentColor" stroke-width="2"></path><path d="M15 5v14" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="brand-title">商业模式画布</span>
+</a>
+</div>
+</header><nav aria-label="切换公司" class="company-bar"><a class="company-chip" href="index.html">全部</a><a class="company-chip" href="eastroc.html">东鹏饮料</a><a class="company-chip" href="yili.html">伊利</a><a class="company-chip" href="catl.html">宁德时代</a><a class="company-chip" href="united-imaging.html">联影医疗</a><a class="company-chip is-current" href="apple.html">苹果</a><a class="company-chip" href="wuxi-apptec.html">药明康德</a><a class="company-chip" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<section class="hero">
+<span class="industry-tag">消费电子与服务</span>
+<h1 class="font-serif">苹果：确定感卖出了年金，增长仍靠一部手机</h1>
+<p>截至 2026 年 9 月 26 日的这一年，苹果净销售额 4,788.3 亿美元，服务毛利率 76.2%，产品毛利率 39.3%。服务占收入从 26.2% 降到 25.8%，因为 626.7 亿美元的收入增量里有 445.1 亿来自 iPhone。硬件工程出身的约翰·特努斯于 2026 年 9 月 1 日接任首席执行官，同一季节公司在存储更紧的市场上提了价。账号里的锁定还在。它解释不了这一年的增长。</p>
+</section>
+<section class="canvas-section">
+<div class="canvas-grid-top"><div class="canvas-slot" style="grid-column: 1; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>重要合作伙伴</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>外包制造商，年报点名的主要地点是中国大陆、印度、日本、韩国、中国台湾和越南。</li><li>先进半导体与存储的有限供应方。12 月季度的供应约束，公司预计主要来自存储。</li><li>运营商、经销商，以及面对欧盟公开价目表的开发者。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 12h-4l-3 9-6-18-3 9H2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></span>
+</div>
+<h2>关键业务</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>定义年度硬件，并决定存储涨价有多少传进售价。</li><li>维持操作系统和 App Store 规则，同时消化欧盟新条款。</li><li>人工智能的投入进了利润表：研发 457.7 亿美元，同比 +32%。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" fill="none" stroke="currentColor" stroke-width="2"></path><path d="m3.3 7 8.7 5 8.7-5" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M12 22V12" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>核心资源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>超过 25 亿部活跃设备，以及超过 15 亿个付费订阅。</li><li>自研芯片和系统。iPhone 的增长来自 Pro 机型。</li><li>允许提价的品牌。先进制程和存储仍在外部。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 3; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="4" rx="1" stroke="currentColor" stroke-width="2" width="18" x="3" y="8"></rect><path d="M12 8v13" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16.5 8a2.5 2.5 0 1 0 0-5C14 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>价值主张</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>把手机、电脑、手表和支付收成一套不用再研究的器具。</li><li>76.2% 的服务毛利率，让设备卖出之后账号继续按月付费。</li><li>隐私信誉还在，但本年度服务增长主要记在广告和云上。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 21-1.45-1.32C5.4 15.36 2 12.28 2 8.5A4.5 4.5 0 0 1 6.5 4 5 5 0 0 1 12 7a5 5 0 0 1 5.5-3A4.5 4.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.18Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户关系</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>高价、数年一换的硬件，加上按月订阅。</li><li>2026 年 6 月底 Mac 与 iPad 提价，9 月 iPhone 提价。价格弹性仍言之过早。</li><li>照片和订阅提高离开成本。流失率未披露。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10 17h4V5H2v12h3" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M14 9h4l4 4v4h-2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="7" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle><circle cx="17" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle></svg></span>
+</div>
+<h2>渠道通路</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>自有零售和官网保住标价与开箱。直销占比未披露。</li><li>运营商和经销商承担换机铺货。</li><li>App Store 收取数字商品佣金，也是监管正在改写的入口。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 5; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户细分</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>为少做一次选择而付高价的 iPhone 用户。截至 2026 年 9 月 26 日的年度，iPhone 占收入 53.1%。</li><li>多设备账号。管理层称付费订阅超过 15 亿个。</li><li>开发者：使用者是手机主人，佣金来自开发者。2026 年 10 月起欧盟应用内购买佣金为 26%。</li></ul>
+</div>
+</section></div></div><div class="canvas-grid-bottom"><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M2 7h20v10H2z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="16" cy="12" fill="currentColor" r="1"></circle></svg></span>
+</div>
+<h2>成本结构</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>品牌差价叠在可变的外包制造成本上。</li><li>产品销售成本 2,158.7 亿美元。研发 457.7 亿美元。资本开支只有 90.4 亿美元。</li><li>存储已写进展望：12 月季度毛利率 45% 至 46%，全年为 48.8%。</li></ul>
+</div>
+</section></div><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 7h6v6" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>收入来源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>iPhone 2,541.0 亿美元，同比 +21%，约占当年收入增量的 71%。</li><li>服务 1,233.0 亿美元，同比 +13%，占收入 25.8%，约占毛利的 40%。</li><li>Mac 379.3 亿美元，同比 +13%。iPad 与可穿戴基本持平。</li></ul>
+</div>
+</section></div></div>
+</section>
+<section class="insight-section">
+<div class="insight-inner">
+<h2 class="insight-title font-serif">深度解析</h2>
+<blockquote>
+
+<p>以下是基于最新公开资料的独立分析，与网站已发布版本可能在角度和时效上有所不同。</p>
+</blockquote>
+<blockquote>
+<p>截至 2026 年 9 月 26 日的这一年，苹果净销售额 4,788.3 亿美元。服务毛利率 76.2%，产品毛利率 39.3%。收入比上年多出的 626.7 亿美元里，iPhone 占了 445.1 亿，服务占了 141.4 亿。服务占收入的比重从 26.2% 降到 25.8%。2026 年 9 月 1 日起，蒂姆·库克把首席执行官交给硬件工程出身的约翰·特努斯。苹果仍在把少做一次选择卖成高价。这一年的账说明，毛利更高的服务层，解释不了增长从哪来。</p>
+</blockquote>
+<h2>一、解码商业基因</h2>
+<p>用户雇苹果，是为了把手机、电脑、手表和支付收成一套不用再研究的器具。规格对比、系统权限、旧设备会不会越用越慢，这些决定被一次购买买断。下一次换机时，用户买的是不用重新做选择。</p>
+<p>这套主张有一条约束。苹果可以一年换一代 iPhone，可以在 2026 年秋天推出它称为自初代以来变化最大的 iPhone Duo，也可以把 Siri 重做成 Siri AI。主业若改成按个人信息拍卖广告，这套高价就站不住。矛盾已经进了报表。年报写，服务收入的增长主要来自广告和云服务。广告包含第三方授权，也包含苹果自己的广告平台。云服务让照片和文件继续留在账号里。广告则在花同一套信任。两条线并在“服务”一个科目里，金额不拆开。</p>
+<p>客户分三层。只买 iPhone 的人，以及把整套设备放进同一账号的人，付钱和使用通常是同一个人。开发者单独算一层。</p>
+<p>只买一部 iPhone 的人构成收入的底盘。iPhone 净销售额 2,541.0 亿美元，占收入 53.1%，公司把增长归因于 Pro 机型，没有公布出货量。收入结构仍由一部手机定调。</p>
+<p>第二层把照片、密码、健康数据和支付放进同一个账号。2026 年 11 月 2 日的业绩电话会上，管理层说活跃设备超过 25 亿部，付费订阅超过 15 亿个，并称各类产品、各个地区的活跃设备都到了新高。公司没有给出“超过 25 亿”以上的增量。安装基数是留存的地基。地基加厚了多少，年报看不见。</p>
+<p>开发者是另一层。手机主人使用应用，佣金出在开发者售出的数字商品上。欧盟自 2026 年 10 月 1 日起改了条款：通过苹果应用内购买成交的佣金为 26%，小企业、小程序合作伙伴或订阅进入第二年后为 15%；应用内改走其他支付为 20% 或 10%；在 App Store 以外分发，再对数字交易收取 5% 的核心技术佣金。其他地区的标准佣金，年报没有单列。</p>
+<p>[来源: 苹果 2026 年报，报告期截至 2026 年 9 月 26 日；苹果新闻稿，2026 年 4 月 20 日、2026 年 11 月 2 日；苹果 2026 年 11 月 2 日业绩电话会；苹果开发者支持页面，2026 年 8 月 18 日更新]</p>
+<h2>二、赚钱的逻辑</h2>
+<blockquote>
+<p><strong>业务快照</strong></p>
+<table>
+<tr>
+<th>指标</th>
+<th>数值</th>
+</tr>
+<tr>
+<td>股价</td>
+<td>345.87 美元（2026-12-04 收盘）</td>
+</tr>
+<tr>
+<td>流通股</td>
+<td>145.32 亿股（2026-10-23）</td>
+</tr>
+<tr>
+<td>对应市值</td>
+<td>约 5.03 万亿美元（股价日与股本日不同）</td>
+</tr>
+<tr>
+<td>净销售额（截至 2026-09-26 的年度）</td>
+<td>4,788.3 亿美元，同比 +15%</td>
+</tr>
+<tr>
+<td>毛利率</td>
+<td>48.8%</td>
+</tr>
+<tr>
+<td>营业利润</td>
+<td>1,580.6 亿美元，营业利润率 33.0%</td>
+</tr>
+<tr>
+<td>净利润</td>
+<td>1,321.8 亿美元，净利率 27.6%</td>
+</tr>
+<tr>
+<td>iPhone / 服务</td>
+<td>2,541.0 亿 / 1,233.0 亿美元</td>
+</tr>
+<tr>
+<td>产品毛利率 / 服务毛利率</td>
+<td>39.3% / 76.2%</td>
+</tr>
+<tr>
+<td>研发 / 资本开支</td>
+<td>457.7 亿 / 90.4 亿美元</td>
+</tr>
+</table>
+<p>[来源: 苹果 2026 年报；年报封面流通股截至 2026-10-23；Nasdaq 历史报价，2026-12-04 收盘。市值由上述股价与股本相乘，两套日期不完全重合]</p>
+</blockquote>
+<p>产品净销售额 3,555.3 亿美元，服务 1,233.0 亿美元。服务占收入 25.8%，毛利 939.4 亿美元，占全部毛利 2,336.0 亿美元的 40%。产品毛利 1,396.6 亿美元，仍是毛利的主体。服务让每一美元收入更值钱。产品贡献了大部分毛利，也贡献了这一年约 71% 的收入增量。</p>
+<p>产品毛利率从 36.8% 升到 39.3%。公司归因于产品组合和关税退款，更高的成本（包括存储）抵消了一部分。2026 年 2 月 20 日，美国最高法院推翻了依据《国际紧急经济权力法》加征的部分关税。苹果据此申请退税，并把已收到的退款冲减产品销售成本。9 月那个季度，公司毛利率 47.9%，管理层说其中约 1 个百分点来自关税退款。39.3% 里有一截退税，下一年不会自动再出现。</p>
+<p>服务毛利率从 75.4% 升到 76.2%。公司称，毛利率上升主要因为服务组合变了，更高的成本抵消了一部分。电话会上，9 月当季 App Store 的表现与前一年相近，手游是拖累，并预计延续到 12 月季度。全年服务增长被记在广告和云上。抽成业务没有停，它不再解释这一年的增长。</p>
+<p>渠道是取舍，直销占比未披露。自有零售和苹果网站保住开箱和标价。运营商和经销商把 iPhone 送进换机周期。App Store 收取数字商品的佣金。三条通道伤法不同：没有运营商，换机会慢；抽成规则一改，服务里最受监管的那一块就改写。</p>
+<p>客户关系是高价、数年一换的硬件，加上按月扣款的订阅。管理层说，12 月季度的价格弹性还看不清。iPad 和 Mac 在 2026 年 6 月底提价后就处在供应约束里，iPhone 的提价到 9 月才发生。升级计划被用来缓和标价。照片、订阅和支付堆在账号里，离开的成本按件增加。流失率未披露。</p>
+<p>经营现金流 1,451.0 亿美元。购买固定资产 90.4 亿美元。现金流量表上的普通股回购是 864.9 亿美元，年报叙述里的回购金额是 858 亿美元，分红及等价物 157 亿美元。两套回购数字都在同一份年报里，这里并列。研发 457.7 亿美元，同比 +32%，公司写明主要来自与人工智能相关的基础设施成本，以及人员成本。全职等效员工约 16.7 万人。按净销售额除以这个人数，人均约 287 万美元。制造不在这 16.7 万人里面。</p>
+<p>[来源: 苹果 2026 年报；苹果新闻稿，2026 年 11 月 2 日；苹果 2026 年 11 月 2 日业绩电话会]</p>
+<h2>三、增长飞轮与护城河</h2>
+<p>顺序是清楚的。设备卖出去，活跃设备增加，订阅、广告和云才有收费基础。现金回来以后，一部分进入下一代芯片和系统，一部分用来回购。截至 2026 年 10 月 23 日，流通股 145.32 亿股。2026 年 9 月 26 日的期末股本低于一年前的 147.73 亿股。</p>
+<p>这一圈转得快，转的是硬件。iPhone +21%，Mac +13%，服务 +13%。iPad 279.3 亿美元，可穿戴、家居和配件 355.8 亿美元，都基本持平。大中华区 823.8 亿美元，同比 +28%，前一年是下降 4%。公司说增加主要来自 iPhone 和 Mac，人民币相对美元走强有帮助。9 月当季大中华区 +21%，管理层称中国大陆的 iPhone 换机用户创了纪录。对截至 2026 年 9 月的这一年，“中国在掉”已经对不上数。份额表年报没有给。</p>
+<p>三层防御的强度不一样。</p>
+<p>账号里的东西最难搬走。超过 25 亿部活跃设备，超过 15 亿个付费订阅，9 月当季 App Store 周均访客接近 10 亿。换掉手机，要同时处理照片、订阅、支付和手表。这一层不靠某一年的机型。</p>
+<p>自研芯片决定的是能卖出哪一档产品。iPhone 的增长被公司归因于 Pro。Pro 卖得动，产品组合才把毛利率抬起来。年报把先进半导体写成单一或有限来源。电话会上，管理层说更多产品转到 2 纳米之后，先进节点的供应约束在缓解。12 月季度里，Mac 和 iPad 的约束主要来自存储。芯片设计留在苹果内部。晶圆和存储的产能在外部。</p>
+<p>品牌要接受的检验是提价之后换机还在不在。Mac 和 iPad 在 2026 年 6 月底提价，iPhone 在 9 月提价。管理层在电话会上说，这个决定做得很不情愿。公司同时表示，现在读价格弹性太早，因为供应约束先出现了。9 月那个季度需求没有先塌，证据是货不够，另有证据还要等提价完全进到渠道之后。</p>
+<p>100 亿美元买得到下一代的存储合同，买不走已经存在的订阅和照片。留存这一层要另起炉灶。成本这一层每季重新谈判。</p>
+<p>[来源: 苹果 2026 年报；苹果 2026 年 11 月 2 日业绩电话会]</p>
+<h2>四、风险与隐忧</h2>
+<p>存储和先进半导体的价格，是能让差价逻辑变味的第一件事。年报写，公司正在经历行业性的供应约束和成本上升，并预计存储方面的这种趋势会加剧。提价未必能完全对冲，还可能压低需求。公司对截至 2026 年 12 月的季度给出的展望是：收入同比增 7% 到 10%，毛利率 45% 到 46%。全年毛利率是 48.8%。按 4,788.3 亿美元的年销售额粗算，毛利率每降 1 个百分点，大约对应 47.9 亿美元毛利。这是一把尺子，用来看公司自己给出的区间离全年有多远。</p>
+<p>存货从 57.2 亿美元升到 145.4 亿美元。电话会上，管理层把结转存货当成对冲存储涨价的缓冲，并说这笔缓冲会变小。存货是暂时的垫子。垫子薄了，成本会更直接地进毛利。</p>
+<p>关税退款同样不能外推。它抬高了 2026 年的产品毛利。年报同时写，针对半导体的 232 条款调查、301 条款和其他措施仍可能落地。退税解释了利润表里好看的一块。</p>
+<p>应用商店的抽成正在被写进法律。2025 年 4 月 23 日，欧盟委员会在《数字市场法》调查中对苹果罚款 5 亿欧元，并要求取消限制开发者引导用户走向其他渠道的做法。苹果已上诉。2026 年 10 月 1 日生效的欧盟条款，把替代支付和店外分发的费率列成了价目表。9 月当季 App Store 与前一年大致持平。抽成若停在原地，服务增长就更依赖广告和云。广告变大，会和少把用户数据拿去变现的品牌放在同一张损益表里。云变大，则和账号锁定是同一件事。两者的金额未披露，所以这是结构上的分叉，还缺一个可计算的缺口。</p>
+<p>销售和制造叠在同一张地图上。绝大部分硬件由外包伙伴完成，年报点名的地点主要在中国大陆、印度、日本、韩国、中国台湾和越南。大中华区占收入 17.2%。2026 年销售端反弹了，制造端的集中还在。苹果口径里的欧洲包括印度、中东和非洲，印度收入没有单列。电话会提到印度服务业务两位数增长，以及与 Axis Bank 合作上线 Apple Pay。这是一件渠道上的事。</p>
+<p>Siri AI 的成本已经进了毛利，收入没有单独列示。首席财务官在电话会上说，推向更多用户时，相关云成本记入服务成本。绑定在设备里的服务，会递延一部分硬件收入，在设备寿命内确认。12 月季度的硬件递延会加上 Siri AI。人工智能因此同时出现在换机理由和毛利压力里。研发费用里的基础设施投入已经发生。采用率未披露。</p>
+<p>[来源: 苹果 2026 年报；苹果 2026 年 11 月 2 日业绩电话会；苹果开发者支持页面，2026 年 8 月 18 日更新]</p>
+<h2>五、终局</h2>
+<p>留存和订阅这一侧，接近规模报酬递增。已经买过的订阅，对手用 100 亿美元在三年里抄不走。手机出货没有这层锁定。用户数量翻倍，服务不会自动变得更好。2026 年收入增长 15%，增量的大约七成来自 iPhone。加速仍要靠硬件周期。服务以 13% 增长，是一笔扎实的年金，解释不了这一年为什么突然快起来。</p>
+<p>天花板在三个地方，弹性都不像从功能机换成智能手机那样大。已有用户身上的订阅和广告还能加深，但硬件大年里服务占比下降了，说明加深的速度追不上 iPhone。新兴市场被包在欧洲和亚太其余地区里，印度没有独立的收入行，不能写成中国之后的下一根柱子。新产品上，公司把 iPhone Duo 称为自初代以来变化最大的 iPhone，把 Siri AI 称为一直想做成的 Siri。这两句是发布语言。商业上要看的是提价之后换机还在不在，以及服务成本里多出来的云账单。</p>
+<p>阶段就停在这里。护城河还在。增长的主发动机仍是手机。用服务公司的读法去看 2026 年，会把一个硬件大年看成模式切换已经完成。用硬件公司的读法去看，会漏掉 76.2% 的服务毛利率和 15 亿个付费订阅。切换停在半路。</p>
+<p>[来源: 苹果 2026 年报；苹果新闻稿，2026 年 11 月 2 日；苹果 2026 年 11 月 2 日业绩电话会]</p>
+<h2>六、总结与点评</h2>
+<p>这门生意是接得上的。前台用一套设备买断选择的麻烦。后台把制造外包出去，把芯片和系统设计留在内部，差价就留在毛利里。底座上，服务把合并毛利率抬到 48.8%，回购和分红把经营现金流的大部分变成更少的股份。设备创造账号，账号创造订阅和云，现金给下一代设备留预算。这三步是配合，单独拿出任何一步都没有 2026 年这张利润表。</p>
+<p>[来源: 苹果 2026 年报]</p>
+<p>2026 年把配合里的裂缝写成了数字。更赚钱的服务层贡献了 40% 的毛利，只贡献了大约两成多的收入增量。产品毛利率升到 39.3%，公司自己列出的原因里有产品组合，也有关税退款。往下拉毛利的存储，公司预计还会更紧。特努斯 2026 年 9 月 1 日接任，交接公告写明库克转任执行董事长，继续与各国政策制定者打交道。产品定义换了人。关税、贸易和监管的对外事务，仍留在库克那边。一个硬件工程师出任首席执行官，和这一年的约束是合拍的。约束落在晶圆、存储和欧盟的价目表上。</p>
+<p>只留一个变量的话，就看存储成本能不能被价格接住，同时换机不停。接得住，产品毛利率仍是品牌的成绩单。接不住，公司就要按存储周期重谈每一台设备的差价。那样仍然是一家巨大的公司，差价的质量会下一档。应用商店的监管是第二个变量，它决定服务里最舒服的抽成还能不能长大。广告、云和抽成没有拆开。读者眼前只有一条合计的服务毛利率，要等下一份年报才能看见，是哪一条线在补另外两条的洞。</p>
+<p>[来源: 苹果 2026 年报；苹果新闻稿，2026 年 4 月 20 日]</p>
+<p>本文依据公司年报、新闻稿和业绩电话会，不构成投资建议。</p>
+</div>
+</section>
+</main>
+</body>
+</html>

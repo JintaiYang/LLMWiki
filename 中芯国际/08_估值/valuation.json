@@ -1,0 +1,115 @@
+{
+  "as_of": "2026-12-06",
+  "latest": "20251231",
+  "c0": -39869604000.0,
+  "cagr5": null,
+  "shares": 8562345591,
+  "shares_disclosure": {
+    "count": 8562345591,
+    "date": "2026-09-30",
+    "source": "02_原始资料/定期报告/N1225669092.txt",
+    "page": 7,
+    "a_shares": 2547775982,
+    "h_shares": 6014569609,
+    "note": "普通股每股面值 0.004 美元，实收资本不是股数。行情日 2026-12-04 的精确股本未知，估值分母用这份季报已发行股份。",
+    "year_end_2025": 8000408035,
+    "year_end_2025_source": "02_原始资料/定期报告/N1225037057.txt",
+    "year_end_2025_page": 111
+  },
+  "eps_basic": 0.63,
+  "ttm_parent": 8536858000.0,
+  "pe_a": 129.63588800900166,
+  "pe_h": 43.655515663477075,
+  "price": {
+    "as_of": "2026-12-06",
+    "cutoff": "2026-12-04",
+    "rule": "不晚于 2026-12-04 的最后一条不复权收盘",
+    "a": {
+      "date": "2026-12-04",
+      "open": 132.5,
+      "close": 129.25,
+      "high": 132.51,
+      "low": 127.01,
+      "currency": "CNY",
+      "source": "02_原始资料/AKShare/20261206/a_history_tencent.json"
+    },
+    "h": {
+      "date": "2026-12-04",
+      "open": 54.35,
+      "close": 50.85,
+      "high": 54.55,
+      "low": 49.98,
+      "currency": "HKD",
+      "source": "02_原始资料/AKShare/20261206/hk_history_tencent.json"
+    },
+    "fx": {
+      "date": "2026-12-04",
+      "raw_hkd_quote": 85.596,
+      "hkd_cny": 0.85596,
+      "quote_unit": "人民币/100港元，已换算为人民币/港元",
+      "source": "02_原始资料/AKShare/20261206/fx_hkd_safe.json"
+    }
+  },
+  "market": {
+    "a_close": 129.25,
+    "a_date": "2026-12-04",
+    "h_close": 50.85,
+    "h_date": "2026-12-04",
+    "hkd_cny": 0.85596,
+    "fx_date": "2026-12-04",
+    "h_cny": 43.525566000000005,
+    "a_on_all_shares": 1106683167636.75,
+    "h_on_all_shares_cny": 372680938135.8796,
+    "sum_of_listings": 591087592151.6238
+  },
+  "market_cap": 1106683167636.75,
+  "scenarios": {
+    "pessimistic": {
+      "g": null,
+      "g_term": 0.015,
+      "r": 0.1,
+      "pe": 12,
+      "equity_value": null,
+      "per_share": null,
+      "explicit_pv": null,
+      "terminal_pv": null,
+      "terminal_weight": null,
+      "pe_value": 7.5600000000000005
+    },
+    "base": {
+      "g": null,
+      "g_term": 0.025,
+      "r": 0.09,
+      "pe": 18,
+      "equity_value": null,
+      "per_share": null,
+      "explicit_pv": null,
+      "terminal_pv": null,
+      "terminal_weight": null,
+      "pe_value": 11.34
+    },
+    "optimistic": {
+      "g": null,
+      "g_term": 0.03,
+      "r": 0.08,
+      "pe": 24,
+      "equity_value": null,
+      "per_share": null,
+      "explicit_pv": null,
+      "terminal_pv": null,
+      "terminal_weight": null,
+      "pe_value": 15.120000000000001
+    }
+  },
+  "reverse": {
+    "g": null,
+    "status": "未知",
+    "reason": "基期简化剩余现金不是正数"
+  },
+  "reverse_h": {
+    "g": null,
+    "status": "未知",
+    "reason": "基期简化剩余现金不是正数"
+  },
+  "model_note": "股权价值只含简化剩余现金的十年现值和终值现值，不加货币资金，也不扣有息负债。基期现金不是正数时不输出每股价值。"
+}

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>迈瑞医疗：进医院靠设备，留下来靠试剂</title>
+<style>
+    
+:root {
+  --bg-primary: #F2F2F0;
+  --bg-secondary: #FFFFFF;
+  --bg-accent: #E5E5E5;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --accent-primary: #1A1A1A;
+  --accent-secondary: #E8F5E9;
+  --font-serif: 'Playfair Display', 'Times New Roman', Times, serif;
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-sc: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+html[lang='zh'] .font-serif,
+.font-serif:lang(zh),
+.font-serif:lang(zh-CN) {
+  font-family: var(--font-serif-sc) !important;
+}
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    svg { width: 100%; height: 100%; display: block; }
+    .font-serif { font-family: var(--font-serif); }
+    .page { min-height: 100vh; background: var(--bg-primary); }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .article-shell { max-width: 768px; margin: 0 auto; padding: 0 24px; }
+    .lang-en [data-locale="zh"], .lang-zh [data-locale="en"] { display: none !important; }
+
+    .site-header { width: 100%; padding: 32px 0; background: transparent; position: relative; z-index: 50; }
+    .site-header-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand-mark { width: 40px; height: 40px; padding: 6px; background: #000; color: #fff; border-radius: 12px; flex: none; }
+    .brand-title { font-family: var(--font-sans); font-weight: 700; font-size: 20px; line-height: 1; letter-spacing: -0.02em; color: var(--text-primary); }
+    .nav-center { display: none; }
+    .nav-right { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary); }
+    .nav-right svg { width: 16px; height: 16px; }
+    .lang-link { background: none; border: 0; padding: 0; color: inherit; cursor: pointer; font: inherit; }
+    .lang-link.active { color: #000; font-weight: 700; }
+
+    @media (min-width: 768px) {
+      .nav-center { display: flex; align-items: center; gap: 8px; position: absolute; left: 50%; transform: translateX(-50%); }
+      .nav-pill { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-secondary); transition: all .2s ease; }
+      .nav-pill:hover { color: #000; background: rgba(0, 0, 0, 0.05); }
+      .nav-pill-icon { width: 16px; height: 16px; }
+    }
+
+    .breadcrumb { width: 100%; max-width: 1280px; padding: 16px 24px 32px; margin: 0 auto; }
+    .breadcrumb ol { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; font-size: 14px; color: #6b7280; }
+    .breadcrumb a:hover { color: #000; }
+    .breadcrumb .separator { color: #9ca3af; }
+    .breadcrumb .current { color: #111827; font-weight: 500; }
+
+    .hero { padding: 32px 24px 48px; max-width: 1024px; margin: 0 auto; }
+    .industry-tag { display: inline-block; padding: 4px 12px; margin-bottom: 24px; border-radius: 999px; background: #eef2ff; color: #4f46e5; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5vw, 48px); line-height: 1.1; font-weight: 800; color: #111827; text-align: center; }
+    .hero p { margin: 0; font-size: clamp(18px, 2vw, 20px); line-height: 1.7; color: #6b7280; text-align: left; }
+
+    .canvas-section { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px 80px; }
+    .canvas-grid-top { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(200px, auto)); gap: 12px; }
+    .canvas-grid-bottom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .canvas-card { height: 100%; min-height: 100%; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04); display: flex; flex-direction: column; overflow: hidden; }
+    .canvas-card-header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid #f3f4f6; }
+    .canvas-card-header h2 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: #1A1A1A; }
+    .canvas-icon-wrap { position: relative; width: 24px; height: 24px; flex: none; }
+    .canvas-icon-bg { position: absolute; inset: 0; background: rgb(238 242 255); border-radius: 999px; }
+    .canvas-icon { position: absolute; inset: 5px; color: rgb(79 70 229); }
+    .canvas-card-content { flex: 1; padding: 16px; }
+    .canvas-card-content ul { margin: 0; padding-left: 18px; color: #6b7280; font-size: 14px; line-height: 1.8; }
+    .canvas-card-content li { margin-bottom: 4px; }
+
+    .insight-section { width: 100%; background: #fff; border-top: 1px solid #e5e7eb; padding: 80px 0 0; display: flex; justify-content: center; }
+    .insight-inner { width: 100%; max-width: 768px; padding: 0 24px 0; }
+    .insight-title { margin: 0 0 48px; text-align: center; font-size: 36px; font-weight: 800; color: #111827; }
+    .article-body { font-family: var(--font-sans); }
+    .article-body blockquote { margin: 0 0 32px; padding: 0 0 0 18px; border-left: 4px solid #d1d5db; color: #4b5563; }
+    .article-body blockquote p { margin: 0 0 12px; }
+    .article-body h2 { margin: 48px 0 18px; padding-left: 16px; border-left: 8px solid #4f46e5; font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: #111827; }
+    .article-body h3 { margin: 30px 0 12px; padding-left: 16px; border-left: 8px solid #000; font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: #111827; }
+    .article-body p { margin: 0 0 18px; color: #4A5563; font-size: 18px; line-height: 1.9; letter-spacing: 0.01em; }
+    .article-body ul { margin: 0 0 18px; padding-left: 24px; color: #4A5563; }
+    .article-body li { margin-bottom: 8px; line-height: 1.9; }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    .article-body th, .article-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+    .article-body th { background: #f8fafc; color: #374151; }
+    .article-body a { color: #4f46e5; }
+    .article-body code { background: #f3f4f6; border-radius: 6px; padding: 1px 6px; font-size: 0.92em; }
+
+    .live-link-wrap { padding: 36px 0 20px; text-align: center; }
+    .live-link { display: inline-flex; align-items: center; gap: 8px; color: #6b7280; font-size: 14px; font-weight: 500; border-bottom: 1px solid #d1d5db; padding-bottom: 2px; }
+    .live-link svg { width: 16px; height: 16px; }
+    .live-link:hover { color: #000; border-bottom-color: #000; }
+
+    .site-footer { width: 100%; background: #111111; padding: 96px 0 48px; border-top: 1px solid #111111; overflow: hidden; position: relative; margin-top: 0; }
+    .site-footer::before { content: 'BusinessModelCraft'; position: absolute; left: 24px; top: 24px; font-family: var(--font-serif); font-size: min(12vw, 128px); line-height: 0.8; color: #fff; opacity: 0.06; letter-spacing: -0.04em; white-space: nowrap; }
+    .site-footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; margin-left: auto; width: fit-content; }
+    .footer-link { display: flex; align-items: center; gap: 12px; color: #6b7280; font-size: 14px; font-weight: 500; }
+    .footer-link:hover { color: #fff; }
+    .footer-link-icon-wrap { width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,0.1); display: inline-flex; align-items: center; justify-content: center; }
+    .footer-link:hover .footer-link-icon-wrap { background: #fff; color: #000; }
+    .footer-link-icon-wrap svg { width: 16px; height: 16px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; display: flex; justify-content: center; color: #6b7280; font-size: 13px; }
+
+    @media (min-width: 768px) {
+      .footer-links { align-items: flex-end; }
+      .footer-bottom { justify-content: flex-end; }
+    }
+
+    @media (max-width: 1023px) {
+      .canvas-grid-top { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+      .canvas-slot[style] { grid-column: auto !important; grid-row: auto !important; }
+      .canvas-grid-bottom { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 767px) {
+      .site-header-inner { align-items: flex-start; }
+      .brand-title { font-size: 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      .breadcrumb, .canvas-section, .insight-inner, .site-header-inner, .site-footer-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-right { margin-left: auto; }
+      .hero h1 { font-size: 36px; }
+      .insight-title { font-size: 30px; }
+      .article-body p { font-size: 17px; }
+      .canvas-grid-top { grid-template-columns: 1fr; }
+    }
+  
+.case-switch-wrap { display: inline-flex; align-items: center; margin-left: 8px; }
+.case-switch-wrap select { height: 36px; border-radius: 999px; border: 1px solid #e5e7eb; padding: 0 12px; background: #fff; color: #111; font-size: 14px; }
+</style>
+<style id="company-bar-style">
+.company-bar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;gap:12px;padding:16px 24px;background:rgba(242,242,240,.96);border-bottom:1px solid #e5e7eb}
+.company-chip{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:14px;background:#fff;border:1px solid #d1d5db;color:#111;text-decoration:none;font-size:18px;font-weight:650;line-height:1.2}
+.company-chip:hover{border-color:#111}
+.company-chip.is-current{background:#111;color:#fff;border-color:#111}
+.case-switch-wrap{display:none}
+</style></head>
+<body class="page lang-zh" id="page-body">
+<header class="site-header">
+<div class="site-header-inner">
+<a class="brand external-link" data-href-en="index.html" data-href-zh="index.html" href="index.html">
+<span class="brand-mark"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2" width="14" x="5" y="5"></rect><path d="M9 5v14" stroke="currentColor" stroke-width="2"></path><path d="M15 5v14" stroke="currentColor" stroke-width="2"></path></svg></span>
+<span class="brand-title">商业模式画布</span>
+</a>
+
+</div>
+</header><nav aria-label="切换公司" class="company-bar"><a class="company-chip" href="index.html">全部</a><a class="company-chip" href="eastroc.html">东鹏饮料</a><a class="company-chip" href="yili.html">伊利</a><a class="company-chip" href="catl.html">宁德时代</a><a class="company-chip" href="united-imaging.html">联影医疗</a><a class="company-chip" href="apple.html">苹果</a><a class="company-chip" href="wuxi-apptec.html">药明康德</a><a class="company-chip" href="mengniu.html">蒙牛</a><a class="company-chip" href="kweichow-moutai.html">贵州茅台</a><a class="company-chip is-current" href="mindray.html">迈瑞医疗</a></nav>
+<main>
+<section class="hero">
+<span class="industry-tag">医疗器械</span>
+<h1 class="font-serif">迈瑞医疗：进医院靠设备，留下来靠试剂</h1>
+<p>迈瑞把监护、检验、超声和耗材卖进同一家医院。2025 年营业收入 332.82 亿元，境外占 53%，体外诊断成为最大产品线。设备负责进院，试剂和耗材负责之后的账单。国内检验降价，以及海外高端装机仍然偏少，是这张画布上的两处张力。</p>
+</section>
+<section class="canvas-section">
+<div class="canvas-grid-top"><div class="canvas-slot" style="grid-column: 1; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>重要合作伙伴</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>海肽于 2021 年收购，供应免疫原料。2025 年有 12 项上市试剂使用这些原料。原料跟不上，试剂菜单就停。</li><li>DiaSys 于 2023 年 11 月 30 日收购 75% 股权，承担欧洲、亚太和拉美的本地生产与仓储。中大样本量实验室要求货在附近。</li><li>经销商覆盖中国和多数新兴市场。美敦力与 IHH 打开高端客户的门，提供的是渠道入口。</li><li>惠泰医疗以 26.54% 股权加表决权合并，补上介入耗材。并表收入大于最终落到迈瑞股东的利润。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M22 12h-4l-3 9-6-18-3 9H2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></span>
+</div>
+<h2>关键业务</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>把流水线和耗材装进医院，并保证试剂不断供。2025 年 MT8000 国内新增装机近 270 套。</li><li>收入下行时维持研发编制。2025 年研发投入 39.29 亿元，占收入 11.80%。</li><li>不能出错的是装机之后的试剂上量。没有单独标价的模型发布，替代不了这件事。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 2; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" fill="none" stroke="currentColor" stroke-width="2"></path><path d="m3.3 7 8.7 5 8.7-5" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M12 22V12" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>核心资源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>装机基础加上不断加长的试剂菜单：2025 年末化学发光试剂国内获批 94 项，2026 年 9 月 30 日欧洲合规上市 105 项。</li><li>190 多个国家的服务网络、64 家境外子公司，以及 14 个规划国中已有 11 个本地生产开工。</li><li>截至 2025 年末累计申请专利 12,983 件。资金可以复制工厂，复制不了 2,100 家美国 IDN 医院里的服务记录。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 3; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect fill="none" height="4" rx="1" stroke="currentColor" stroke-width="2" width="18" x="3" y="8"></rect><path d="M12 8v13" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M7.5 8a2.5 2.5 0 1 1 0-5C10 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16.5 8a2.5 2.5 0 1 0 0-5C14 3 12 8 12 8" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>价值主张</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>熟练人力不够时，医院用迈瑞把急诊、手术室、重症、病房、检验和超声维持在合格线以上。大理区域检验中心把流程从 30 步收到 6 步。</li><li>监护仪、除颤仪、麻醉机、呼吸机的占有率居全球前三。海外超声占有率仍是个位数，高端说法走在海外产品结构前面。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 1 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 21-1.45-1.32C5.4 15.36 2 12.28 2 8.5A4.5 4.5 0 0 1 6.5 4 5 5 0 0 1 12 7a5 5 0 0 1 5.5-3A4.5 4.5 0 0 1 22 8.5c0 3.78-3.4 6.86-8.55 11.18Z" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户关系</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>设备进院后，试剂、耗材和第二件产品把关系拉长。2025 年流水型业务约占收入 40%。</li><li>检验和床旁信息系统提高下一次招标的替换成本。瑞检装机近 1,100 家医院。软件收入没有单独披露。</li><li>换一台监护仪很容易。换一条已经连上质控、试剂库存和报告审核的流水线，等于重写实验室流程。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 4; grid-row: 2 / span 1;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10 17h4V5H2v12h3" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M14 9h4l4 4v4h-2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="7" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle><circle cx="17" cy="17" fill="none" r="2" stroke="currentColor" stroke-width="2"></circle></svg></span>
+</div>
+<h2>渠道通路</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>中国以经销为主，换来覆盖，价格压力会先堆在渠道库存里。美国以直销为主，进入 Vizient、Premier、Intalere 和 HPG。</li><li>3,000 多名海外员工中九成以上是本地人。直销守住价格和组合销售，也把工资单留在当地。</li></ul>
+</div>
+</section></div><div class="canvas-slot" style="grid-column: 5; grid-row: 1 / span 2;"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="9.5" cy="7" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M20 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 4.13a3 3 0 0 1 0 5.74" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>客户细分</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>采购处和集团合同出钱，护士、麻醉医生、检验和超声人员使用。采购看预算，临床看差错和加班。</li><li>DRG/DIP 和试剂集采不出现在客户名单上，仍然决定医院付得起多少。2025 年前五大客户只占销售额 5.80%。</li></ul>
+</div>
+</section></div></div><div class="canvas-grid-bottom"><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M2 7h20v10H2z" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="16" cy="12" fill="currentColor" r="1"></circle></svg></span>
+</div>
+<h2>成本结构</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>2025 年医疗器械毛利率 60.33%，直接材料占营业成本 78.93%。采购规模和自制，用来在招标价里面留出利润。</li><li>销售费用 51.45 亿元，研发费用 35.79 亿元。收入降 9.38% 时这两项几乎没降，归母净利润因此降了 30.28%。</li><li>海外工厂是境外招标的入场条件，也是淡季撤不走的成本。</li></ul>
+</div>
+</section></div><div class="canvas-slot"><section class="canvas-card">
+<div class="canvas-card-header">
+<div class="canvas-icon-wrap">
+<span class="canvas-icon-bg"></span>
+<span class="canvas-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17" fill="none" stroke="currentColor" stroke-width="2"></path><path d="M16 7h6v6" fill="none" stroke="currentColor" stroke-width="2"></path></svg></span>
+</div>
+<h2>收入来源</h2>
+</div>
+<div class="canvas-card-content">
+<ul><li>2025 年收入 332.82 亿元：体外诊断 122.41 亿元，生命信息与支持 98.37 亿元，医学影像 57.17 亿元，新兴业务 53.78 亿元。</li><li>客户为检验结果和手术耗材重复付费。境外收入 176.50 亿元，占 53.03%。</li><li>2026 年前三季度体外诊断增长 7.79%，新兴业务增长 20.52%，报表净利润仍因汇率下降 3.19%。</li></ul>
+</div>
+</section></div></div>
+</section>
+<section class="insight-section">
+<div class="insight-inner">
+<h2 class="insight-title font-serif">深度解析</h2>
+<blockquote>
+<p>2025 年，迈瑞卖出的监护仪少了三成，国内收入下降 23%，全年营业收入 332.82 亿元。同一年，境外收入升到 53%，体外诊断以 122.41 亿元超过监护和麻醉所在的产品线，成为最大的一块生意。这家深圳公司把设备卖进医院；下一程增长，取决于设备留下之后每年还要重复购买的试剂和耗材。</p>
+</blockquote>
+<h2>一、解码商业基因</h2>
+<p>付钱的人、动手的人、卡住价格的人，分属三张桌子。医院采购处和集团采购组织签合同。护士、麻醉医生、检验技师、超声医生每天用机器。在中国，DRG/DIP 和试剂集中带量采购不会出现在迈瑞的客户名单上，但决定医院今年还能批多少预算、一次检验还能报多少钱。2025 年前五名客户合计只占销售额的 5.80%，最大一户 2.38%。客户极分散，价格约束却很集中。[来源: 2025 年报]</p>
+<p>医院雇这套产品，是为了在熟练人力不够的时候，把急诊、手术室、重症、普通病房、检验科和超声科的基本动作维持在合格线以上。挪威用可穿戴监护，降低了需要升级到更高重症级别的患者比例。沙特的 Seha 虚拟医院把基层超声图像传给远端专家。大理用四个月建成区域检验中心，检验流程从 30 步收到 6 步，效率提高 50% 以上。三地的预算完全不同，任务相同：用更少的熟练人手，完成更多次合格的临床操作。[来源: 2025 年报]</p>
+<p>产品宽度是完成这个任务的工具。公司援引弗若斯特沙利文的资料称，在全球顶尖医疗器械企业里，迈瑞是唯一一家把上述场景放进同一张产品清单的公司。按 2024 年收入计，6 类产品市场占有率居全球前三，9 类居中国第一；监护仪、除颤仪、麻醉机、呼吸机都在全球前三之列。另一组数字把位置说得更准确：超声在海外的占有率仍是个位数，收入主要来自中端和入门级；化学发光、生化、凝血在国内的平均占有率，2025 年约 10%，2026 年上半年升到近 14%。床旁设备已经在全球有位置，检验和高端超声仍是份额进取者。[来源: 2025 年报；2026 年半年报]</p>
+<p>因此，卖给县医院和卖给欧美大学医院的，是两句不同的话。对预算紧、医生少的卫生体系，迈瑞提供一套买得起、人训得会的设备组合。对欧洲医院和美国整合医疗网络（IDN），它提供的是在缺人和成本压力下替换原有床旁与检验方案的选项，以及尚未用份额证明过的高端图像和实验室流水线。2025 年公司进入近 90 家国际重点战略客户，其中 17 家属于全球前 100 医院。美国约八成 IDN 已被覆盖，超过 2,100 家 IDN 医院里，近 35% 使用两种及以上产品。进了这家医院的采购目录，和成为这家医院每个科室的主设备，中间还隔着多年的临床习惯。[来源: 2025 年报]</p>
+<h2>二、赚钱的逻辑</h2>
+<blockquote>
+<p><strong>业务快照</strong></p>
+<table>
+<tr>
+<th>指标</th>
+<th>数值</th>
+</tr>
+<tr>
+<td>股价</td>
+<td>184.00 元（2026-12-04 收盘）</td>
+</tr>
+<tr>
+<td>市值</td>
+<td>约 2,231 亿元（按 2025 年末总股本 12.12 亿股估算）</td>
+</tr>
+<tr>
+<td>营业收入（2025 年全年）</td>
+<td>332.82 亿元，同比下降 9.38%</td>
+</tr>
+<tr>
+<td>医疗器械业务毛利率</td>
+<td>60.33%</td>
+</tr>
+<tr>
+<td>归母净利润（2025 年全年）</td>
+<td>81.36 亿元，同比下降 30.28%</td>
+</tr>
+<tr>
+<td>境外收入占比</td>
+<td>53.03%</td>
+</tr>
+<tr>
+<td>流水型业务占比</td>
+<td>约 40%（2025 年，公司口径）</td>
+</tr>
+</table>
+<p>[来源: 2025 年报；2026 年半年报；股价取自 2026-12-04 收盘价，市值按总股本估算]</p>
+</blockquote>
+<p>2025 年收入的形状变了。体外诊断 122.41 亿元，下降 9.41%，毛利率 58.33%，占收入 36.78%。生命信息与支持 98.37 亿元，下降 19.80%，毛利率 59.37%。医学影像 57.17 亿元，下降 18.02%，毛利率 63.05%。新兴业务 53.78 亿元，增长 38.85%，毛利率 63.74%，占比 16.16%。境内 156.32 亿元，下降 22.97%。境外 176.50 亿元，增长 7.40%，欧洲市场在这一年增长 17%。医疗器械业务整体毛利率 60.33%，比上年低 2.81 个百分点。[来源: 2025 年报]</p>
+<p>利润掉得比收入快。归母净利润 81.36 亿元，下降 30.28%，对应的归母净利率仍有约 24.4%。经营现金流 101.45 亿元。销售费用 51.45 亿元，只降了 2.61%；研发费用 35.79 亿元，只降了 2.38%。研发投入 39.29 亿元，占收入 11.80%。订单少的时候，销售网络和研发编制还在，利润就先被挤掉。这是固定开支偏重的制造企业在资本开支周期里的标准样子，毛利率本身没有垮。[来源: 2025 年报；净利率据原值计算]</p>
+<p>销量和收入的缺口，说明掉下去的是哪一种钱。监护仪销量 20.93 万台，下降 30.26%；麻醉机销量下降 21.51%。公司把监护仪的减产归因于国内医疗新基建周期拉长，以及公开招标到确认收入的时间变长。体外诊断试剂按盒计的销售量只降了 0.60%，分析仪销量基本持平，体外诊断收入却降了 9.41%。公司同时写道，试剂用量和价格都在下滑，国内体外诊断市场规模明显萎缩。盒数几乎没动、金额掉了一截，和价格及产品结构下移对得上。床旁设备在等医院预算。检验设备还在医院里转，每一次测试更便宜了。[来源: 2025 年报]</p>
+<p>重复购买的部分，公司自己给出了一个口径：以体外诊断试剂、微创外科耗材、微创介入耗材为代表的流水型业务，2025 年约占整体收入的 40%。仪器是进院的门票，试剂和耗材是之后的账单。MT8000 全实验室流水线 2025 年在国内新增订单超过 360 套、装机近 270 套，海外装机 20 余套。一台流水线当年的销售收入有限，财务意义在于此后几年它吃掉的试剂。2026 年前三季度，国际免疫业务增长超过 30%，公司把原因写成仪器和流水线装机带来的试剂上量。[来源: 2026 年半年报；2025 年报；2026 年三季报]</p>
+<p>2026 年前九个月，经营开始换挡，人民币利润还没有。营业收入 270.97 亿元，增长 4.89%；若剔除汇率影响，增长 7.38%。净利润 75.64 亿元，下降 3.19%；剔除汇兑损益后，净利润增长 6.29%。经营现金流 82.97 亿元，增长 14.08%。境外收入 143.64 亿元，增长 11.04%，按美元计增长 16.02%，仍占 53%。境内收入 127.33 亿元，下降 1.28%。体外诊断 105.87 亿元，增长 7.79%，占比升到 39%。新兴业务 47.35 亿元，增长 20.52%，占比 17%，微创外科和微创介入的增速都超过 20%。生命信息与支持 73.25 亿元，下降 1.27%，这条产线 76% 的收入来自境外。医学影像 43.00 亿元，下降 6.18%，境外占 68%。欧洲在过去两年的高基数上仍接近 20% 的增长，拉美接近 18%，亚太 14%。季度数字未经审计。[来源: 2026 年三季报]</p>
+<p>渠道按国家拆开，因为谁接触医院，决定价格能不能守住。中国以经销为主、直销为辅，窗口医院、民营集团、战略客户和政府部门由公司直接签。美国以直销为主，产品进入 Vizient、Premier、Intalere 和 HPG 四大集团采购组织，覆盖北美近万家终端机构。欧洲有的国家以直销为主，有的国家以经销为主。拉美等市场以经销为主。经销用别人的腿换覆盖速度，公司离使用现场更远，价格压力会先堆在渠道库存里。直销把订单和组合销售握在自己手里，代价是人要养在当地：2025 年海外员工 3,000 多名，九成以上是本地人。[来源: 2025 年报；2026 年半年报]</p>
+<p>成本结构对得上“有规模的制造，加上还能保住的产品差价”。医疗器械营业成本里，直接材料占 78.93%，直接人工 7.76%，制造费用 6.56%。制造基地超过 60 万平方米，国内生产集中在深圳、南京、武汉和安徽砀山。60% 出头的毛利率说明报价离材料成本还有一段距离。材料占比这么高，说明招标里那个医院付得起的价格，仍然靠采购规模和自制来腾出空间。前五名供应商只占采购额 6.06%，零件来源是分散的。卡点在化学发光的原料，以及试剂要在使用国附近有仓库。2021 年收购的海肽（HyTest）做免疫原料，2025 年有 12 项上市免疫试剂用它的原料。2023 年 11 月 30 日，公司以现金收购德国 DiaSys 75% 股权，用它补欧洲、亚太和拉美的本地生产、仓储和试剂配套。这两笔买的是进中大样本量实验室的时间。[来源: 2025 年报；2026 年半年报]</p>
+<p>介入耗材要单独看并表。2024 年，公司通过下属公司深迈控，以协议转让加表决权取得科创板公司惠泰医疗的控制权。2025 年 9 月再受让 2% 股权，合计持股 26.54%，报表仍将其作为子公司合并。新兴业务 2025 年增长 38.85%，口径包含微创外科、微创介入和动物医疗，不能直接当成原有产品的内生增速。到 2026 年，比较基期里已经有惠泰：上半年微创介入增长 26%，脉冲电场消融完成 7,200 余例，超过 2025 年全年手术量。这是耗材账单在心脏消融上的一个具体样本。2025 年公司净利润 84.51 亿元，归母净利润 81.36 亿元，差额约 3.16 亿元属于少数股东，不全来自惠泰。合并进来的收入，不会一比一变成上市公司股东的利润。手术机器人在年报里仍是已完成的底层能力，没有写成已经销售的产品。[来源: 2025 年报；2026 年半年报；差额据原值计算]</p>
+<h2>三、增长飞轮与护城河</h2>
+<p>这台飞轮的轴是装机，轴上的齿是试剂菜单。</p>
+<p>一条流水线或一台化学发光仪进院，后面跟着多年的试剂、校准品和质控品。菜单越长，医院越难为了单项检测把整条线换掉。截至 2025 年 12 月 31 日，化学发光免疫试剂在中国获批 94 项，在欧洲合规上市 99 项；到 2026 年 9 月 30 日，分别是 103 项和 105 项。海肽把一部分抗原抗体抓在自己手里，菜单扩张不必每次都向外部原料商排队。国内化学发光、生化、凝血的平均占有率从约 10% 抬到 2026 年上半年的近 14%，公司在 2025 年报里把三年目标写成 20%。份额上升发生在公司自己也承认的行业收缩期里。抢到的是别人的装机，行业池子并没有变大。[来源: 2025 年报；2026 年半年报；2026 年三季报]</p>
+<p>第二圈是同一家医院买第二件产品。2025 年，生命信息与支持新进超过 210 家高端客户，另有近 620 家老客户增加了产品。体外诊断新进近 300 家高端客户，其中近 60 家是第三方连锁实验室，另有超过 180 家老客户做了横向扩展。公司把这写成“一个产品准入带动多个产品销售”。美国 IDN 医院里近 35% 的已覆盖机构使用两种以上产品，是这个机制的早期读数。替换一台监护仪，临床科室扛得住。替换一条已经联上质控、试剂库存和报告审核的实验室流水线，采购处要重写一整套流程。转换成本高的是检验和耗材，低的是单台床旁设备。[来源: 2025 年报]</p>
+<p>第三圈是信息系统，它目前还没有自己的价目表。截至 2025 年末，瑞检方案装机近 1,100 家医院，约八成是三级医院，当年新增超过 500 家。瑞智方案在国内累计覆盖千余家医院，当年新增项目超过 170 个；海外的瑞智联签单项目累计超过 880 个。瑞影方案累计装机超过 20,100 套，专业用户超过 6.1 万人。启元重症医学大模型装进 30 家医院，围术期大模型装进 2 家，检验大模型先在少数医院试用。年报和季报都没有单列软件或模型收入。这些系统现在的商业作用，是让下一次招标书的技术参数更接近迈瑞已经装好的流程。每多一家医院，并不自动让上一台监护仪更好用。30 家重症模型医院，也还撑不起“数据越多、对手越追不上”的说法。[来源: 2025 年报]</p>
+<p>护城河里已经成型的部分，是服务网络和还在加的本地工厂。产品销往 190 多个国家和地区。约 40 个国家设有 64 家境外子公司，2026 年上半年写到 65 家。12 个研发中心、5,212 名研发人员，分布在深圳、武汉、南京、北京、西安、成都、杭州、美国三地，以及芬兰海肽和德国德赛。截至 2025 年末，累计申请专利 12,983 件，其中发明专利 9,399 件。14 个国家规划了本地生产，11 个已经开工，大部分覆盖体外诊断。2026 年 1 月，迈瑞美国与美敦力把监护合作从医院扩到门诊手术中心；同月，公司与亚洲私立医院集团 IHH 签署集团层面的协议。给竞争对手一笔资金，可以买厂房和销售编制，买不来已经进了 2,100 家美国 IDN 医院的服务记录，也买不来海肽的原料目录。买不来的边界同样清楚：海外超声仍以中端和入门级为主，超高端机型 Resona A20 到 2025 年 12 月才在北美放射学年会上做上市发布。国内高端及超高端型号已接近国内超声收入的七成，超高端系列 2025 年收入超过 7 亿元，增长超过 70%。高端化在国内走在前面，在海外刚刚进门。[来源: 2025 年报]</p>
+<p>给这套模式一个位置：制造和试剂菜单上，规模越大越划算；每家新医院的安装、培训和售后，成本仍接近线性增加。它和支付网络那种“用户越多、网络对每个人越有用”不同，也和每开一家店都要加一班人的餐饮连锁不同。它是医疗器械里常见的设备入口加耗材年金，再加上一条尚未单独计价的软件附件。</p>
+<h2>四、风险与隐忧</h2>
+<h3>检验降价可以盖过份额</h3>
+<p>公司写明，DRG/DIP、试剂集中带量采购、检验结果互认和医疗服务价格治理一起，把体外诊断推进了收缩期，用量和价格都在降。迈瑞的应对是拿份额：核心三项从约 10% 到近 14%，目标 20%。如果行业金额继续萎缩，份额上升也不会等比例变成收入。2026 年前三季度，公司体外诊断收入已经重新增长 7.79%，公司仍预计这一年国内体外诊断市场规模继续缩小，只是降幅比上年收窄。公司收入回升和行业池子变小，可以同时成立。价格降幅一旦再次盖过装机带来的试剂增量，这条年金会变得更长、更薄。[来源: 2025 年报；2026 年三季报]</p>
+<h3>床旁设备还在等预算</h3>
+<p>监护仪、麻醉机、呼吸机和很大一部分超声，跟医院资本开支绑在一起。2025 年监护仪销量下降三成。2026 年前三季度，生命信息与支持收入仍下降 1.27%，跌幅收窄，境外已占这条产线的 76%。国内设备采购若停在公司所说的弱复苏，新的装机入口就少，后面的跨产品销售和信息系统都缺少第一台设备。境外采购也会停顿。2025 年公司已经写到，高利率、本币贬值和局部冲突让部分发展中国家的采购项目放缓。[来源: 2025 年报；2026 年三季报]</p>
+<h3>高端医院还没有用份额投票</h3>
+<p>超声海外占有率是个位数。国内流水线 2025 年装了近 270 套，海外 MT8000 同年 20 余套；2026 年上半年国际装机 12 套，同比翻倍，基数仍然小。欧洲收入 2025 年增长 17%，2026 年前三季度接近 20%，说明招标名单里有了迈瑞。大学医院的主检验品牌和主超声品牌有没有换人，现有公开数字还没有回答。超高端超声在国内已经贡献可见的收入，在北美刚刚发布。[来源: 2025 年报；2026 年半年报；2026 年三季报]</p>
+<h3>本地工厂和汇率绑在一起</h3>
+<p>境外收入超过一半，而且增速更快之后，人民币报表就带着汇率。2026 年前三季度，报表收入增长 4.89%，汇率中性口径是 7.38%；报表净利润下降 3.19%，剔除汇兑损益后增长 6.29%。本地工厂和本地团队是很多国家招标的入场条件，也是淡季撤不掉的开支。某个区域的招标停一年，深圳的出口线可以减产，已经开工的海外工厂没有同样的弹性。前五名客户和供应商都很分散，单一商业伙伴搞不垮这门生意。区域政治和货币可以改变利润的样子。[来源: 2026 年三季报；2025 年报]</p>
+<h3>还没卖出的东西不算进模式</h3>
+<p>手术机器人没有披露的销售收入。大模型没有披露的销售收入。软件如果一直搭在设备招标里交付，它会提高替换成本，也会把研发费用率维持在收入的一成上下。2026 年前三季度研发投入 27.40 亿元，占收入 10.11%。它不会自动变成第二个利润池。在出现单独的价格和收入之前，机器人和模型是期权，是研发预算，是已经运转的商业模式旁边的项目。[来源: 2025 年报；2026 年三季报]</p>
+<h2>五、终局</h2>
+<p>迈瑞处在规模期的份额争夺里。国内床旁设备的高增长阶段已经过去，2025 年的销量说明了这一点。国内检验进入的是份额和价格同时发生的阶段。境外是仍在扩张的市场，路径是本地生产，加上从中端客户往高端客户移动。公司写道，管理层继续朝着全球前十的医疗器械公司走。那是产品结构和全球份额的目标。医院不会只留一家设备供应商，这门生意也没有支付网络式的赢家通吃结构。[来源: 2025 年报]</p>
+<p>天花板有两层。下层是病床、手术室和财政预算能买多少台设备，更新周期一到就见顶。上层是试剂、外科耗材和介入耗材，随检测次数和手术量走。公司引述弗若斯特沙利文称，体外诊断和微创介入耗材未来五年的全球市场增速大约是 6.9% 和 8.8%。这只说明池子还在变大。国内相对进口品牌的检验替代，以及海外中大样本量实验室的替代，是上层里还没有占满的部分。动物医疗在 2025 年的收入里约 80% 来自海外，是一条侧枝。[来源: 2026 年半年报；2025 年报]</p>
+<p>2026 年前九个月的读数已经把下一程的条件摆出来了。体外诊断和新兴业务的增长，快过了国内设备的下滑。报表利润仍被汇率压着，剔除汇兑之后净利润是增长的。模式能不能维持 60% 左右的毛利率并重新加快，取决于流水线和高值耗材的增量，能不能持续盖过检验降价和床旁设备的预算推迟。盖得过，本地化就是这条年金的放大器。盖不过，境外设备增长主要用来填国内降价，公司仍是一门毛利率很高的设备生意，增速会回到医院更新设备的节奏。</p>
+<h2>六、总结与点评</h2>
+<p>这张画布里咬合得最好的地方，是产品宽度和重复购买。医院少做一次招标、少训一套人、少接一种接口，就有理由在同一家供应商名下多买一条产品线。迈瑞把检验试剂、外科耗材和介入耗材接在这些设备后面，把一次性的资本开支变成下一年的订单。差的一年里，医疗器械毛利率还有 60.33%，经营现金流还有 101.45 亿元，前五名客户不到销售额的 6%。赚钱的能力在 2025 年没有消失，消失的是国内设备订单和检验价格。</p>
+<p>别扭的地方也具体。国内这台续费机器正在被支付规则改价，海外那台高端机器还没有足够的装机来接班。境外收入超过境内，是结构事实。超声海外仍是个位数份额，海外流水线仍是几十套，重症大模型仍是 30 家医院。</p>
+<p>看未来两三年，一个数字就够：国内化学发光、生化和凝血的收入。份额上升的速度如果快过单次检测价格下降的速度，迈瑞就是把设备入口做成耗材年金的医疗器械公司，境外工厂和仓库会把这条年金往外送。如果价格下降更快，境外增长只能补洞，这仍是一门好生意，增速则受医院预算周期约束。软件和机器人要等它们自己的价格出现，再算进这门生意已经在转的部分。</p>
+</div>
+</section>
+</main>
+</body>
+</html>

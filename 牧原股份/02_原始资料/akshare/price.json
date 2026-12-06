@@ -1,0 +1,14 @@
+{
+  "retrieved_at": "2026-12-06T09:07:16.833012+00:00",
+  "akshare_version": "1.16.99",
+  "task": "price",
+  "params": {
+    "function": "stock_zh_a_hist",
+    "symbol": "002714",
+    "start_date": "20180101",
+    "end_date": "20261204",
+    "adjust": ""
+  },
+  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "sha256": "709c03f60fa5cc57bb4c46b24633283c8c04ab50b1ac6496ac7590a2b6f2d6fd"
+}

@@ -1,0 +1,180 @@
+{
+  "company": "药明康德",
+  "tickers": [
+    "603259.SH",
+    "2359.HK"
+  ],
+  "fy": 2025,
+  "period_end": "2025-12-31",
+  "c0": 11665010792.060001,
+  "cash_cagr_5y": null,
+  "net_cash": 32972664929.950005,
+  "shares_end": 2983757155,
+  "shares_date": "2025-12-31",
+  "scenarios": {},
+  "reverse_growth": {
+    "a": null,
+    "h": null
+  },
+  "price": {
+    "as_of": "2026-12-06",
+    "cutoff": "2026-12-04",
+    "rule": "不晚于 2026-12-04 的最后一条不复权收盘",
+    "a": {
+      "date": "2026-12-04",
+      "open": 151.87,
+      "close": 152.35,
+      "high": 153.62,
+      "low": 148.8,
+      "currency": "CNY",
+      "source": "02_原始资料/AKShare/a_history_tencent.json"
+    },
+    "h": {
+      "date": "2026-12-04",
+      "open": 195.0,
+      "close": 195.0,
+      "high": 199.8,
+      "low": 194.2,
+      "currency": "HKD",
+      "source": "02_原始资料/AKShare/hk_history_tencent.json"
+    },
+    "fx": {
+      "date": "2026-12-04",
+      "raw_hkd_quote": 85.596,
+      "hkd_cny": 0.85596,
+      "quote_unit": "人民币/100港元，已换算为人民币/港元",
+      "source": "02_原始资料/AKShare/fx_hkd_safe.json"
+    }
+  },
+  "dividends_per_10": [
+    {
+      "announce_date": "2026-08-28",
+      "ex_date": "2026-09-04",
+      "register_date": "2026-09-03",
+      "cash_per_10_shares": 5.1,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2026-05-23",
+      "ex_date": "2026-05-29",
+      "register_date": "2026-05-28",
+      "cash_per_10_shares": 15.7927,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2025-09-20",
+      "ex_date": "2025-09-26",
+      "register_date": "2025-09-25",
+      "cash_per_10_shares": 3.5,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2025-05-15",
+      "ex_date": "2025-05-21",
+      "register_date": "2025-05-20",
+      "cash_per_10_shares": 9.8169,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2024-06-20",
+      "ex_date": "2024-06-26",
+      "register_date": "2024-06-25",
+      "cash_per_10_shares": 9.8974,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2023-06-08",
+      "ex_date": "2023-06-14",
+      "register_date": "2023-06-13",
+      "cash_per_10_shares": 8.9266,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2022-06-02",
+      "ex_date": "2022-06-09",
+      "register_date": "2022-06-08",
+      "cash_per_10_shares": 5.174,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2021-06-02",
+      "ex_date": "2021-06-08",
+      "register_date": "2021-06-07",
+      "cash_per_10_shares": 3.63,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2020-05-29",
+      "ex_date": "2020-06-04",
+      "register_date": "2020-06-03",
+      "cash_per_10_shares": 3.37,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    },
+    {
+      "announce_date": "2019-06-26",
+      "ex_date": "2019-07-02",
+      "register_date": "2019-07-01",
+      "cash_per_10_shares": 5.8002,
+      "unit": "人民币元/10股",
+      "source": "02_原始资料/AKShare/dividends.json"
+    }
+  ],
+  "propositions": {
+    "美国客户收入": {
+      "status": "部分验证",
+      "year": 2025,
+      "us_revenue": 31250000000,
+      "us_yoy": 0.343,
+      "us_share_of_continuing": 0.7197144173192077,
+      "threshold_share": 0.4,
+      "threshold_note": "40% 是研究阈值，标为假设",
+      "five_year_share": null,
+      "reason": "已保存报告只给出 2025 年美国客户收入和同比，没有五年占比序列"
+    },
+    "订单与产能转化": {
+      "status": "部分验证",
+      "backlog_2025": 58000000000,
+      "backlog_yoy": 0.288,
+      "continuing_revenue_yoy": 0.214,
+      "later": [
+        {
+          "period_end": "2026-06-30",
+          "scope": "持续经营业务",
+          "amount": 66430000000,
+          "yoy": 0.252,
+          "file": "02_原始资料/定期报告/interim_2026_1225455027.txt",
+          "page": 11
+        },
+        {
+          "period_end": "2026-09-30",
+          "scope": "持续经营业务",
+          "amount": 76740000000,
+          "yoy": 0.364,
+          "file": "02_原始资料/定期报告/q3_2026_1225624435.txt",
+          "page": 4
+        }
+      ]
+    },
+    "现金回报": {
+      "status": "待验证",
+      "cash_dividend_total": null,
+      "reason": "分红明细只有每10股派息，没有登记日股本，现金分红总额未计算",
+      "simplified_cash": {
+        "2025": 11665010792.060001,
+        "2024": 8403022286.940001,
+        "2023": 7870352936.580001
+      },
+      "threshold_pass": 0.4,
+      "threshold_fail": 0.2
+    }
+  }
+}
